@@ -2,7 +2,7 @@
 
 **Won Chul Yang** — public edition v1.0 (2026) *(AI-collaborative release)*
 
-Part of the [Dual-Rail Carrier Program](https://github.com/ycmath/dual-rail-carrier-program) — the series hub (map, citation DAG, DOIs, release standards). Companion #16, sequel to [#10 (`10.5281/zenodo.21869871`)](https://doi.org/10.5281/zenodo.21869871) and [#15 (`dual-rail-weyl-clifford-atlas`)](https://github.com/ycmath/dual-rail-weyl-clifford-atlas).  
+Part of the [Dual-Rail Carrier Program](https://github.com/ycmath/dual-rail-carrier-program) — the series hub (map, citation DAG, DOIs, release standards). Companion #16, sequel to [#10 (`10.5281/zenodo.21869871`)](https://doi.org/10.5281/zenodo.21869871) and [#15 (`dual-rail-weyl-clifford-atlas`, DOI: `10.5281/zenodo.24722511`)](https://doi.org/10.5281/zenodo.24722511).  
 **Lean Toolchain:** `leanprover/lean4:v4.35.0` (core Lean 4 only — **no mathlib, zero `sorry`, zero `native_decide`, zero `Classical.choice`**)
 
 ---
@@ -110,7 +110,7 @@ pdflatex -interaction=nonstopmode -halt-on-error paper.tex
 ## Companion Releases
 
 - *From the Twisted Carry Defect to the Weyl–Clifford Operator Atlas: Central-Extension Realization, 𝔽₄ Graeco-Latin Interleaving, and Epistemic Dual-Rail Holography*:
-  https://github.com/ycmath/dual-rail-weyl-clifford-atlas — direct parent release (#15).
+  https://github.com/ycmath/dual-rail-weyl-clifford-atlas (DOI: 10.5281/zenodo.24722511) — direct parent release (#15).
 - *The One-Hot Law and the Assembly Dichotomy on Odd Flat Carriers*:
   https://github.com/ycmath/onehot-assembly-dichotomy (DOI: 10.5281/zenodo.22069704) (#14).
 - *The Dual-Rail Carry and the Bockstein Obstructions of CSS Codes Are Distinct Siblings: a Scoped No-Go*:
