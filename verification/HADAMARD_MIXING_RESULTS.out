@@ -1,0 +1,9 @@
+[PASS] Right Hadamard butterfly, H^2 = 2I, u=0 blindness, K0^2+K1^2=4, and 3 gauge families verified (q=1..4).
+[PASS] Exhaustive (q=1, t=1):    64 pairs ->   8 distinct operators, uniform gauge fiber =  8 = 2^(q+1+D_{t,q-1}).
+[PASS] Exhaustive (q=2, t=1):  1024 pairs ->  32 distinct operators, uniform gauge fiber = 32 = 2^(q+1+D_{t,q-1}).
+[PASS] Exhaustive (q=2, t=2):  4096 pairs -> 128 distinct operators, uniform gauge fiber = 32 = 2^(q+1+D_{t,q-1}).
+[PASS] Exhaustive (q=3, t=1): 16384 pairs -> 128 distinct operators, uniform gauge fiber = 128 = 2^(q+1+D_{t,q-1}).
+[PASS] Anchored paired-doublet recovery (q=4, t=1, 40 trials): 100% exact (a1, P1) recovery in 16 doublet probes.
+[PASS] Anchored paired-doublet recovery (q=4, t=2, 40 trials): 100% exact (a1, P1) recovery in 28 doublet probes.
+[PASS] Anchored paired-doublet recovery (q=4, t=3, 40 trials): 100% exact (a1, P1) recovery in 36 doublet probes.
+ALL HADAMARD MIXING DICHOTOMY CHECKS PASSED.

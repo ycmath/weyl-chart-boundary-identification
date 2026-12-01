@@ -1,0 +1,5 @@
+name = "weylchart"
+defaultTargets = ["WeylChart"]
+
+[[lean_lib]]
+name = "WeylChart"

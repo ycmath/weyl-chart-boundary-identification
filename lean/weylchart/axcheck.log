@@ -1,0 +1,82 @@
+'WeylChart.pm1_xor' does not depend on any axioms
+'WeylChart.pm1_sq' does not depend on any axioms
+'WeylChart.pm1_inj' does not depend on any axioms
+'WeylChart.bxor_comm' does not depend on any axioms
+'WeylChart.bxor_assoc' does not depend on any axioms
+'WeylChart.bxor_zero_left' does not depend on any axioms
+'WeylChart.bxor_zero_right' does not depend on any axioms
+'WeylChart.bxor_self' does not depend on any axioms
+'WeylChart.bxor_cancel_left' does not depend on any axioms
+'WeylChart.bxor_cancel_right' does not depend on any axioms
+'WeylChart.bxor_eq_zero_iff' does not depend on any axioms
+'WeylChart.bdot_symm' does not depend on any axioms
+'WeylChart.bdot_zero_left' does not depend on any axioms
+'WeylChart.bdot_zero_right' does not depend on any axioms
+'WeylChart.bdot_xor_left' does not depend on any axioms
+'WeylChart.bdot_xor_right' does not depend on any axioms
+'WeylChart.sumBV_congr' does not depend on any axioms
+'WeylChart.sumBV_const_zero' does not depend on any axioms
+'WeylChart.sumBV_scale' depends on axioms: [propext]
+'WeylChart.sumBV_add' depends on axioms: [propext, Quot.sound]
+'WeylChart.sumBV_comm' depends on axioms: [propext, Quot.sound]
+'WeylChart.sumBV_delta_all_q' depends on axioms: [propext]
+'WeylChart.charSum_eq_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.weylChart_id_all_q' depends on axioms: [propext]
+'WeylChart.weylChart_pauli_basis_and_chirp_bridge_all_q' depends on axioms: [propext]
+'WeylChart.weylChart_parseval_biorthog_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.weylChart_phaseGate_right_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.weylChart_word_terminal_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.edroh_weylChart_defect_transport_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.dense_matmul_false_con_witness' does not depend on any axioms
+'WeylChart.bweight_bzero' does not depend on any axioms
+'WeylChart.bweight_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'WeylChart.bweight_le_of_bsub' depends on axioms: [propext, Quot.sound]
+'WeylChart.moebius_xor_all_q' does not depend on any axioms
+'WeylChart.moebius_const_false_all_q' does not depend on any axioms
+'WeylChart.moebius_const_all_q' depends on axioms: [propext]
+'WeylChart.moebius_subcube_congr_all_q' depends on axioms: [propext]
+'WeylChart.moebius_involution_all_q' does not depend on any axioms
+'WeylChart.rm_determined_by_low_weight_probes_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.shift_rm_and_top_degree_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.directional_derivative_degree_drop_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.bget_bzero_all_q' does not depend on any axioms
+'WeylChart.bget_bxor_all_q' does not depend on any axioms
+'WeylChart.bget_unitBV_all_q' depends on axioms: [propext]
+'WeylChart.unitBV_ne_bzero_all_q' depends on axioms: [propext]
+'WeylChart.bdot_unitBV_left_all_q' does not depend on any axioms
+'WeylChart.bget_ext_all_q' does not depend on any axioms
+'WeylChart.wordShift_from_boundary_probes_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.finEq_eq_true_iff' depends on axioms: [propext]
+'WeylChart.gf2Dot_congr' does not depend on any axioms
+'WeylChart.gf2Dot_zero_left' does not depend on any axioms
+'WeylChart.gf2Dot_zero_right' does not depend on any axioms
+'WeylChart.gf2Dot_xor_left' does not depend on any axioms
+'WeylChart.gf2Dot_xor_right' does not depend on any axioms
+'WeylChart.gf2Dot_delta_left' does not depend on any axioms
+'WeylChart.gf2Dot_scale_left' does not depend on any axioms
+'WeylChart.gf2Dot_assoc' depends on axioms: [propext]
+'WeylChart.incidence_invert_all_m' depends on axioms: [propext]
+'WeylChart.evalWordShift_eq_incidence_all_q' depends on axioms: [propext]
+'WeylChart.evalWordPhase_in_RM_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.wordPhase_top_degree_linear_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.zero_phase_words_force_zero_polys_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.library_unique_of_invertible_B_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.gauge_indistinguishable_of_singular_B_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.binary_tree_hit_count_le_pow2' depends on axioms: [propext, Quot.sound]
+'WeylChart.binary_tree_query_lower_bound' depends on axioms: [propext, Quot.sound]
+'WeylChart.weylChart_add_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.matMulBV_add_right_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.matMulBV_add_left_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.phaseGateMat_mul_all_q' depends on axioms: [propext]
+'WeylChart.hadamardWireMat_entries_all_q' does not depend on any axioms
+'WeylChart.hadamard_square_eq_two_id_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.weylChart_hadamard_right_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamardSandwich_eq_two_phaseGates_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.weylChart_hadamard_sandwich_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamard_single_slice_blindness_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamard_doublet_complementary_and_extract_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamard_pauli_XZ_gauge_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamard_pauli_ZX_gauge_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamard_wire_free_gauge_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.isRM_bget_all_q' depends on axioms: [propext, Quot.sound]
+'WeylChart.hadamard_sandwich_unique_with_anchor_all_q' depends on axioms: [propext, Quot.sound]

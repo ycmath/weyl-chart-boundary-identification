@@ -1,0 +1,10 @@
+[PASS] (q= 3, t=1, m= 5, L= 9): exact   35/  35 bits recovered in   35 binary queries (queries / single 4^q chart = 5.47e-01).
+[PASS] (q= 4, t=1, m= 7, L=11): exact   63/  63 bits recovered in   63 binary queries (queries / single 4^q chart = 2.46e-01).
+[PASS] (q= 4, t=2, m= 5, L= 9): exact   75/  75 bits recovered in   75 binary queries (queries / single 4^q chart = 2.93e-01).
+[PASS] (q= 4, t=3, m=12, L=15): exact  228/ 228 bits recovered in  228 binary queries (queries / single 4^q chart = 8.91e-01).
+[PASS] (q= 8, t=2, m=25, L=33): exact 1125/1125 bits recovered in 1125 binary queries (queries / single 4^q chart = 1.72e-02).
+[PASS] Unseen out-of-distribution generalization: 0/2048 errors on depth-65 words at q=8.
+[PASS] (q=16, t=2, m=15, L=29): exact 2295/2295 bits recovered in 2295 binary queries (queries / single 4^q chart = 5.34e-07).
+[PASS] Passive variable-length stream (q=6, t=2, m=14): exact recovery in 392 queries.
+[PASS] Converse singular-B witness: distinct libraries have identical 256-entry Weyl charts on all words.
+ALL DEEP BOUNDARY IDENTIFICATION CHECKS PASSED.

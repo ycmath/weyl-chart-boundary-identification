@@ -1,0 +1,5 @@
+[PASS] Parseval isometry & WCAtlas chirp bridge verified exactly across q=1,2,3 (all 4^q Pauli pairs).
+[PASS] Depth-40 non-Clifford RM(3,4) native Weyl execution == dense matrix product; EDROH false-CON = 0.
+[PASS] Exhaustive RM(2,4) (2047 nonzero polys): min Weyl chart distance = 64/256 = 2^(-2).
+[PASS] Exhaustive RM(3,4) (32767 nonzero polys): min Weyl chart distance = 32/256 = 2^(-3).
+ALL WEYL CHART NATIVE CHECKS PASSED.
