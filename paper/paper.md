@@ -1,238 +1,592 @@
 # Native Phase-Polynomial Execution, Optimal Deep Boundary Identification, and the Single-Hadamard Mixing Dichotomy on the Flat Weyl Operator Chart
 
-**Won Chul Yang** (independent researcher) — wcy0969@gmail.com
+Won Chul Yang<br>
+Independent Researcher, Republic of Korea<br>
+[wcy0969@gmail.com](mailto:wcy0969@gmail.com)
 
-**Public edition v1.0 (2026).** *(AI-collaborative release in the Dual-Rail Carrier Program.)*
-
----
+Public edition v1.0 (2026)<br>
+Companion Release 16 of the Dual-Rail Carrier Program<br>
+Concept DOI [10.5281/zenodo.24722581](https://doi.org/10.5281/zenodo.24722581)
 
 ## Abstract
 
-Companion paper #15 (`dual-rail-weyl-clifford-atlas`) [10] constructed a lossless, lesion-tolerant, epistemically self-diagnosing static holographic atlas for linear operators in $\mathbb{R}^{2^q \times 2^q}$. Here we pass from static operator storage to **unpacking-free holographic execution and non-backpropagative deep circuit identification**. First, we show that the unscaled flat Weyl operator chart $K_T(u, x) = (-1)^{\langle u, x\rangle_2} \sum_{y \in \mathbb{F}_2^q} (-1)^{\langle u, y\rangle_2} T_{y, x}$ defines a scaled Frobenius isometry mapping every Weyl–Pauli generator $X_a Z_b$ to the unit-modulus pure 2D Walsh wave $(-1)^{\langle u, a\rangle_2 \oplus \langle b, x\rangle_2} \in \{\pm 1\}$, bridges to the $r = 1$ MUOFI carrier of #15 by the single address chirp $(-1)^{\langle u, x\rangle_2}$, and executes arbitrary (Clifford and non-Clifford) phase-polynomial monomial gates $U_{a, P}|x\rangle = (-1)^{P(x)}|x \oplus a\rangle$ natively via $K_{T U_{a, P}}(u, x) = (-1)^{P(x) \oplus \langle u, a\rangle_2} K_T(u, x \oplus a)$ while preserving Epistemic Dual-Rail Operator Holography (EDROH) collision defects without false `CON` artifacts. Second, for an unknown library of $m$ degree-$t$ Reed–Muller phase-polynomial gates $\{(a_j, P_j)\}_{j=1}^m \subset \mathbb{F}_2^q \times \mathrm{RM}(t, q)$ composed inside $m$ words of **arbitrary depth $L$**, we prove that top-degree weight-$d$ Boolean algebraic normal form (ANF) coefficients are invariant under input translation $x \mapsto x \oplus a$, rendering top-degree word phase slices strictly $\mathbb{F}_2$-linear in the word parity incidence matrix $B \in \mathbb{F}_2^{m \times m}$ despite non-abelian intermediate path shifts. Top-down Reed–Muller degree peeling recovers all $m$ gates across all $2^q$ inputs using **exactly $Q = m(q + D_t)$ terminal binary boundary queries** ($D_t = D_{t, q} = \sum_{\ell=0}^{\min(t, q)} \binom{q}{\ell}$), independent of depth $L$ and matching our adaptive binary decision-tree lower bound with constant factor $1$; conversely, $\ker_{\mathbb{F}_2}(B) \neq \{0\}$ induces an explicit constant-phase gauge ambiguity across all $4^q$ entries. Third, we solve the **Single-Hadamard Mixing Extension Problem**: decomposing the unscaled wire-$r$ Hadamard $\tilde{H}^{(r)} = Z_{e_r} + X_{e_r}$ yields a 2-point Weyl butterfly and an exact dichotomy for $W = U_1 \tilde{H}^{(r)} U_2$ between single-slice zero-blindness plus a uniform $(q + 1 + D_{t, q-1})$-bit non-abelian gauge fiber ($t \ge 1$), and zero-blindness-free $O(q + D_t)$ paired-doublet recovery when anchored by pure-phase words. All 82 theorems are proved in full in the text and machine-checked in core Lean 4 (`v4.35.0`) with zero external dependencies, zero `sorry`, zero `native_decide`, and zero `Classical.choice`.
+A flat Weyl chart encodes an operator on $q$ binary wires by a Walsh transform of each column. We study which circuit parameters can be inferred from individual entries of this chart. Right multiplication by a signed translation permutes spatial addresses and changes a character sign. On a dual-rail encoding, a conditional exchange of the rails implements the sign and transports the collision defect exactly through words of any depth. For an ordered library of $m$ such gates with Boolean phases of degree at most $t$, let $D_t$ be the dimension of the binary Reed–Muller code of order $t$ on $q$ variables. If the known gate-occurrence parities of the observed words have rank $m$, their terminal signs determine the entire library in exactly $m(q+D_t)$ binary queries. Frequency differences determine the shifts, after which translation invariance of the highest remaining degree permits successive recovery of the phase coefficients. A binary decision-tree bound proves optimality, and a nonzero parity kernel gives indistinguishable libraries. Inserting one Hadamard between two gates changes the observations. Interference hides half of each frequency slice, and distinct factorizations can give the same operator. For $t\ge1$, complementary frequencies recover the left gate from $2(D_t+q-1)$ scalar entries when the right gate is known. The accompanying core Lean 4 development contains 82 audited theorems. Three exact Python replays test the constructions.
 
----
+**Keywords:** Weyl operators, Reed–Muller codes, Boolean Möbius inversion, query complexity, Hadamard interference, formal verification.
+
+**MSC 2020:** 81P68 (Primary); 94B05, 68Q12, 03B53, 68V20 (Secondary).
+
+<a id="sec-intro"></a>
 
 ## 1. Introduction
 
-Conventional neural and quantum-inspired operator learning updates internal parameters inside deep compositions $U_w = U_{i_L} \cdots U_{i_1}$ through iterative gradient backpropagation [15], storing $O(L)$ intermediate state activations or enduring barren-plateau variance decay across depth $L$. Classical holographic reduced representations (HRR) and vector symbolic architectures [13, 14] compress bindings into fixed-width vectors at the cost of $O(1/\sqrt{D})$ cross-talk noise, whereas stabilizer/Weyl phase-space formalisms [12, 16] and CNOT+phase synthesis methods [11] study circuit simulation and synthesis rather than information-theoretically optimal inverse identification of deep non-abelian gate libraries from sparse boundary probes.
+The observable in this paper is a signed coordinate of a circuit operator. The order of the gates in each measured word is known, but a library label can denote the same unknown gate at many positions and in several words. A query specifies a word, a frequency and an input address. The answer retains the global sign of the operator. This oracle models access to exact chart coefficients. Converting physical measurements into such coefficients is a separate problem.
 
-Within the Dual-Rail Carrier Program [1–10], companion #15 (`dual-rail-weyl-clifford-atlas`) [10] proved that the non-abelian connecting cocycle $c_{\mathrm{WC}} = y \smile x \sim xy \in H^2(V_4; \mathbb{F}_2)$ [7] induces $4^q$ mutually unbiased Weyl–Clifford operator frames on $\mathbb{R}^{2^q \times 2^q}$ together with $T_0$-safe dual-rail epistemic conflict (`CON`) diagnostics over $\mathbb{R}^2 = \mathrm{Fix}(P) \oplus \mathrm{Flip}(P)$ [2, 3, 8]. That work deliberately left open two dynamic questions:
+Companion Release 15 [[10](#ref-yang15)] relates the carry cocycle $c_{\mathrm{WC}}=y\smile x$, representing $xy\in H^2(V_4;\mathbb{F}_2)$ [[7](#ref-yang10)], to a Weyl–Clifford operator atlas. At carrier multiplicity one, its $4^q$ orthogonal signed arrays are flat relative to the coordinate basis. Its two rails carry the support and polarity used here. The dual-rail foundations develop negation cost, resolved epistemic states and the carry obstruction [[1](#ref-yang2), [2](#ref-yang3), [3](#ref-yang4), [4](#ref-yang6), [5](#ref-yang8), [6](#ref-yang9), [8](#ref-yang11), [9](#ref-yang14)]. An address chirp relates the atlas carrier to a chart in which the right action of each signed translation reads one spatial address.
 
-1. **Native Deep Execution & Inverse Identification:** Can non-commuting Clifford and non-Clifford phase-polynomial gates be executed directly in flat holographic coordinates without unpacking to $2^q \times 2^q$ matrices, and can an unknown $m$-gate library composed inside words of arbitrary depth $L$ be recovered **exactly in finite time** from boundary queries alone?
-2. **Hadamard Mixing Boundary:** What happens to native chart execution, single-slice boundary observability, and parameter identifiability the moment single-qubit Hadamard gates $H^{(r)}$ are inserted between phase-polynomial blocks?
+The inverse problem differs from stabilizer simulation [[12](#ref-aaronsongottesman2004)], discrete phase-space representation [[16](#ref-gross2006)], and phase-polynomial circuit synthesis [[11](#ref-amymaslovmosca2014)]. Here the word is specified and the gate parameters must be inferred. Holographic and hyperdimensional representations use distributed coordinates for binding [[13](#ref-plate1995), [14](#ref-kanerva2009)]. The present coordinates are invertible and the query count follows from the algebra of the gate family. Gradient concentration in variational circuits [[15](#ref-mcclean2018)] concerns a different observation model.
 
-### Contributions and Formal Verification Profile
+Section [2](#sec-chart) derives the right action and tracks the two rails. Section [3](#sec-peeling) gives a necessary and sufficient parity condition for recovery. Section [4](#sec-hadamard) determines both the information lost at one frequency and the information recovered by pairing two frequencies. Section [5](#sec-formal) records the formal statements and the finite replays.
 
-Every theorem in §§2–4 is proved completely below and formalized symbolically (universally quantified over register width $q$, Reed–Muller degree $t$, library size $m$, and circuit depth $L$) in core Lean 4 (`leanprover/lean4:v4.35.0`) inside `lean/weylchart/`:
+<a id="sec-chart"></a>
 
-- **§2 (`WeylChart.PhasePolyChart`):** Isometric flat Weyl operator chart $K_T$, exact address-chirp bridge to #15 [10], unpacking-free native right action for arbitrary Boolean phases $P : \mathbb{F}_2^q \to \mathbb{F}_2$ (including non-Clifford $t \ge 3$ gates such as CCZ/Toffoli phases), arbitrary-depth terminal word formula, and EDROH dual-rail defect invariance without false `CON` collisions (Theorems 2.1–2.3).
-- **§3 (`WeylChart.ReedMullerPeeling`, `WeylChart.BoundaryIdentifiability`):** Recursive all-$q$ Boolean Möbius involution, low-weight determination of $\mathrm{RM}(t, q)$ [17], Shift Top-Degree ANF Invariance, Top-Degree Word Parity Linearity, the **Optimal $Q = m(q + D_t)$ Deep Boundary Identification Theorem**, converse singular-$B$ gauge indistinguishability, the $M$-bit adaptive binary decision-tree query lower bound, and minimum Weyl-chart operator separation (Theorems 3.1–3.3 and Proposition 3.4).
-- **§4 (`WeylChart.HadamardMixing`):** Exact 2-point right Hadamard butterfly on the Weyl chart, closed-form two-path $\{0, \pm 2\}$ sandwich interference law, single-slice zero-blindness, the free $(q + 1 + D_{t, q-1})$-bit non-abelian gauge equivalence group, and $O(q + D_t)$ paired-doublet complementary recovery under anchor access (Theorems 4.1–4.3).
+## 2. The flat Weyl chart and its right action
 
-Across all **82 public Lean theorems**, **35** are strictly axiom-free, **13** depend only on `[propext]`, **34** depend only on `[propext, Quot.sound]`, and **0** invoke `Classical.choice`, `sorryAx`, or `Lean.ofReduceBool`.
+Set $V=\mathbb{F}_2^q$ and $N=2^q$, allowing $q=0$. Write $0_q$ for the zero vector, $e_r$ for the unit vector at wire $0\le r<q$, and $\oplus$ for addition in $V$ or $\mathbb{F}_2$. The pairing is $\langle u,x\rangle_2=\bigoplus_{r=0}^{q-1}u_rx_r$ and $\chi_u(x)=(-1)^{\langle u,x\rangle_2}$. We index a matrix entry by its output row and input column.
 
----
+<a id="def-chart"></a>
 
-## 2. The Flat Weyl Operator Chart and Unpacking-Free Native Execution
+**Definition 1 (Flat Weyl chart).** For $T\in\mathbb{Z}^{N\times N}$, its unscaled chart has entries
 
-Let $N = 2^q$ and identify computational basis indices with $\mathbb{F}_2^q$ (`BV q`), equipped with bitwise XOR $x \oplus y$ (`bxor`), standard $\mathbb{F}_2$ dot product $\langle u, x\rangle_2 = \bigoplus_{r=0}^{q-1} u_r x_r$ (`bdot`), and character sign $\mathrm{pm1}(b) = (-1)^b \in \{\pm 1\}$. Note the standard character sum $\sum_{v \in \mathbb{F}_2^q} (-1)^{\langle v, w\rangle_2} = 2^q \delta_{w, 0_q}$ (`charSum_eq_all_q`), proved by induction on $q$ via $(1 + (-1)^{w_0}) \sum_{v'} (-1)^{\langle v', w'\rangle_2}$. For an integer operator $T \in \mathbb{Z}^{N \times N}$ with entries $T_{y, x}$, define the **unscaled flat Weyl operator chart** (`weylChart`):
-$$K_T(u, x) := (-1)^{\langle u, x\rangle_2} \sum_{y \in \mathbb{F}_2^q} (-1)^{\langle u, y\rangle_2} T_{y, x}, \qquad (u, x) \in \mathbb{F}_2^q \times \mathbb{F}_2^q.$$
-Setting $E(T) := \frac{1}{N} K_T$ gives the normalized isometric chart satisfying $\|E(T)\|_F = \|T\|_F$ and exact inverse $T_{y, x} = \frac{1}{N} \sum_{u \in \mathbb{F}_2^q} (-1)^{\langle u, y \oplus x\rangle_2} K_T(u, x)$.
+<a id="eq-chart"></a>
 
-**Theorem 2.1 (Isometric Flat Weyl Chart & Chirp Bridge — `weylChart_id_all_q`, `weylChart_pauli_basis_and_chirp_bridge_all_q`, `weylChart_parseval_biorthog_all_q`).**  
-*For every $q \ge 0$ and all $a, b, a_1, b_1, a_2, b_2, u, x \in \mathbb{F}_2^q$, let $(X_a Z_b)_{y, x} = \mathbf{1}_{y = x \oplus a} (-1)^{\langle b, x\rangle_2}$ (`pauliMat`). Then:*
-1. *$K_{I_N}(u, x) = 1$ identically across $(\mathbb{F}_2^q)^2$.*
-2. *$K_{X_a Z_b}(u, x) = (-1)^{\langle u, a\rangle_2 \oplus \langle b, x\rangle_2} \in \{\pm 1\}$ is a unit-modulus pure 2D Walsh character, and multiplying by the single address chirp $(-1)^{\langle u, x\rangle_2}$ yields*
-   $$(-1)^{\langle u, x\rangle_2} K_{X_a Z_b}(u, x) = (-1)^{\langle u, x \oplus a\rangle_2 \oplus \langle x, b\rangle_2},$$
-   *recovering the exact $r = 1$ mutually unbiased operator-frame (`wcEntry`) carrier of companion #15 [10].*
-3. *Exact Frobenius/Parseval biorthogonality holds:*
-   $$\sum_{u \in \mathbb{F}_2^q} \sum_{x \in \mathbb{F}_2^q} K_{X_{a_1} Z_{b_1}}(u, x) K_{X_{a_2} Z_{b_2}}(u, x) = \begin{cases} 4^q & \text{if } a_1 = a_2 \text{ and } b_1 = b_2, \\ 0 & \text{otherwise.} \end{cases}$$
+$$
+K_T(u,x)=(-1)^{\langle u,x\rangle_2}\sum_{y\in V}(-1)^{\langle u,y\rangle_2}T_{y,x}
+         =\sum_{y\in V}\chi_u(y\oplus x)T_{y,x}.
+\tag{2.1}
+$$
 
-*Proof.* (1) For $T = I_N$, $T_{y, x} = \mathbf{1}_{y = x}$, so $\sum_{y \in \mathbb{F}_2^q} (-1)^{\langle u, y\rangle_2} \mathbf{1}_{y = x} = (-1)^{\langle u, x\rangle_2}$ and $K_{I_N}(u, x) = (-1)^{\langle u, x\rangle_2 \oplus \langle u, x\rangle_2} = (-1)^0 = 1$.  
-(2) For $T = X_a Z_b$, only the single index $y = x \oplus a$ contributes to the sum over $y$, yielding
-$$K_{X_a Z_b}(u, x) = (-1)^{\langle u, x\rangle_2} (-1)^{\langle u, x \oplus a\rangle_2} (-1)^{\langle b, x\rangle_2} = (-1)^{\langle u, x \oplus (x \oplus a)\rangle_2 \oplus \langle b, x\rangle_2} = (-1)^{\langle u, a\rangle_2 \oplus \langle b, x\rangle_2}.$$
-Multiplying by $(-1)^{\langle u, x\rangle_2}$ adds $\langle u, x\rangle_2$ to the exponent; since $\langle u, x\rangle_2 \oplus \langle u, a\rangle_2 = \langle u, x \oplus a\rangle_2$ and $\langle b, x\rangle_2 = \langle x, b\rangle_2$, this equals $(-1)^{\langle u, x \oplus a\rangle_2 \oplus \langle x, b\rangle_2}$.  
-(3) By (2), $K_{X_{a_1} Z_{b_1}}(u, x) K_{X_{a_2} Z_{b_2}}(u, x) = (-1)^{\langle u, a_1 \oplus a_2\rangle_2} (-1)^{\langle x, b_1 \oplus b_2\rangle_2}$. Summing independently over $u \in \mathbb{F}_2^q$ and $x \in \mathbb{F}_2^q$ via character orthogonality gives $(2^q \delta_{a_1, a_2})(2^q \delta_{b_1, b_2}) = 4^q \delta_{a_1, a_2} \delta_{b_1, b_2}$. ∎
+The same formula extends linearly to real matrices. We use the ordinary Frobenius inner product $\langle S,T\rangle_F=\sum_{y,x}S_{y,x}T_{y,x}$.
 
-Now consider any **phase-polynomial monomial unitary** $U_{a, P}$ (`phaseGateMat`), defined for $a \in \mathbb{F}_2^q$ and an arbitrary Boolean phase function $P : \mathbb{F}_2^q \to \mathbb{F}_2$ by
-$$(U_{a, P})_{z, x} = \mathbf{1}_{z = x \oplus a} (-1)^{P(x)}, \qquad U_{a, P}|x\rangle = (-1)^{P(x)} |x \oplus a\rangle.$$
-When $\deg(P) \le 1$, $U_{a, P}$ spans the Pauli/permutation group; when $\deg(P) \le 2$, $U_{a, P}$ spans the CNOT/CZ/phase Clifford monomial subgroup [11, 12]; when $\deg(P) \ge 3$ (e.g., CCZ with $P(x) = x_0 x_1 x_2$), $U_{a, P}$ is **non-Clifford** and universal when combined with Hadamard gates.
+<a id="lem-characters"></a>
 
-**Theorem 2.2 (Unpacking-Free Native Right Composition & Arbitrary-Depth Word Law — `weylChart_phaseGate_right_all_q`, `weylChart_word_terminal_all_q`).**  
-*For every $q \ge 0$, every integer operator $T : \mathbb{F}_2^q \times \mathbb{F}_2^q \to \mathbb{Z}$, every shift $a \in \mathbb{F}_2^q$, and every Boolean function $P : \mathbb{F}_2^q \to \mathbb{F}_2$:*
-$$K_{T U_{a, P}}(u, x) = (-1)^{P(x) \oplus \langle u, a\rangle_2} K_T(u, x \oplus a).$$
-*Consequently, for any gate word $w = [g_1, \dots, g_L]$ of arbitrary depth $L \ge 0$ with $g_r = (a^{(r)}, P^{(r)})$ acting sequentially on $|x\rangle$ ($U_w = U_{g_L} \cdots U_{g_1}$, formalized via `execWordMat`), define the accumulated shift $A_w := \bigoplus_{r=1}^L a^{(r)}$ (`evalWordShift`) and path-translated word phase $Q_w(x) := \bigoplus_{r=1}^L P^{(r)}(x \oplus A_{<r})$ where $A_{<r} = \bigoplus_{\ell=1}^{r-1} a^{(\ell)}$ (`evalWordPhase`). Then for all $(u, x) \in (\mathbb{F}_2^q)^2$:*
-$$K_{U_w}(u, x) = (-1)^{Q_w(x) \oplus \langle u, A_w\rangle_2}.$$
+**Lemma 1 (Character orthogonality).** For $v\in V$, $\sum_{u\in V}\chi_u(v)=N\mathbf{1}_{v=0_q}$.
 
-*Proof.* For each $(y, x) \in (\mathbb{F}_2^q)^2$, matrix multiplication gives $(T U_{a, P})_{y, x} = \sum_{z \in \mathbb{F}_2^q} T_{y, z} \mathbf{1}_{z = x \oplus a} (-1)^{P(x)} = (-1)^{P(x)} T_{y, x \oplus a}$. Substituting into $K_{T U_{a, P}}(u, x)$ and factoring out $(-1)^{P(x)}$ yields
-$$K_{T U_{a, P}}(u, x) = (-1)^{\langle u, x\rangle_2 \oplus P(x)} \sum_{y \in \mathbb{F}_2^q} (-1)^{\langle u, y\rangle_2} T_{y, x \oplus a} = (-1)^{P(x) \oplus \langle u, a\rangle_2} K_T(u, x \oplus a),$$
-since $\langle u, x\rangle_2 = \langle u, a\rangle_2 \oplus \langle u, x \oplus a\rangle_2$. For the arbitrary-depth word formula, we induct on the list $w$: when $w = []$, $U_{[]} = I_N$, $A_{[]} = 0_q$, $Q_{[]}(x) = 0$, and $K_{I_N}(u, x) = 1 = (-1)^0$ by Theorem 2.1(1). For $w = g_1 :: w'$ with $g_1 = (a^{(1)}, P^{(1)})$, sequential execution satisfies $U_{g_1 :: w'} = U_{w'} U_{a^{(1)}, P^{(1)}}$, $A_{g_1 :: w'} = a^{(1)} \oplus A_{w'}$, and $Q_{g_1 :: w'}(x) = P^{(1)}(x) \oplus Q_{w'}(x \oplus a^{(1)})$. Applying the first identity with $T = U_{w'}$ and invoking the induction hypothesis at $(u, x \oplus a^{(1)})$ gives
-$$K_{U_{g_1 :: w'}}(u, x) = (-1)^{P^{(1)}(x) \oplus \langle u, a^{(1)}\rangle_2} (-1)^{Q_{w'}(x \oplus a^{(1)}) \oplus \langle u, A_{w'}\rangle_2} = (-1)^{Q_{g_1 :: w'}(x) \oplus \langle u, A_{g_1 :: w'}\rangle_2}. \quad \blacksquare$$
+*Proof.* At $v=0_q$ every summand is one, including on the unique element of $\mathbb{F}_2^0$. Otherwise choose $r$ with $v_r=1$. Pair $u$ with $u\oplus e_r$. The two signs cancel and the pairing has no fixed point. ∎
 
-Crucially, native execution in Theorem 2.2 also solves the **epistemic defect transport** problem for superposed holographic memories [2, 3, 4, 8, 9, 10]. Recall from #15 [10] that an EDROH dual-rail cell $w = (w^+, w^-) = (s + p, s - p)$ encodes epistemic support $s \in \mathrm{Fix}(P)$ and signed operator value $p \in \mathrm{Flip}(P)$ [2, 3] with scaled defect $\Delta_2(w) = (w^+ + w^-) - |w^+ - w^-| = 2(s - |p|) \ge 0$. Under dense matrix multiplication $(T U)_{y, x} = \sum_z T_{y, z} U_{z, x}$, naive triangle-inequality certificate propagation $|T||U|$ injects spurious positive defects (`CON` false alarms) whenever multiple nonzero columns interfere. By contrast, on the Weyl chart each gate $U_{a, P}$ acts by a pure address bijection $x \mapsto x \oplus a$ plus conditional monotone rail swap $(w^+, w^-) \mapsto (w^-, w^+)$ (`dualWeylStep`):
+<a id="thm-isometry"></a>
 
-**Theorem 2.3 (Exact EDROH Defect Invariance Without False `CON` — `edroh_weylChart_defect_transport_all_q`, `dense_matmul_false_con_witness`).**  
-*For every dual-rail Weyl state $W : \mathbb{F}_2^q \times \mathbb{F}_2^q \to \mathbb{Z} \times \mathbb{Z}$, every gate $(a, P)$, and every $(u, x) \in (\mathbb{F}_2^q)^2$, let $W' = \mathrm{dualWeylStep}(W, a, P)$. Then decoded support is strictly transported, decoded polarity transforms by $(-1)^{P(x) \oplus \langle u, a\rangle_2}$, and the epistemic collision defect satisfies*
-$$\Delta_2\big(W'(u, x)\big) = \Delta_2\big(W(u, x \oplus a)\big)$$
-*with zero arithmetic negations and zero false `CON` creation. Conversely, dense inner-product certificate propagation on $A = (1, 1)$ and $B = (1, -1)^\top$ yields $|1|\cdot|1| + |1|\cdot|-1| - |1\cdot 1 + 1\cdot(-1)| = 2 > 0$ despite conflict-free inputs.*
+**Theorem 2.1 (Isometry and the atlas chirp).** Let $(X_aZ_b)_{y,x}=\mathbf{1}_{y=x\oplus a}\chi_b(x)$, where $a,b\in V$. The chart has the following properties.
 
-*Proof.* Write $(w^+, w^-) = W(u, x \oplus a)$ and $\sigma = P(x) \oplus \langle u, a\rangle_2 \in \{0, 1\}$. By definition of `dualWeylStep`, $W'(u, x) = (w^+, w^-)$ if $\sigma = 0$ and $(w^-, w^+)$ if $\sigma = 1$ (a pure coordinate wire permutation with $\mathrm{dec}(P) = 0$ [8]). In either branch, $w'^+ + w'^- = w^+ + w^-$, $w'^+ - w'^- = (-1)^\sigma (w^+ - w^-)$, and $|w'^+ - w'^-| = |w^+ - w^-|$, so $\Delta_2(W'(u, x)) = (w^+ + w^-) - |w^+ - w^-| = \Delta_2(W(u, x \oplus a))$. For $A = (1, 1)$ and $B = (1, -1)^\top$, every scalar input has zero defect ($|a_i| - |a_i| = 0$, $|b_i| - |b_i| = 0$), whereas $|1|\cdot|1| + |1|\cdot|-1| - |1\cdot 1 + 1\cdot(-1)| = 2 - 0 = 2 > 0$. ∎
+(i) $K_{I_N}(u,x)=1$ and $K_{X_aZ_b}(u,x)=(-1)^{\langle u,a\rangle_2\oplus\langle b,x\rangle_2}$. Multiplication by the address chirp gives the $r=1$ carrier of Companion Release 15 [[10](#ref-yang15)] through the identity
 
----
+$$
+\chi_u(x)K_{X_aZ_b}(u,x)=(-1)^{\langle u,x\oplus a\rangle_2\oplus\langle x,b\rangle_2}.
+$$
 
-## 3. Optimal $m(q + D_t)$ Deep Boundary Identification via Reed–Muller Peeling
+(ii) For real $S,T$ the inversion and Parseval formulas are
 
-For integers $t, n \ge 0$, write $D_{t, n} := \sum_{\ell=0}^{\min(t, n)} \binom{n}{\ell}$ (using the standard convention $\binom{n}{\ell} = 0$ for $\ell > n$). Suppose an unknown library $\mathcal{L} = \{(a_j, P_j)\}_{j=1}^m$ consists of $m$ gates on $q$ wires whose phase polynomials lie in the $t$-th order binary Reed–Muller space $\mathrm{RM}(t, q)$ [17] of algebraic degree $\le t$, with dimension
-$$D_t := D_{t, q} = \sum_{\ell=0}^{\min(t, q)} \binom{q}{\ell}, \qquad M := m(q + D_t) = \log_2 \big|(\mathbb{F}_2^q \times \mathrm{RM}(t, q))^m\big|.$$
-An observer cannot inspect individual gates or intermediate circuit layers; instead, for compiled words $w_p = (i_{p, 1}, \dots, i_{p, L_p}) \in \{0, \dots, m-1\}^{L_p}$ of **arbitrary depth $L_p$**, the observer may query binary signs $K_{U_{w_p}}(u, x) \in \{\pm 1\}$ at chosen boundary pairs $(u, x)$.
+<a id="eq-parseval"></a>
 
-At first sight, recovering $\{P_j\}$ from deep words looks severely nonlinear: in $Q_{w_p}(x) = \bigoplus_{r=1}^{L_p} P_{i_{p, r}}(x \oplus A_{p, <r})$, each gate polynomial is evaluated at a path-shifted input $x \oplus A_{p, <r}$ that depends on the shifts of all earlier gates in the word, expanding monomials $x^S$ into lower-degree cross-terms $(x \oplus a)^S = \bigoplus_{T \subseteq S} x^T a^{S \setminus T}$. Our key observation is that **the top-degree term $T = S$ has coefficient $a^\emptyset = 1$, independent of the shift $a$**.
+$$
+T_{y,x}=\frac1N\sum_{u\in V}\chi_u(y\oplus x)K_T(u,x),
+ \qquad \langle K_S,K_T\rangle_F=N\langle S,T\rangle_F .
+\tag{2.2}
+$$
 
-### 3.1 Symbolic Boolean Möbius Transform & Shift Top-Degree Invariance
+In particular, the inner product of the charts of $X_{a_1}Z_{b_1}$ and $X_{a_2}Z_{b_2}$ is $4^q\mathbf{1}_{a_1=a_2}\mathbf{1}_{b_1=b_2}$.
 
-Define the subcube partial order $y \preceq s$ (`bsub`), Hamming weight $|s| \in \{0, \dots, q\}$ (`bweight`), and recursive Boolean Möbius (ANF) transform $\mu(f)(s) = \bigoplus_{y \preceq s} f(y)$ (`moebius`), with $P \in \mathrm{RM}(t, q)$ (`isRM t P`) iff $\mu(P)(s) = 0$ for all $|s| > t$.
+*Proof.* Only $y=x\oplus a$ contributes to the Pauli column in [(2.1)](#eq-chart). Its value is $\chi_u(a)\chi_b(x)$, and $a=b=0_q$ gives the identity. Multiplying by $\chi_u(x)$ proves the chirp formula. For inversion, substitute [(2.1)](#eq-chart) in the sum over $u$. The coefficient of $T_{z,x}$ before division by $N$ is $\sum_u\chi_u(y\oplus z)=N\mathbf{1}_{y=z}$ by Lemma [1](#lem-characters). Expanding $\sum_{u,x}K_S(u,x)K_T(u,x)$ gives the same coefficient multiplying $S_{y,x}T_{z,x}$, proving Parseval. For the Pauli charts the inner product factors as $\sum_u\chi_u(a_1\oplus a_2)\sum_x\chi_x(b_1\oplus b_2)$. Applying the lemma twice gives the stated $4^q$. ∎
 
-**Theorem 3.1 (All-$q$ Boolean Möbius Involution & Low-Weight Uniqueness — `moebius_involution_all_q`, `rm_determined_by_low_weight_probes_all_q`).**  
-*For every $q \ge 0$ and every $f : \mathbb{F}_2^q \to \mathbb{F}_2$, $\mu(\mu(f)) = f$ identically. Consequently, for every $t \ge 0$, any two polynomials $P_1, P_2 \in \mathrm{RM}(t, q)$ satisfying $P_1(x) = P_2(x)$ on the $D_t$ low-weight inputs $\{x \in \mathbb{F}_2^q : |x| \le t\}$ satisfy $P_1(x) = P_2(x)$ across all $2^q$ inputs in $\mathbb{F}_2^q$.*
+<a id="rem-norm"></a>
 
-*Proof.* We induct on $q$ for $\mu(\mu(f)) = f$. At $q = 0$, $\mathbb{F}_2^0 = \{()\}$ and $\mu(f)(()) = f(())$. Suppose the claim holds at $q$, and for $f : \mathbb{F}_2^{q+1} \to \mathbb{F}_2$ write $f_b(x') := f(b, x')$ ($b \in \mathbb{F}_2, x' \in \mathbb{F}_2^q$). By recursive definition, $\mu(f)(0, s') = \mu(f_0)(s')$ and $\mu(f)(1, s') = \mu(f_0)(s') \oplus \mu(f_1)(s')$. Applying $\mu$ a second time and using $\mathbb{F}_2$-linearity of $\mu$ together with the induction hypothesis gives $\mu(\mu(f))(0, x') = \mu(\mu(f_0))(x') = f_0(x')$ and
-$$\mu(\mu(f))(1, x') = \mu(\mu(f_0))(x') \oplus \big(\mu(\mu(f_0))(x') \oplus \mu(\mu(f_1))(x')\big) = f_0(x') \oplus f_0(x') \oplus f_1(x') = f_1(x').$$
-Now let $P_1, P_2 \in \mathrm{RM}(t, q)$ agree on $\{y : |y| \le t\}$. For $|s| \le t$, every submask $y \preceq s$ satisfies $|y| \le |s| \le t$ (`bweight_le_of_bsub`), so $\mu(P_1)(s) = \bigoplus_{y \preceq s} P_1(y) = \bigoplus_{y \preceq s} P_2(y) = \mu(P_2)(s)$; for $|s| > t$, $\mu(P_1)(s) = 0 = \mu(P_2)(s)$ since $P_1, P_2 \in \mathrm{RM}(t, q)$. Thus $\mu(P_1) = \mu(P_2)$, and applying $\mu$ yields $P_1 = \mu(\mu(P_1)) = \mu(\mu(P_2)) = P_2$. ∎
+**Remark 1 (Normalization).** With ordinary Frobenius norms on both spaces the isometric chart is $K_T/\sqrt N$. The earlier normalization $E(T)=K_T/N$ satisfies $\|E(T)\|_F=\|T\|_F/\sqrt N$, so its source norm is the normalized Hilbert–Schmidt norm. Inversion uses the factor $1/N$ in [(2.2)](#eq-parseval).
 
-**Theorem 3.2 (Shift Top-Degree Invariance, Degree Drop & Word Parity Linearity — `shift_rm_and_top_degree_all_q`, `directional_derivative_degree_drop_all_q`, `wordPhase_top_degree_linear_all_q`).**  
-*For every $q \ge 0$, every degree $d \ge 0$, every $P \in \mathrm{RM}(d, q)$, and every shift $a \in \mathbb{F}_2^q$:*
-1. *The translated function $x \mapsto P(x \oplus a)$ belongs to $\mathrm{RM}(d, q)$, and for every top-degree mask $s \in \mathbb{F}_2^q$ with $|s| = d$,*
-   $$\mu\big(x \mapsto P(x \oplus a)\big)(s) = \mu(P)(s).$$
-2. *For $P \in \mathrm{RM}(d + 1, q)$, the directional derivative $x \mapsto P(x \oplus a) \oplus P(x)$ lies strictly in $\mathrm{RM}(d, q)$.*
-3. *For any library $\mathcal{L} : \mathrm{Fin}\; m \to \mathrm{PhaseGate}\; q$ with $P_j \in \mathrm{RM}(d, q)$ and any index word $\mathrm{iw} : \mathrm{List}(\mathrm{Fin}\; m)$ with mod-$2$ gate occurrence vector $\pi(\mathrm{iw})_j \equiv \#\{r : \mathrm{iw}_r = j\} \pmod 2$ (`wordParity`), every weight-$d$ ANF coefficient of the compiled word phase is strictly $\mathbb{F}_2$-linear in $\pi(\mathrm{iw})$:*
-   $$\mu(Q_{\mathrm{iw}})(s) = \bigoplus_{j=0}^{m-1} \pi(\mathrm{iw})_j \, \mu(P_j)(s) \qquad (\forall |s| = d).$$
+<a id="def-word"></a>
 
-*Proof.* (1) We induct on $q$ universally over $d \ge 0$. At $q = 0$, $a = ()$ so $P(x \oplus a) = P(x)$. For $q + 1$, write $a = (a_0, a')$, $P_b(x') = P(b, x')$, and $\tilde{P}(x) = P(x \oplus a)$ so $\tilde{P}_b(x') = P_{b \oplus a_0}(x' \oplus a')$. From $\mu(P)(0, s') = \mu(P_0)(s')$ and $\mu(P)(1, s') = \mu(P_0 \oplus P_1)(s')$:
-- If $d = 0$, $P \in \mathrm{RM}(0, q+1)$ forces $\mu(P_0 \oplus P_1)(s') = 0$ for all $s'$, so $P_0 = P_1 \in \mathrm{RM}(0, q)$ by Theorem 3.1; by induction $P_0(\cdot \oplus a') = P_0$ is constant, hence $\tilde{P} = P$.
-- If $d = d' + 1 \ge 1$, then $P_0, P_1 \in \mathrm{RM}(d, q)$ and $D := P_0 \oplus P_1 \in \mathrm{RM}(d', q)$. Since $P_{a_0} \oplus P_{1 \oplus a_0} = D$ for both $a_0 \in \{0, 1\}$, we have $\mu(\tilde{P})(1, s') = \mu(D(\cdot \oplus a'))(s')$, which by the induction hypothesis on $D \in \mathrm{RM}(d', q)$ vanishes for $|(1, s')| = 1 + |s'| > d$ ($|s'| > d'$) and equals $\mu(D)(s') = \mu(P)(1, s')$ when $1 + |s'| = d$ ($|s'| = d'$). On the $0$-slice, $\mu(\tilde{P})(0, s') = \mu(P_{a_0}(\cdot \oplus a'))(s')$ vanishes for $|s'| > d$ by induction on $P_{a_0} \in \mathrm{RM}(d, q)$, and at $|(0, s')| = |s'| = d$ equals $\mu(P_{a_0})(s')$; if $a_0 = 0$ this is $\mu(P_0)(s') = \mu(P)(0, s')$, while if $a_0 = 1$, $|s'| = d > d'$ implies $\mu(P_0 \oplus P_1)(s') = 0$, so $\mu(P_1)(s') = \mu(P_0)(s') = \mu(P)(0, s')$.
+**Definition 2 (Signed translations and words).** A phase-polynomial monomial gate is the signed translation specified by a shift $a\in V$ and a Boolean function $P:V\to\mathbb{F}_2$ by
 
-(2) For $P \in \mathrm{RM}(d+1, q)$, $\Delta_a P(x) := P(x \oplus a) \oplus P(x) \in \mathrm{RM}(d+1, q)$ by (1) and $\mathbb{F}_2$-linearity of $\mu$. At every $|s| = d + 1$, (1) gives $\mu(\Delta_a P)(s) = \mu(P)(s) \oplus \mu(P)(s) = 0$, so $\mu(\Delta_a P)(s) = 0$ for all $|s| > d$.  
-(3) Induct on $\mathrm{iw}$: for `[]`, $Q_{[]} \equiv 0$ and $\pi([])_j = 0$. For $j_0 :: \mathrm{iw}'$, $Q_{j_0 :: \mathrm{iw}'}(x) = P_{j_0}(x) \oplus Q_{\mathrm{iw}'}(x \oplus a_{j_0})$ with $Q_{\mathrm{iw}'} \in \mathrm{RM}(d, q)$ by (1). For $|s| = d$, $\mathbb{F}_2$-linearity of $\mu$, (1), and the induction hypothesis give
-$$\mu(Q_{j_0 :: \mathrm{iw}'})(s) = \mu(P_{j_0})(s) \oplus \mu(Q_{\mathrm{iw}'})(s) = \mu(P_{j_0})(s) \oplus \bigoplus_{j=0}^{m-1} \pi(\mathrm{iw}')_j \mu(P_j)(s) = \bigoplus_{j=0}^{m-1} \pi(j_0 :: \mathrm{iw}')_j \mu(P_j)(s). \quad \blacksquare$$
+<a id="eq-gate"></a>
 
-### 3.2 Exact Two-Stage Peeling Algorithm, Converse Necessity, and Query Optimality
+$$
+(U_{a,P})_{z,x}=\mathbf{1}_{z=x\oplus a}(-1)^{P(x)},\qquad
+ U_{a,P}|x\rangle=(-1)^{P(x)}|x\oplus a\rangle .
+\tag{2.3}
+$$
 
-Given $k$ probe words $w_0, \dots, w_{k-1}$ with parity incidence matrix $B_{p, j} := \pi(w_p)_j \in \mathbb{F}_2^{k \times m}$ admitting an $\mathbb{F}_2$ left-inverse $B^-$ ($B^- B = I_m$, i.e., $\mathrm{rank}_{\mathbb{F}_2}(B) = m$; when $k = m$, $B^- = B^{-1}$):
+For an ordered library $\mathcal{L}=((a_j,P_j))_{j=0}^{m-1}$ write $U_j=U_{a_j,P_j}$. A word $w=(j_1,\ldots,j_L)$ applies $j_1$ first, so $U_w=U_{j_L}\cdots U_{j_1}$ and $U_\varepsilon=I_N$ for the empty word. Define
 
-- **Stage 1 (Shift Recovery from $m \cdot q$ differential probes + shared origin probe):** For each word $w_p$, query $K_{U_{w_p}}(0_q, 0_q) = (-1)^{Q_{w_p}(0_q)}$ and $K_{U_{w_p}}(e_r, 0_q) = (-1)^{Q_{w_p}(0_q) \oplus (A_{w_p})_r}$ for $r = 0, \dots, q-1$. Their product isolates $(A_{w_p})_r$, and $a_j = \bigoplus_p B^-_{j, p} A_{w_p}$ recovers all $m$ gate shifts exactly.
-- **Stage 2 (Top-Down RM Peeling from $m(D_t - 1)$ remaining low-weight probes):** Query $K_{U_{w_p}}(0_q, x) = (-1)^{Q_{w_p}(x)}$ on $0 < |x| \le t$ (reusing $x = 0_q$ from Stage 1). Apply the subcube Möbius transform to obtain $\mu(Q_{w_p})(s)$ for all $|s| \le t$. Peel from $d = t$ down to $d = 0$: at degree $d$, all gate ANF coefficients of weight $> d$ and all gate shifts $\{a_j\}$ are **already known**, so their exact path-shifted contributions to weight-$d$ coefficients along $w_p$ can be subtracted, leaving the purely linear system $\bigoplus_j B_{p, j} \mu(P_j)(s) = \mathrm{res}_p(s)$ solved by $B^-$.
+<a id="eq-prefix"></a>
 
-The per-word query count is $D_t$ probes $(0_q, x)$ for $|x| \le t$ (which includes $(0_q, 0_q)$) plus $q$ probes $(e_r, 0_q)$ for $r \in \mathrm{Fin}\; q$, totaling **$(q + D_t)$ binary queries per word**, or **$Q = m(q + D_t)$ queries across $m$ independent words**—strictly equal to the combinatorial parameter bit-count $M = m(q + D_t)$ regardless of circuit depth $L$.
+$$
+A_{<r}=\bigoplus_{\ell<r}a_{j_\ell},\qquad
+ A_w=\bigoplus_{r=1}^L a_{j_r},\qquad
+ Q_w(x)=\bigoplus_{r=1}^L P_{j_r}(x\oplus A_{<r}).
+\tag{2.4}
+$$
 
-**Theorem 3.3 (Deep Boundary Identification, Converse Gauge Necessity & Adaptive Query Lower Bound — `wordShift_from_boundary_probes_all_q`, `library_unique_of_invertible_B_all_q`, `gauge_indistinguishable_of_singular_B_all_q`, `binary_tree_query_lower_bound`).**  
-1. *(Sufficiency, all $q, t, m, k, L$): Let $\mathcal{L}_1, \mathcal{L}_2 : \mathrm{Fin}\; m \to \mathrm{PhaseGate}\; q$ have phases in $\mathrm{RM}(t, q)$, and let $w_0, \dots, w_{k-1}$ have $\mathbb{F}_2$-left-invertible parity matrix $B$. If $\mathcal{L}_1$ and $\mathcal{L}_2$ agree on $(e_r, 0_q)$ ($r \in \mathrm{Fin}\; q$) and $(0_q, x)$ ($|x| \le t$) across $w_0, \dots, w_{k-1}$, then $a^{(1)}_j = a^{(2)}_j$ and $P^{(1)}_j(x) = P^{(2)}_j(x)$ for all $j \in \mathrm{Fin}\; m$ and all $x \in \mathbb{F}_2^q$.*
-2. *(Converse Necessity): If $\ker_{\mathbb{F}_2}(B)$ contains a nonzero vector $c \in \mathbb{F}_2^m \setminus \{0\}$, then perturbing $P_j(x) \mapsto P_j(x) \oplus c_j$ produces a distinct library $\mathcal{L}' \neq \mathcal{L}$ in $(\mathbb{F}_2^q \times \mathrm{RM}(t, q))^m$ such that $K_{U'_{w_p}}(u, x) = K_{U_{w_p}}(u, x)$ across **all $4^q$ entries** $(u, x) \in (\mathbb{F}_2^q)^2$ for every probe word $w_p$.*
-3. *(Information-Theoretic Optimality): For any query set $\mathcal{Q}$, any binary oracle $\mathcal{O} : \mathrm{BV}\; M \to \mathcal{Q} \to \mathrm{Bool}$, and any adaptive binary decision tree $T$ (`BinDecisionTree`) of query depth $\mathrm{treeDepth}(T) < M$, the number of parameter vectors $\theta \in \mathrm{BV}\; M$ recovered by $T$ is at most $2^{\mathrm{treeDepth}(T)} < 2^M$; hence no adaptive binary query algorithm using fewer than $M = m(q + D_t)$ queries can identify all libraries in $(\mathbb{F}_2^q \times \mathrm{RM}(t, q))^m$.*
+An empty sum is zero. In particular $U_w=U_{A_w,Q_w}$, since before gate $j_r$ the input address has moved to $x\oplus A_{<r}$. Equivalently, prepending $j_0$ to $w'$ gives $U_{(j_0,w')}=U_{w'}U_{j_0}$, $A_{(j_0,w')}=a_{j_0}\oplus A_{w'}$ and $Q_{(j_0,w')}(x)=P_{j_0}(x)\oplus Q_{w'}(x\oplus a_{j_0})$.
 
-*Proof.* (1) By Theorem 2.2, $K_{U_{w_p}}(0_q, 0_q) K_{U_{w_p}}(e_r, 0_q) = (-1)^{\langle e_r, A_{w_p}\rangle_2} = (-1)^{(A_{w_p})_r}$, so agreement at $(0_q, 0_q)$ and $(e_r, 0_q)$ forces $A^{(1)}_{w_p} = A^{(2)}_{w_p}$ for every $p$. Since $A_{w_p} = \bigoplus_{j=0}^{m-1} B_{p, j} a_j$ and $B^- B = I_m$, left-multiplying by $B^-$ yields $a^{(1)}_j = a^{(2)}_j$ for all $j \in \mathrm{Fin}\; m$. Consequently, $\mathcal{L}_1$ and $\mathcal{L}_2$ induce the exact same intermediate path shifts $A_{w_p, <r}$ along every word $w_p$. Endow the difference gate $j$ with shift $a_j := a^{(1)}_j = a^{(2)}_j$ and phase $\delta_j(x) := P^{(1)}_j(x) \oplus P^{(2)}_j(x) \in \mathrm{RM}(t, q)$: then its compiled word phase is $Q^\delta_{w_p}(x) = \bigoplus_{r=1}^{L_p} \delta_{i_{p,r}}(x \oplus A_{w_p, <r}) = Q^{(1)}_{w_p}(x) \oplus Q^{(2)}_{w_p}(x)$. Agreement of $K_{U_{w_p}}(0_q, x) = (-1)^{Q_{w_p}(x)}$ for all $|x| \le t$ implies $Q^\delta_{w_p}(x) = 0$ for all $|x| \le t$, hence $\mu(Q^\delta_{w_p})(s) = 0$ for all $|s| \le t$. By downward induction on $d = t, t-1, \dots, 0$: given $\delta_j \in \mathrm{RM}(d, q)$ for all $j$, Theorem 3.2(3) gives $0 = \mu(Q^\delta_{w_p})(s) = \bigoplus_{j=0}^{m-1} B_{p, j} \mu(\delta_j)(s)$ for every $|s| = d$; applying $B^-$ forces $\mu(\delta_j)(s) = 0$ for all $|s| = d$ and all $j$, lowering the degree bound to $d - 1$ (`peel_step_all_q`) until $\mu(\delta_j)(s) = 0$ for all $s \in \mathbb{F}_2^q$, whence $P^{(1)}_j = P^{(2)}_j$ by Theorem 3.1.  
-(2) Choose $j^*$ with $c_{j^*} = 1$ and set $a'_j = a_j$, $P'_j(x) = P_j(x) \oplus c_j$. Since constant functions belong to $\mathrm{RM}(0, q) \subseteq \mathrm{RM}(t, q)$ and $P'_{j^*}(0_q) \neq P_{j^*}(0_q)$, $\mathcal{L}' \neq \mathcal{L}$ lies in $(\mathbb{F}_2^q \times \mathrm{RM}(t, q))^m$. Along each $w_p$, $A'_{w_p} = A_{w_p}$, $A'_{w_p, <r} = A_{w_p, <r}$, and $Q'_{w_p}(x) = Q_{w_p}(x) \oplus \bigoplus_{r=1}^{L_p} c_{i_{p,r}} = Q_{w_p}(x) \oplus \bigoplus_{j=0}^{m-1} B_{p, j} c_j = Q_{w_p}(x)$, so $K_{U'_{w_p}} = K_{U_{w_p}}$ identically on $(\mathbb{F}_2^q)^2$.  
-(3) Structural induction on `BinDecisionTree` shows that a tree $T$ of depth $d$ has at most $2^d$ distinct leaf outputs (`leaf`: $1 = 2^0$; `branch q t0 t1`: $\le 2^{d_0} + 2^{d_1} \le 2^{1 + \max(d_0, d_1)}$). Evaluation along $\mathcal{O}(\theta, \cdot)$ maps the set of correctly identified $\theta \in \mathrm{BV}\; M$ injectively into the leaves of $T$; if $d < M$, $2^d < 2^M = |\mathrm{BV}\; M|$, so $T$ cannot recover all $2^M$ parameter vectors. ∎
+Affine phases give the real Pauli translations up to sign. Quadratic phases include controlled-$Z$. Indeed, conjugating $X_b$ by the diagonal phase gate multiplies its column by $(-1)^{P(x\oplus b)\oplus P(x)}$, an affine phase when $\deg P\le2$, and diagonal gates commute with every $Z_b$. This gives the Clifford property in that range. A monomial of maximal degree at least three has a coordinate derivative with a surviving term of degree at least two, so its phase gate is non-Clifford. For example $P(x)=x_0x_1x_2$ gives controlled-controlled-$Z$, which becomes Toffoli upon Hadamard conjugation on the target. With gates on arbitrary triples, this supplies the Toffoli–Hadamard basis for universal quantum computation [[18](#ref-shi2003)]. All address permutations in [(2.3)](#eq-gate) are translations.
 
-**Proposition 3.4 (Minimum Weyl-Chart Separation of Compiled Phase-Polynomial Gates).**  
-*For any two distinct gates $U_{a, P} \neq U_{a', P'}$ with $P, P' \in \mathrm{RM}(t, q)$ and $0 \le t \le q$, the Weyl charts $K_{U_{a, P}}$ and $K_{U_{a', P'}}$ differ on at least $\min(2^{2q-1},\, 4^q \cdot 2^{-t})$ entries in $(\mathbb{F}_2^q)^2$ (which equals $4^q \cdot 2^{-t}$ whenever $1 \le t \le q$).*
+<a id="thm-native-word"></a>
 
-*Proof.* By Theorem 2.2 applied to $T = I_N$, $K_{U_{a, P}}(u, x) \neq K_{U_{a', P'}}(u, x)$ iff $\langle u, a \oplus a'\rangle_2 \oplus P(x) \oplus P'(x) = 1$. If $a \neq a'$, then for every fixed $x \in \mathbb{F}_2^q$ the nonzero linear functional $u \mapsto \langle u, a \oplus a'\rangle_2$ takes both values $0$ and $1$ on $2^{q-1}$ vectors $u$ each, giving $2^q \cdot 2^{q-1} = 2^{2q-1}$ differing entries. If $a = a'$, then $P \oplus P' \in \mathrm{RM}(t, q) \setminus \{0\}$ has Hamming weight $\mathrm{wt}(P \oplus P') \ge 2^{q-t}$ [17, Ch. 13], and every $x$ with $P(x) \neq P'(x)$ flips the sign across all $2^q$ frequencies $u$, giving at least $2^q \cdot 2^{q-t} = 4^q \cdot 2^{-t}$ differing entries (verified exhaustively in `replay_weyl_chart_native.py` across all $2,047$ nonzero codewords of $\mathrm{RM}(2, 4)$ giving $64/256 = 2^{-2}$ and all $32,767$ nonzero codewords of $\mathrm{RM}(3, 4)$ giving $32/256 = 2^{-3}$). ∎
+**Theorem 2.2 (Right composition and terminal word).** For every $T\in\mathbb{Z}^{N\times N}$, shift $a$, Boolean phase $P$ and word $w$ of arbitrary finite length, one has
 
----
+<a id="eq-right"></a>
 
-## 4. The Single-Hadamard Mixing Extension Dichotomy
+$$
+K_{T U_{a,P}}(u,x)=(-1)^{P(x)\oplus\langle u,a\rangle_2}\,K_T(u,x\oplus a),
+\tag{2.5}
+$$
 
-Pure phase-polynomial circuits preserve computational basis states up to permutation and sign, keeping $|K_{U_w}(u, x)| = 1$ everywhere. Inserting even a single wire-$r$ Hadamard gate $H^{(r)} = \frac{1}{\sqrt{2}}(Z_{e_r} + X_{e_r})$ creates two-path quantum/Walsh interference. Working with the unscaled integer operator $\tilde{H}^{(r)} := \sqrt{2} H^{(r)} = Z_{e_r} + X_{e_r}$ (`hadamardWireMat`), we obtain an exact unpacking-free butterfly and closed-form sandwich law:
+<a id="eq-word"></a>
 
-**Theorem 4.1 (Right Hadamard Butterfly & Two-Path Sandwich Interference Law — `hadamard_square_eq_two_id_all_q`, `weylChart_hadamard_right_all_q`, `hadamardSandwich_eq_two_phaseGates_all_q`, `weylChart_hadamard_sandwich_all_q`).**  
-*For every $q \ge 0$, every wire $r \in \mathrm{Fin}\; q$, and every operator $T : \mathbb{F}_2^q \times \mathbb{F}_2^q \to \mathbb{Z}$, $(\tilde{H}^{(r)})^2 = 2 I_{2^q}$ and*
-$$K_{T \tilde{H}^{(r)}}(u, x) = (-1)^{x_r} K_T(u, x) + (-1)^{u_r} K_T(u, x \oplus e_r).$$
-*For the sandwich $W = U_{a_1, P_1} \tilde{H}^{(r)} U_{a_2, P_2}$ (`hadamardSandwichMat`), define the interference routing polynomial and constructive phase*
-$$\Delta_r(x) := (x \oplus a_2)_r \oplus P_1(x \oplus a_2) \oplus P_1(x \oplus a_2 \oplus e_r),$$
-$$\Phi_W(u, x) := \langle u, a_1 \oplus a_2\rangle_2 \oplus P_2(x) \oplus (x \oplus a_2)_r \oplus P_1(x \oplus a_2).$$
-*Then for all $(u, x) \in (\mathbb{F}_2^q)^2$:*
-$$K_W(u, x) = \begin{cases} 2 (-1)^{\Phi_W(u, x)} \in \{+2, -2\} & \text{if } u_r = \Delta_r(x), \\ 0 & \text{if } u_r \neq \Delta_r(x). \end{cases}$$
+$$
+K_{U_w}(u,x)=(-1)^{Q_w(x)\oplus\langle u,A_w\rangle_2}.
+\tag{2.6}
+$$
 
-*Proof.* Since $Z_{e_r}^2 = X_{e_r}^2 = I_{2^q}$ and $Z_{e_r} X_{e_r} = -X_{e_r} Z_{e_r}$, expanding $(Z_{e_r} + X_{e_r})^2 = Z_{e_r}^2 + Z_{e_r} X_{e_r} + X_{e_r} Z_{e_r} + X_{e_r}^2$ gives $2 I_{2^q}$. Viewing $Z_{e_r} = U_{0_q, y \mapsto y_r}$ and $X_{e_r} = U_{e_r, 0}$, linearity of $T \mapsto K_T$ and Theorem 2.2 yield
-$$K_{T \tilde{H}^{(r)}}(u, x) = K_{T Z_{e_r}}(u, x) + K_{T X_{e_r}}(u, x) = (-1)^{x_r} K_T(u, x) + (-1)^{\langle u, e_r\rangle_2} K_T(u, x \oplus e_r),$$
-with $\langle u, e_r\rangle_2 = u_r$. Distributing $W = U_{a_1, P_1} Z_{e_r} U_{a_2, P_2} + U_{a_1, P_1} X_{e_r} U_{a_2, P_2}$ decomposes $W = U_{a_1 \oplus a_2, Q^{(0)}} + U_{a_1 \oplus a_2 \oplus e_r, Q^{(1)}}$, where $Q^{(0)}(x) = P_2(x) \oplus (x \oplus a_2)_r \oplus P_1(x \oplus a_2)$ and $Q^{(1)}(x) = P_2(x) \oplus P_1(x \oplus a_2 \oplus e_r)$. Applying Theorem 2.2 to each summand gives
-$$K_W(u, x) = (-1)^{\Phi_W(u, x)} + (-1)^{\Phi_W(u, x) \oplus u_r \oplus \Delta_r(x)} = (-1)^{\Phi_W(u, x)}\big(1 + (-1)^{u_r \oplus \Delta_r(x)}\big),$$
-which equals $2(-1)^{\Phi_W(u, x)}$ when $u_r = \Delta_r(x)$ and $0$ when $u_r \neq \Delta_r(x)$. ∎
+*Proof.* Matrix multiplication selects the unique row $z=x\oplus a$ in the gate column and gives $(T U_{a,P})_{y,x}=(-1)^{P(x)}T_{y,x\oplus a}$. In [(2.1)](#eq-chart), $\chi_u(y\oplus x)=\chi_u(a)\chi_u(y\oplus x\oplus a)$, proving [(2.5)](#eq-right). Apply that identity with $T=I_N$ and $(a,P)=(A_w,Q_w)$, using Definition [2](#def-word) and $K_{I_N}=1$. This includes $\varepsilon$. ∎
 
-Theorem 4.1 exposes two immediate obstructions to naive single-slice or unanchored identification, followed by an exact paired-doublet resolution:
+The rail exchange in Figure [1](#fig-weyl-commutative) encodes the sign in [(2.5)](#eq-right). In epistemic dual-rail operator holography (EDROH) [[2](#ref-yang3), [3](#ref-yang4), [8](#ref-yang11), [10](#ref-yang15)], a cell $w=(w^+,w^-)=(s+p,s-p)$ has support $s$ and polarity $p$. For the exchange $J(w^+,w^-)=(w^-,w^+)$, these are the coordinates in $\mathbb{R}^2=\mathrm{Fix}(J)\oplus\mathrm{Flip}(J)$ along $(1,1)$ and $(1,-1)$. Thus a sign change can be implemented with no arithmetic negation. For nonnegative rails $s\ge |p|$. The scaled collision defect is
 
-**Theorem 4.2 (Single-Slice Zero-Blindness & Exact Non-Abelian Gauge Group — `hadamard_single_slice_blindness_all_q`, `hadamard_pauli_XZ_gauge_all_q`, `hadamard_pauli_ZX_gauge_all_q`, `hadamard_wire_free_gauge_all_q`).**  
-1. *(Single-Slice Zero-Blindness): For $P_1 \equiv 0$ and $a_2 = 0_q$, the two distinct $\mathrm{RM}(1, q)$ phase polynomials $P_2(x) \equiv 0$ and $P'_2(x) = x_r$ define distinct operators $W_0 \neq W_1$ (separated at $(u, x) = (e_r, e_r)$), yet satisfy $K_{W_0}(0_q, x) = K_{W_1}(0_q, x)$ across **all $2^q$ inputs** $x \in \mathbb{F}_2^q$ because $K_W(0_q, x) = 0$ on the entire half-space $\{x : x_r = 1\}$.*
-2. *(Non-Abelian Operator Gauge Group & Uniform Fiber Size): The full $2^q \times 2^q$ sandwich operator $W = U_{a_1, P_1} \tilde{H}^{(r)} U_{a_2, P_2}$ is strictly invariant across all $4^q$ entries under:*
-   - *Pauli $X_r \leftrightarrow Z_r$ swap: $(a_1 \oplus e_r,\; y \mapsto P_1(y \oplus e_r),\; a_2,\; x \mapsto P_2(x) \oplus (x \oplus a_2)_r)$ [1 bit];*
-   - *Pauli $Z_r \leftrightarrow X_r$ swap: $(a_1,\; y \mapsto P_1(y) \oplus y_r,\; a_2 \oplus e_r,\; P_2)$ [1 bit];*
-   - *Wire-$r$-free monomial commutant: $(a_1 \oplus c,\; y \mapsto P_1(y \oplus c) \oplus R(y \oplus c),\; a_2 \oplus c,\; x \mapsto P_2(x) \oplus R(x \oplus a_2))$ for any $c \in \mathbb{F}_2^q$ with $c_r = 0$ and any $R : \mathbb{F}_2^q \to \mathbb{F}_2$ satisfying $R(y \oplus e_r) = R(y)$ [$(q - 1) + D_{t, q-1}$ bits on $\mathrm{RM}(t, q-1)$].*
-   *For every $q \ge 1$ and $t \ge 1$, these transformations generate the complete monomial stabilizer of $W$ in $(\mathbb{F}_2^q \times \mathrm{RM}(t, q))^2$ and act freely with uniform gauge fiber size $2^{q + 1 + D_{t, q-1}}$ and observable log-cardinality $2(q + D_{t, q}) - (q + 1 + D_{t, q-1}) = (q - 1) + D_{t, q} + D_{t-1, q-1}$.*
+$$
+\Delta_2(w)=w^++w^–|w^+-w^-|=2(s-|p|).
+$$
 
-*Proof.* (1) With $P_1 \equiv 0$ and $a_2 = 0_q$, Theorem 4.1 gives $\Delta_r(x) = x_r$. At $u = 0_q$ ($u_r = 0$), if $x_r = 1$ then $u_r \neq \Delta_r(x)$ so $K_{W_0}(0_q, x) = 0 = K_{W_1}(0_q, x)$; if $x_r = 0$ then $P_2(x) = 0 = x_r = P'_2(x)$, so $K_{W_0}(0_q, x) = 2 = K_{W_1}(0_q, x)$. At $(u, x) = (e_r, e_r)$, $u_r = 1 = \Delta_r(e_r)$, giving $K_{W_0}(e_r, e_r) = 2(-1)^{0 \oplus 0 \oplus 1 \oplus 0} = -2 \neq +2 = K_{W_1}(e_r, e_r)$.  
-(2) Since $X_{e_r} \tilde{H}^{(r)} = X_{e_r} Z_{e_r} + I = I - Z_{e_r} X_{e_r} = \tilde{H}^{(r)} Z_{e_r}$, $Z_{e_r} \tilde{H}^{(r)} = \tilde{H}^{(r)} X_{e_r}$, and $U_{c, R} \tilde{H}^{(r)} = \tilde{H}^{(r)} U_{c, R}$ whenever $c_r = 0$ and $R(y \oplus e_r) = R(y)$, inserting $X_{e_r}^2 = I$, $Z_{e_r}^2 = I$, or $U_{c, R}^{-1} U_{c, R} = I$ inside $U_{a_1, P_1} \tilde{H}^{(r)} U_{a_2, P_2}$ yields the three stated transformations, each preserving $(\mathbb{F}_2^q \times \mathrm{RM}(t, q))^2$ for $t \ge 1$. Conversely, two pairs $(U_1, U_2)$ and $(U'_1, U'_2)$ in $(\mathbb{F}_2^q \ltimes \mathrm{RM}(t, q))^2$ satisfy $U'_1 \tilde{H}^{(r)} U'_2 = U_1 \tilde{H}^{(r)} U_2$ iff $G_L := U_1^{-1} U'_1$ and $G_R := U'_2 U_2^{-1}$ satisfy $\frac{1}{2} \tilde{H}^{(r)} G_R \tilde{H}^{(r)} = G_L^{-1}$. Writing $G_R = U_{b, S}$ with $b = \beta e_r \oplus c$ ($c_r = 0, \beta \in \mathbb{F}_2$), Theorem 4.1 applied to $I \cdot \tilde{H}^{(r)} U_{b, S}$ shows that $\frac{1}{2} \tilde{H}^{(r)} U_{b, S} \tilde{H}^{(r)}$ is a monomial matrix iff $S(y) \oplus S(y \oplus e_r)$ is constant $\alpha \in \mathbb{F}_2$ across $y \in \mathbb{F}_2^q$ (otherwise the wire-$r$ two-path interference branches on $y$), which uniquely decomposes $S(y) = \alpha y_r \oplus R'(y)$ with $R'(y \oplus e_r) = R'(y)$ in $\mathrm{RM}(t, q-1)$. Because $(U_1, U_2) \mapsto (U_1 G_L, G_R U_2)$ is free ($G_R U_2 = U_2 \implies G_R = I$), every fiber has exact cardinality $2 \cdot 2 \cdot 2^{q-1} \cdot 2^{D_{t, q-1}} = 2^{q + 1 + D_{t, q-1}}$, and Pascal's identity $D_{t, q} = D_{t, q-1} + D_{t-1, q-1}$ yields the observable exponent $(q - 1) + D_{t, q} + D_{t-1, q-1}$. ∎
+It measures the support beyond that required by the signed value. For a floor-free sum of signed writes, a positive defect detects both signs of evidence ($\mathrm{CON}$). The unsupported cell is $\mathrm{UNK}$, and the two one-sided states are $\mathrm{TRU}$ and $\mathrm{FAL}$.
 
-To eliminate single-slice zero-blindness—and to break the gauge completely whenever $U_2$ is anchored (known from pure-phase words in the circuit library)—we replace single-frequency probes by the **paired frequency doublet** $\big(K_W(u_0, x), K_W(u_0 \oplus e_r, x)\big)$ with $(u_0)_r = 0$:
+<a id="fig-weyl-commutative"></a>
 
-**Theorem 4.3 (Paired-Doublet Complementary Recovery & $O(q + D_t)$ Anchored Uniqueness — `hadamard_doublet_complementary_and_extract_all_q`, `hadamard_sandwich_unique_with_anchor_all_q`).**  
-1. *(Complementary Energy & Zero-Blindness Elimination): For every $u_0 \in \mathbb{F}_2^q$ with $(u_0)_r = 0$ and every $x \in \mathbb{F}_2^q$, the doublet $(k_0, k_1) := \big(K_W(u_0, x), K_W(u_0 \oplus e_r, x)\big)$ satisfies*
-   $$k_0^2 + k_1^2 = 4, \qquad k_0 k_1 = 0, \qquad k_0 + k_1 = 2(-1)^{\Phi_W(u_0 \oplus \Delta_r(x) e_r, x)},$$
-   *extracting both $\Delta_r(x)$ (via $\mathbf{1}_{k_0 = 0}$) and the constructive phase without zero-blindness.*
-2. *(Polynomial-Query Anchored Uniqueness): For every $t \ge 1$, if $(a_2, P_2) \in \mathbb{F}_2^q \times \mathrm{RM}(t, q)$ is anchored and two left gates $(a_1, P_1), (a'_1, P'_1) \in \mathbb{F}_2^q \times \mathrm{RM}(t, q)$ agree only on the $2(D_t + q - 1)$ input-independent boundary doublet probes:*
-   - *$(0_q, x)$ and $(e_r, x)$ for $|x| \le t$ ($2 D_t$ probes), and*
-   - *$(e_s, 0_q)$ and $(e_s \oplus e_r, 0_q)$ for $s \neq r$ ($2(q - 1)$ probes),*
-   *then $a_1 = a'_1$ (including wire-$r$ shift bit $a_{1, r}$, isolated via the parity identity $\Psi(0_q) \oplus \Psi(e_r) \oplus \Delta_r(a_2) = a_{1, r}$ where $\Psi(y) := P_1(y) \oplus a_{1, r} \Delta_r(y \oplus a_2) \in \mathrm{RM}(t, q)$) and $P_1(y) = P'_1(y)$ across **all $2^q$ inputs** $y \in \mathbb{F}_2^q$.*
+$$
+\begin{array}{ccc}
+ T\in\mathbb Z^{N\times N}&\xrightarrow{\ \cdot\,U_{a,P}\ }& T U_{a,P}\\
+ \big\downarrow K && \big\downarrow K\\
+ K_T &\xrightarrow{\ (u,x)\,\mapsto\,(u,x\oplus a),\ (-1)^\sigma\ }&K_{T U_{a,P}}
+\end{array}
+$$
 
-*Proof.* (1) Since $(u_0)_r = 0$ and $(u_0 \oplus e_r)_r = 1$, if $\Delta_r(x) = 0$ Theorem 4.1 gives $(k_0, k_1) = (2(-1)^{\Phi_W(u_0, x)}, 0)$, whereas if $\Delta_r(x) = 1$ it gives $(k_0, k_1) = (0, 2(-1)^{\Phi_W(u_0 \oplus e_r, x)})$; in both cases $k_0^2 + k_1^2 = 4$, $k_0 k_1 = 0$, $\mathbf{1}_{k_0 = 0} = \Delta_r(x)$, and $k_0 + k_1 = 2(-1)^{\Phi_W(u_0 \oplus \Delta_r(x) e_r, x)}$.  
-(2) For $P_1, P_2 \in \mathrm{RM}(t, q)$ ($t \ge 1$), Theorem 3.2(1)–(2) implies $\Delta_r \in \mathrm{RM}(t - 1, q) \subseteq \mathrm{RM}(t, q)$ and $\theta(x) := \Phi_W(\Delta_r(x) e_r, x) = (a_{1, r} \oplus a_{2, r})\Delta_r(x) \oplus P_2(x) \oplus (x \oplus a_2)_r \oplus P_1(x \oplus a_2) \in \mathrm{RM}(t, q)$. By part (1), the $2 D_t$ probes at $u_0 = 0_q, |x| \le t$ determine $\Delta_r(x)$ and $\theta(x)$ for all $|x| \le t$, hence across **all** $x \in \mathbb{F}_2^q$ by Theorem 3.1. Since $(a_2, P_2)$ is anchored, evaluating $\theta(y \oplus a_2) \oplus a_{2, r}\Delta_r(y \oplus a_2) \oplus P_2(y \oplus a_2) \oplus y_r$ determines $\Psi(y) := P_1(y) \oplus a_{1, r}\Delta_r(y \oplus a_2)$ for every $y \in \mathbb{F}_2^q$. Because $\Delta_r(a_2) = P_1(0_q) \oplus P_1(e_r)$ and $\Delta_r(a_2 \oplus e_r) = 1 \oplus P_1(e_r) \oplus P_1(0_q) = 1 \oplus \Delta_r(a_2)$, we obtain
-$$\Psi(0_q) \oplus \Psi(e_r) \oplus \Delta_r(a_2) = \big(P_1(0_q) \oplus P_1(e_r) \oplus \Delta_r(a_2)\big) \oplus a_{1, r}\big(\Delta_r(a_2) \oplus \Delta_r(a_2 \oplus e_r)\big) = a_{1, r},$$
-which uniquely determines $a_{1, r}$ and thus $P_1(y) = \Psi(y) \oplus a_{1, r}\Delta_r(y \oplus a_2)$ for all $y \in \mathbb{F}_2^q$. Finally, for each wire $s \neq r$, $(e_s)_r = 0$, so part (1) at $(u_0, x) = (e_s, 0_q)$ determines $\Phi_W(e_s \oplus \Delta_r(0_q) e_r, 0_q) \oplus \theta(0_q) = \langle e_s, a_1 \oplus a_2\rangle_2 = a_{1, s} \oplus a_{2, s}$, uniquely fixing $a_{1, s}$ for all $s \neq r$ and hence $a_1 = a'_1$. ∎
+Here $\sigma=P(x)\oplus\langle u,a\rangle_2$. Multiplying the Pauli character by $(-1)^{\langle u,x\rangle_2}$ gives the atlas carrier at $r=1$. In the dense example $A=(1,1)$ and $B=(1,-1)^\top$ give $|A||B|-|AB|=2$. On the chart $\sigma=1$ exchanges $(w^+,w^-)$, and $\Delta_2(W_w(u,x))=\Delta_2(W(u,x\oplus A_w))$ at any depth.
 
----
+**Figure 1.** The scaled isometry $\|K_T\|_F=\sqrt N\|T\|_F$ intertwines right multiplication with a signed address permutation. The lower panels give a cancelling dense inner product and the defect transport law for every word length $L$. Each column of $U_{a,P}$ itself has a single contributing term. [Vector figure in the PDF](paper.pdf#page=4)
 
-## 5. Exact Computational Verification
+<a id="thm-edroh"></a>
 
-Three standalone stdlib-only Python 3 scripts in `verification/` replay and stress-test §§2–4 in exact integer and $\mathbb{F}_2$ arithmetic:
+**Theorem 2.3 (Transport of the dual-rail defect).** Let $W:V^2\to\mathbb{Z}^2$. At $(u,x)$, read $W(u,x\oplus a)$ and exchange its two coordinates if $\sigma=P(x)\oplus\langle u,a\rangle_2$ equals one. The resulting cell $W'(u,x)$ has the source support, the source polarity multiplied by $(-1)^\sigma$, and the source defect. For a word $w$ the corresponding state $W_w$ satisfies
 
-| Benchmark / Check | Script | Result |
+<a id="eq-transport"></a>
+
+$$
+\Delta_2(W_w(u,x))=\Delta_2(W(u,x\oplus A_w)).
+\tag{2.7}
+$$
+
+General dense matrix products can produce a spurious positive collision defect under entrywise modulus propagation.
+
+*Proof.* A rail exchange preserves $w^++w^-$ and changes the sign of $w^+-w^-$. Both choices thus preserve its absolute value and $\Delta_2$. Composing the address permutations adds their shifts, yielding [(2.7)](#eq-transport) including the empty word. For a general dense inner product take $A=(1,1)$ and $B=(1,-1)^\top$. With exact absolute values on the inputs, $|A||B|-|AB|=2-|1-1|=2$. For the multiplier $U_{a,P}$ itself, the single contributing row in every column gives $|T||U_{a,P}|=|T U_{a,P}|$. Thus the cancellation example concerns the general dense rule. ∎
+
+<a id="sec-peeling"></a>
+
+## 3. Boundary identification by Reed–Muller peeling
+
+<a id="sec-coeff"></a>
+
+### 3.1. Boolean coefficients and translation
+
+<a id="def-rm"></a>
+
+**Definition 3 (Boolean Möbius transform and Reed–Muller space).** Identify a mask $s\in V$ with its support. Write $y\preceq s$ for inclusion of supports, $|s|$ for Hamming weight, and $x^s=\prod_{i:s_i=1}x_i$, with $x^\varnothing=1$. The Boolean Möbius transform of $f:V\to\mathbb{F}_2$ and the Reed–Muller space of order $t\ge0$ are
+
+<a id="eq-mobius"></a>
+
+$$
+\mu(f)(s)=\bigoplus_{y\preceq s} f(y),\qquad
+ \mathrm{RM}(t,q)=\{f:\mu(f)(s)=0\ \text{for every } |s|>t\}.
+\tag{3.1}
+$$
+
+Set $D_{t,n}=\sum_{\ell=0}^{\min(t,n)}\binom n\ell$ for $n\ge0$ and $D_t=D_{t,q}$.
+
+<a id="thm-moebius"></a>
+
+**Theorem 3.1 (Boolean inversion and low-weight determination).** For every $q\ge0$, $\mu^2 f=f$. The coefficients of the algebraic normal form (ANF) of $f$ are $\mu(f)(s)$. A function in $\mathrm{RM}(t,q)$ is determined on all $2^q$ inputs by its values on $|x|\le t$, and the space has dimension $D_t$.
+
+*Proof.* In $\mu^2 f(x)$ the multiplicity of $f(y)$ for $y\preceq x$ is the number of masks between $y$ and $x$, namely $2^{|x|-|y|}$. Only $y=x$ has odd multiplicity. This argument includes the unique mask in dimension zero. Since $x^s=\mathbf{1}_{s\preceq x}$, inversion reads $f(x)=\bigoplus_s\mu(f)(s)x^s$. The involution gives existence and uniqueness of the coefficient vector. When $|s|\le t$, every value used in $\mu(f)(s)$ belongs to the supplied ball. The remaining coefficients vanish, so inversion gives every value. The coefficients on the $D_t$ masks in the ball may be chosen freely. Splitting masks by one coordinate also gives the recursive transform. If $f_b(y)=f(b,y)$, then $\mu(f)(0,s)=\mu(f_0)(s)$ and $\mu(f)(1,s)=\mu(f_0)(s)\oplus\mu(f_1)(s)$, since only the second sum includes both coordinate slices. ∎
+
+For a word $w=(j_1,\ldots,j_L)$, write $\pi_j(w)=|\{r:j_r=j\}|\bmod 2$. Although translations commute as shifts, their order relative to a gate phase determines its input $x\oplus A_{<r}$.
+
+<a id="thm-shift-top"></a>
+
+**Theorem 3.2 (Translation, degree drop and word parity).** For $q,d\ge0$ and $a\in V$, put $(\tau_a P)(x)=P(x\oplus a)$. Translation has the following effects.
+
+(i) If $P\in\mathrm{RM}(d,q)$, then $\tau_aP\in\mathrm{RM}(d,q)$ and $\mu(\tau_aP)(s)=\mu(P)(s)$ whenever $|s|=d$.
+
+(ii) If $P\in\mathrm{RM}(d+1,q)$, its directional derivative $\tau_aP\oplus P$ belongs to $\mathrm{RM}(d,q)$.
+
+(iii) If every gate phase in $w$ lies in $\mathrm{RM}(d,q)$, then so does $Q_w$, and for $|s|=d$ one has
+
+<a id="eq-top"></a>
+
+$$
+\mu(Q_w)(s)=\bigoplus_{j=0}^{m-1}\pi_j(w)\,\mu(P_j)(s).
+\tag{3.2}
+$$
+
+*Proof.* Distributivity in the Boolean polynomial ring gives
+
+$$
+(x\oplus a)^S=\prod_{i\in S}(x_i\oplus a_i)
+              =\bigoplus_{R\subseteq S}x^R a^{S\setminus R}.
+$$
+
+The term indexed by $R=S$ is $x^S$. Every other term has smaller degree. Applying this expansion to each ANF term proves (i), including constant phases and vacuous layers $d>q$. In the sum of a degree-at-most-$(d+1)$ polynomial and its translate all degree-$(d+1)$ terms cancel, proving (ii). Finally, [(2.4)](#eq-prefix) writes $Q_w$ as a sum of translates of the phases at all occurrences. The transform is linear by [(3.1)](#eq-mobius). At degree $d$ each occurrence of label $j$ contributes the same $\mu(P_j)(s)$ by (i), leaving precisely its parity in [(3.2)](#eq-top). This also proves (iii) for the empty word. ∎
+
+<a id="sec-queries"></a>
+
+### 3.2. A sharp boundary query count
+
+Let $w_p=(j_{p,1},\ldots,j_{p,L_p})$, $0\le p<k$, be known words in an unknown ordered library. Their parity incidence matrix $B\in\mathbb{F}_2^{k\times m}$ has entries $B_{pj}=\pi_j(w_p)$. Denote the shift before occurrence $r$ by $A_{p,<r}$. A boundary query returns the sign $K_{U_{w_p}}(u,x)\in\{-1,1\}$. The $m$ independent gate shifts and coefficient vectors give
+
+<a id="eq-bits"></a>
+
+$$
+M=\log_2\big|(V\times\mathrm{RM}(t,q))^m\big|=m(q+D_t)
+\tag{3.3}
+$$
+
+parameter bits. Global signs, including the constant phase of a gate, are part of this parameterization.
+
+<a id="thm-boundary-id"></a>
+
+**Theorem 3.3 (Identification, converse and optimality).** Let $q,t,m,k\ge0$ and let the word lengths $L_p$ be arbitrary. For libraries in $(V\times\mathrm{RM}(t,q))^m$ the following assertions hold.
+
+(i) If $B$ has a left inverse over $\mathbb{F}_2$, agreement on the entries $(e_r,0_q)$ for $0\le r<q$ and $(0_q,x)$ for $|x|\le t$ on all observed words implies equality of the shifts and of all gate phases at every input. Choosing $m$ independent rows suffices for exact reconstruction in $Q=m(q+D_t)$ queries.
+
+(ii) If $0\ne c\in\ker B$, the distinct library with phases $P'_j=P_j\oplus c_j$ and the same shifts has identical charts on all $4^q$ addresses of every observed word.
+
+(iii) For any binary oracle on $M$ parameter bits and any adaptive binary decision tree of depth $h$, at most $2^h$ parameter vectors are recovered correctly. Thus $M$ queries are necessary in the worst case for exact library identification.
+
+*Proof.* For (i), select $m$ linearly independent rows by Gaussian elimination on the known $B$ and restrict $B$ to this invertible square submatrix. For each selected word write $A_p=A_{w_p}$ and $Q_p=Q_{w_p}$. At the origin the sign is $(-1)^{Q_p(0_q)}$. Multiplying it by the sign at $(e_r,0_q)$ gives $(-1)^{(A_p)_r}$ by [(2.6)](#eq-word). In each shift coordinate $A_p=\bigoplus_j B_{pj}a_j$, so $a=B^{-1}A$. With all $k$ rows, any left inverse $B^-B=I_m$ gives the same formula $a_j=\bigoplus_{p=0}^{k-1}B^-_{jp}A_p$. The recovered shifts determine every $A_{p,<r}$.
+
+The remaining probes at $(0_q,x)$, $0<|x|\le t$, supply $Q_p(x)$. The origin is already known. Theorem [3.2](#thm-shift-top) gives $Q_p\in\mathrm{RM}(t,q)$, and Theorem [3.1](#thm-moebius) determines its coefficients. Descend from $d=t$ to $0$. Suppose the parts $P_j^{>d}=\bigoplus_{|S|>d}\mu(P_j)(S)x^S$ have been recovered. Initially they vanish. Form the residual phase
+
+<a id="eq-residual"></a>
+
+$$
+Q_p^{[d]}(x)=Q_p(x)\oplus
+ \bigoplus_{r=1}^{L_p}P_{j_{p,r}}^{>d}(x\oplus A_{p,<r}).
+\tag{3.4}
+$$
+
+It is the word phase for $P_j\oplus P_j^{>d}$ with the original shifts, so has degree at most $d$. For each $|s|=d$, [(3.2)](#eq-top) gives $\mu(Q_p^{[d]})(s)=\bigoplus_j B_{pj}\mu(P_j)(s)$. Applying $B^{-1}$ determines the entire layer and establishes the induction hypothesis at $d-1$. After the constant coefficients are found, inversion recovers every $P_j(x)$. Equal observations therefore reconstruct equal libraries. Per word one uses one origin, $q$ additional frequencies, and $D_t-1$ further spatial addresses. This gives [(3.3)](#eq-bits) even at $q=0$ or $m=0$.
+
+For (ii), a component $c_j=1$ changes that gate's phase at every input. The perturbation of $Q_p(x)$ is $\bigoplus_j B_{pj}c_j=0$ independently of $x$, since the shifts are unchanged. Equation [(2.6)](#eq-word) gives equality at every address. For (iii), a depth-zero tree has one leaf. At depth $h>0$ its two subtrees each have at most $2^{h-1}$ leaves by induction. Each leaf outputs one parameter vector and can be correct for at most one. Recovery of the $2^M$ possible libraries requires $2^h\ge2^M$. ∎
+
+Figure [2](#fig-rm-peeling) displays the queries and the successive systems with matrix $B$. The query addresses are fixed before observing any answers. The word lengths can affect the work of computing the prefix shifts and residuals.
+
+<a id="fig-rm-peeling"></a>
+
+The input consists of unknown gates $(a_j,P_j)\in V\times\mathrm{RM}(t,q)$ and the terminal signs of known words $w_p$ of lengths $L_p$. Select $m$ words with invertible parity matrix $B$.
+
+| Stage | Addresses per word | Recovered data |
 |---|---|---|
-| Parseval biorthogonality & chirp bridge ($q=1,2,3$, all $4^q$ pairs) | `replay_weyl_chart_native.py` | **100% exact** |
-| Depth-$40$ non-Clifford $\mathrm{RM}(3, 4)$ native execution vs dense matrices + EDROH defect | `replay_weyl_chart_native.py` | **0 matrix errors, 0 false `CON`** |
-| Exhaustive $\mathrm{RM}(2, 4)$ ($2,047$ polys) & $\mathrm{RM}(3, 4)$ ($32,767$ polys) Weyl distance | `replay_weyl_chart_native.py` | **$64/256 = 2^{-2}$** and **$32/256 = 2^{-3}$** |
-| Deep boundary ID: $(q=4, t=3, m=12, L=15)$ non-Clifford cubic library | `replay_deep_boundary_id.py` | **228 / 228 bits in 228 queries** |
-| Deep boundary ID: $(q=8, t=2, m=25, L=33)$ + $2,048$ unseen $L=65$ test words | `replay_deep_boundary_id.py` | **1,125 / 1,125 bits in 1,125 queries; 0/2,048 test errors** |
-| Deep boundary ID: $(q=16, t=2, m=15, L=29)$ ($4^{16} = 4.29 \times 10^9$ chart entries) | `replay_deep_boundary_id.py` | **2,295 / 2,295 bits in 2,295 queries ($5.34 \times 10^{-7}$ ratio)** |
-| Exhaustive gauge orbit enumeration $(q, t) \in \{(1,1),(2,1),(2,2),(3,1)\}$ | `replay_hadamard_mixing.py` | **Uniform fiber $2^{q+1+D_{t,q-1}}$** (`8, 32, 32, 128`) |
-| Anchored Hadamard doublet recovery ($q=4, t=1,2,3$, $120$ trials) | `replay_hadamard_mixing.py` | **100% exact $(a_1, P_1)$ in $16, 28, 36$ probes** |
+| 1. Shifts | $(0_q,0_q)$ and $(e_r,0_q)$ for $0\le r<q$ | $q$ sign differences yield $A$. Solving $Ba=A$ gives the gate shifts and hence the prefixes $A_{p,<r}$. |
+| 2. Phases | $(0_q,x)$ for $0<\lvert x\rvert\le t$ | The $D_t-1$ new values complete $\mu(Q_{w_p})$. Removing known translated layers gives $\mu(Q_p^{[d]})(s)=\bigoplus_jB_{pj}\mu(P_j)(s)$ at $\lvert s\rvert=d$, for $d=t,\ldots,0$. |
 
-### Open Frontier: Multi-Hadamard Sum-Over-Paths Branching
+The $m[1+q+(D_t-1)]=m(q+D_t)$ binary answers attain the decision-tree lower bound.
 
-While a single Hadamard gate splits each Weyl column into $2^1 = 2$ non-colliding frequency branches resolved by a size-$2$ doublet, $h$ non-commuting Hadamard layers separated by nonlinear phases induce $2^h$-path Walsh sums whose destructive-interference loci depend on bent/quadratic rank invariants of intermediate phase differences. Characterizing the exact query-complexity phase transition as a function of Hadamard count $h$ vs register width $q$ is a natural next target.
+**Figure 2.** Top-down identification from the ends of words of arbitrary lengths $L_p$. The shifts determine each intermediate address $A_{p,<r}$, including its dependence on gate order. On the first layer $Q_p^{[t]}=Q_{w_p}$. At later layers $Q_p^{[d]}$ is the residual word phase. The origin is queried once per word. [Vector figure in the PDF](paper.pdf#page=6)
 
----
+<a id="prop-rm-dist"></a>
 
-## 6. Authorship and Provenance
+**Proposition 3.4 (Minimum chart separation).** If $0\le t\le q$, distinct gates with phases in $\mathrm{RM}(t,q)$ differ on at least $\min(2^{2q-1},4^q2^{-t})$ Weyl entries. For $1\le t\le q$ the minimum is $4^q2^{-t}$.
 
-This release is an AI-collaborative sequel to [7, 10] within Won Chul Yang's Dual-Rail Carrier Program. The foundational dual-rail carrier definitions, $T_0$ epistemic closure framework, negation-complexity filtration, socle-differential carry theory, receptor trichotomy, and twisted-tower cohomology class $\delta_m(d_m) = xy$ are the author's published work [1–9]; the flat Weyl operator chart native execution laws, Reed–Muller shift-peeling deep boundary identification theorem, single-Hadamard mixing dichotomy, core-only Lean 4 library `WeylChart`, exact-arithmetic replay suite, and manuscript were developed collaboratively with AI assistance, with the Lean 4 kernel (`v4.35.0`, `[propext, Quot.sound]`) serving as the acceptance gate for all mechanized claims. Corrections are invited.
+*Proof.* The signs differ exactly when $\langle u,a\oplus a'\rangle_2\oplus P(x)\oplus P'(x)=1$. If $a\ne a'$, pairing frequencies along a coordinate on which the shifts differ gives $2^{q-1}$ differences at each $x$, hence $2^{2q-1}$ in total. For equal shifts, put $f=P\oplus P'$. Every nonzero value of $f$ contributes $2^q$ differing entries.
 
----
+For completeness, a nonzero degree-at-most-$t$ Boolean polynomial on $q$ variables has weight at least $2^{q-t}$ [[17](#ref-macwilliamssloane1977)]. Indeed choose a monomial $x^S$ of maximal degree $d\le t$ with coefficient one. On fixing the variables outside $S$, its coefficient stays one, since no strict superset of $S$ occurs. By [(3.1)](#eq-mobius) the parity of the restricted function on the $S$-cube is one, so each of the $2^{q-d}$ disjoint cubes contains at least one nonzero value. This proves the bound, including $d=0$. A single degree-$t$ monomial has weight exactly $2^{q-t}$ and attains the equal-shift bound. For $t\ge1$ that bound is the smaller one. When $t=0<q$ a shift difference attains half the chart. When $q=t=0$ the two signs differ at the sole address. ∎
+
+<a id="sec-hadamard"></a>
+
+## 4. Identification across a single Hadamard
+
+<a id="sec-twopath"></a>
+
+### 4.1. The two-path interference law
+
+Fix $q\ge1$ and a wire $0\le r<q$. Write $e=e_r$, $Z_r=Z_e$, $X_r=X_e$, and use the integer operator $\widetilde H^{(r)}=Z_r+X_r=\sqrt2\,H^{(r)}$. These conventions keep every observed entry integral. In the sandwich $W=U_{a_1,P_1}\widetilde H^{(r)}U_{a_2,P_2}$ the right gate acts first. Put $y=x\oplus a_2$ and define
+
+<a id="eq-routing"></a>
+
+$$
+\begin{aligned}
+ \Delta_r(x)&=y_r\oplus P_1(y)\oplus P_1(y\oplus e),\\
+ \Phi_W(u,x)&=\langle u,a_1\oplus a_2\rangle_2\oplus P_2(x)\oplus y_r\oplus P_1(y).
+ \end{aligned}
+\tag{4.1}
+$$
+
+Here $\Delta_r$ is a bit indexing interference support, whereas $\Delta_2(w)$ in Section [2](#sec-chart) measures the defect of a rail cell.
+
+<a id="thm-butterfly"></a>
+
+**Theorem 4.1 (Right butterfly and interference).** The unscaled Hadamard satisfies $(\widetilde H^{(r)})^2=2I_N$. For every integer matrix $T$ and arbitrary Boolean phases in $W$, one has
+
+<a id="eq-butterfly"></a>
+
+$$
+K_{T\widetilde H^{(r)}}(u,x)
+   =(-1)^{x_r}K_T(u,x)+(-1)^{u_r}K_T(u,x\oplus e),
+\tag{4.2}
+$$
+
+<a id="eq-interference"></a>
+
+$$
+K_W(u,x)=
+ \begin{cases}
+   2(-1)^{\Phi_W(u,x)}, & u_r=\Delta_r(x),\\
+   0, & u_r\ne\Delta_r(x).
+ \end{cases}
+\tag{4.3}
+$$
+
+*Proof.* On a basis vector $Z_r$ multiplies by $(-1)^{x_r}$ and $X_r$ flips $x_r$. Thus both square to $I_N$ and $Z_rX_r=-X_rZ_r$. Squaring their sum gives $2I_N$. Linearity of the chart and [(2.5)](#eq-right), first for $Z_r$ and then for $X_r$, gives [(4.2)](#eq-butterfly). Distributing the sandwich gives a sum of two signed translations,
+
+$$
+W=U_{a_1\oplus a_2,Q^{(0)}}+U_{a_1\oplus a_2\oplus e,Q^{(1)}},
+ \quad
+ \begin{aligned}
+ Q^{(0)}(x)&=P_2(x)\oplus y_r\oplus P_1(y),\\
+ Q^{(1)}(x)&=P_2(x)\oplus P_1(y\oplus e).
+ \end{aligned}
+$$
+
+The first chart sign is $(-1)^{\Phi_W(u,x)}$. The second differs by $(-1)^{u_r\oplus\Delta_r(x)}$. Their sum is the first sign times $1+(-1)^{u_r\oplus\Delta_r(x)}$, proving [(4.3)](#eq-interference). ∎
+
+<a id="sec-gauges"></a>
+
+### 4.2. Blind slices and equivalent factorizations
+
+For $t\ge1$ write $G_t=\{U_{a,P}:a\in V,\ P\in\mathrm{RM}(t,q)\}$. To see that it is a group, observe that the product of $U_{a,P}$ and $U_{b,S}$ has shift $a\oplus b$ and phase $S\oplus\tau_bP$, and $U_{a,P}^{-1}=U_{a,\tau_aP}$. Closure follows from Theorem [3.2](#thm-shift-top). Factorizations are ordered pairs in $G_t^2$, with global signs retained.
+
+<a id="thm-gauge"></a>
+
+**Theorem 4.2 (Single-slice blindness and the monomial stabilizer).** For $q\ge1$ and the chosen wire $r$, the following two ambiguities occur.
+
+(i) Every fixed frequency slice vanishes on exactly half of $V$. For $P_1=0$, $a_2=0_q$ and any fixed $a_1$, the alternatives $P_2=0$ and $P'_2(x)=x_r$ in $\mathrm{RM}(1,q)$ give distinct operators with identical $u=0_q$ slices.
+
+(ii) The full operator is invariant under each of the following transformations of $(a_1,P_1,a_2,P_2)$. Set $\ell_r(y)=y_r$. The two Pauli interchanges give, respectively,
+
+<a id="eq-pauligauges"></a>
+
+$$
+\begin{aligned}
+ &(a_1\oplus e,\ \tau_eP_1,\ a_2,\ P_2\oplus\tau_{a_2}\ell_r),\\
+ &(a_1,\ P_1\oplus\ell_r,\ a_2\oplus e,\ P_2).
+ \end{aligned}
+\tag{4.4}
+$$
+
+For $c_r=0$ and $\tau_e R=R$, the wire-free transformation gives
+
+<a id="eq-freegauge"></a>
+
+$$
+(a_1\oplus c,\ \tau_c(P_1\oplus R),\ a_2\oplus c,\ P_2\oplus\tau_{a_2}R).
+\tag{4.5}
+$$
+
+These identities hold for arbitrary Boolean phases. Within $G_t^2$, take $R\in\mathrm{RM}(t,q-1)$ on the other wires. For every $t\ge1$ these transformations generate the full stabilizer in the signed-translation gate family. The group is non-abelian and acts freely and transitively on each factorization fiber. The fiber size and the base-two logarithm of the number of distinct operators are
+
+<a id="eq-fiber"></a>
+
+$$
+2^{q+1+D_{t,q-1}},\qquad
+ 2(q+D_{t,q})-(q+1+D_{t,q-1})=(q-1)+D_{t,q}+D_{t-1,q-1}.
+\tag{4.6}
+$$
+
+*Proof.* In [(4.1)](#eq-routing) the derivative $P_1(y)\oplus P_1(y\oplus e)$ is unchanged when $y$ is replaced by $y\oplus e$. The term $y_r$ changes, so $\Delta_r(x\oplus e)=1\oplus\Delta_r(x)$. Each pair $\{x,x\oplus e\}$ therefore contributes one zero on any fixed frequency slice. For the two phases in (i), $\Delta_r(x)=x_r$. At $u=0_q$ the chart is zero for $x_r=1$ and equals $2$ for $x_r=0$ in both cases. At $(e,e)$ the two entries are $-2(-1)^{a_{1,r}}$ and $2(-1)^{a_{1,r}}$, so the operators differ.
+
+For (ii) use the normalized $H=H^{(r)}$, for which $H^2=I_N$. Equality of two sandwiches is equivalent to the existence of $G=U'_2U_2^{-1}\in G_t$ with
+
+$$
+U'_2=G U_2,\qquad U'_1=U_1 H G^{-1}H.
+$$
+
+Thus the possible right factors form the group $\{G\in G_t:HGH\in G_t\}$. The identities $HZ_rH=X_r$ and $HX_rH=Z_r$ follow by multiplication using $Z_rX_r=-X_rZ_r$. Taking $G=Z_r,X_r$ gives the two lines of [(4.4)](#eq-pauligauges) by the product rule. A gate $G=U_{c,R}$ with $c_r=0$ and $\tau_eR=R$ commutes with both $Z_r$ and $X_r$. Inserting $G^{-1}$ on the left and $G$ on the right gives [(4.5)](#eq-freegauge). These three identities use no degree restriction.
+
+To prove completeness, write an input as $(b,z)$, with $b$ on wire $r$, and write a general $G=U_{\beta e\oplus c,S}$ with $c_r=0$ and
+
+$$
+S(b,z)=R(z)\oplus bD(z),\quad R(z)=S(0,z),\quad
+ D(z)=S(0,z)\oplus S(1,z).
+$$
+
+At each $z$, $G$ shifts $z$ by $c$ and acts on the remaining bit as $(-1)^{R(z)}X_r^\beta Z_r^{D(z)}$. Conjugating the bit by $H$ gives $(-1)^{R(z)}Z_r^\beta X_r^{D(z)}$. Its output address is $(b\oplus D(z),z\oplus c)$. It lies in the translation family precisely when $D(z)=\alpha$ is constant. Necessity follows from the output address, and sufficiency follows since the new phase $R(z)\oplus\beta(b\oplus\alpha)$ has degree at most $t$ for $t\ge1$. If $D$ varies, conjugation still yields a signed permutation, but the shift of the $r$-bit depends on $z$. The permitted $G$ thus have unique data $(\beta,c,\alpha,R)$ with $R\in\mathrm{RM}(t,q-1)$. Their factorization into $X_r^\beta$, $Z_r^\alpha$ and $U_{c,R}$ gives the listed generators (in that order). The first two anticommute, and the signs distinguish their two products.
+
+The right factor $G=U'_2U_2^{-1}$ is unique, so this action is free. The equivalence above proves transitivity on each fiber. There are $2\cdot 2^{q-1}\cdot2\cdot2^{D_{t,q-1}}$ choices. Dividing $|G_t|^2=2^{2(q+D_{t,q})}$ by this number and using $D_{t,q}=D_{t,q-1}+D_{t-1,q-1}$ proves [(4.6)](#eq-fiber). ∎
+
+<a id="sec-anchor"></a>
+
+### 4.3. Recovery with a known right gate
+
+An anchor supplies the full signed gate $U_2$, for example from words containing only signed translations as in Theorem [3.3](#thm-boundary-id). Figure [3](#fig-hadamard-dichotomy) displays the two observations that resolve interference for each input.
+
+<a id="fig-hadamard-dichotomy"></a>
+
+For the $Z_{e_r}$ and $X_{e_r}$ path signs $z,h$ at $(u_0,x)$, let $\eta=(a_1\oplus a_2)_r$ and $k_i=K_W(u_0\oplus i e_r,x)$. The butterfly and its two possible supports are
+
+$$
+\begin{pmatrix}k_0\\(-1)^\eta k_1\end{pmatrix}=
+\begin{pmatrix}1&1\\1&-1\end{pmatrix}\begin{pmatrix}z\\h\end{pmatrix},
+\qquad
+\begin{array}{c|cc}
+\Delta_r(x)&k_0&k_1\\\hline
+0&\pm2&0\\
+1&0&\pm2
+\end{array}
+$$
+
+At $u=0_q$, inputs with $\Delta_r(x)=1$ are blind. Unanchored fibers have $2^{q+1+D_{t,q-1}}$ factorizations for $t\ge1$. The identities $k_0^2+k_1^2=4$ and $k_0k_1=0$ distinguish routing and sign. With $U_2$ known, $2(D_t+q-1)$ scalar probes recover the phase, $a_{1,r}$ and all values of $P_1$.
+
+**Figure 3.** A single unscaled Hadamard between $U_1$ and $U_2$. The two paths add on the graph $u_r=\Delta_r(x)$ and cancel off it. The occupied member of a doublet gives the routing bit. Its sign gives the constructive value of $\Phi_W$. For $P_1=0$ and $a_2=0_q$ the blind set at $u=0_q$ is the half-space $x_r=1$. [Vector figure in the PDF](paper.pdf#page=9)
+
+<a id="thm-doublet-id"></a>
+
+**Theorem 4.3 (Paired frequencies and anchored uniqueness).** Let $(u_0)_r=0$ and put $k_i=K_W(u_0\oplus i e,x)$ for $i\in\{0,1\}$. The doublet satisfies
+
+<a id="eq-doublet"></a>
+
+$$
+k_0^2+k_1^2=4,\qquad k_0k_1=0,\qquad
+ k_0+k_1=2(-1)^{\Phi_W(u_0\oplus\Delta_r(x)e,x)} .
+\tag{4.7}
+$$
+
+It gives $\Delta_r(x)=\mathbf{1}_{k_0=0}$ and the constructive phase. If $t\ge1$, $U_2$ is known and $U_1,U_2\in G_t$, then $2(D_t+q-1)=O(q+D_t)$ predetermined scalar probes determine every bit of $a_1$ and all $2^q$ values of $P_1$. They consist of $D_t$ doublets based at $(0_q,x)$ for $|x|\le t$ and $q-1$ doublets based at $(e_s,0_q)$ for $s\ne r$.
+
+*Proof.* The two frequencies have opposite $r$-bits. Equation [(4.3)](#eq-interference) gives one zero and one entry of magnitude two at the frequency with $r$-bit $\Delta_r(x)$. This proves all parts of [(4.7)](#eq-doublet).
+
+At base frequency $0_q$ the occupied member and its sign determine $\Delta_r(x)$ and
+
+<a id="eq-theta"></a>
+
+$$
+\theta(x)=\Phi_W(\Delta_r(x)e,x)
+  =(a_{1,r}\oplus a_{2,r})\Delta_r(x)\oplus P_2(x)\oplus y_r\oplus P_1(y),
+ \qquad y=x\oplus a_2 .
+\tag{4.8}
+$$
+
+The derivative of $P_1$ has degree at most $t-1$, so [(4.1)](#eq-routing) gives $\deg\Delta_r\le\max(1,t-1)\le t$. The coefficient of $\Delta_r$ in [(4.8)](#eq-theta) is a constant. Thus both $\Delta_r$ and $\theta$ lie in $\mathrm{RM}(t,q)$ and are determined everywhere by their values on the low-weight ball. With $x=y\oplus a_2$, the known anchor gives
+
+<a id="eq-psi"></a>
+
+$$
+\Psi(y)=\theta(x)\oplus a_{2,r}\Delta_r(x)\oplus P_2(x)\oplus y_r
+        =P_1(y)\oplus a_{1,r}\Delta_r(y\oplus a_2).
+\tag{4.9}
+$$
+
+Now $\Delta_r(a_2)=P_1(0_q)\oplus P_1(e)$ and $\Delta_r(a_2\oplus e)=1\oplus\Delta_r(a_2)$. Adding the two instances of [(4.9)](#eq-psi) at $0_q$ and $e$ therefore gives
+
+$$
+a_{1,r}=\Psi(0_q)\oplus\Psi(e)\oplus\Delta_r(a_2),\qquad
+ P_1(y)=\Psi(y)\oplus a_{1,r}\Delta_r(y\oplus a_2).
+$$
+
+For $s\ne r$, compare the occupied sign in the doublet based at $(e_s,0_q)$ with that in the origin doublet. Their exponents differ by $\langle e_s,a_1\oplus a_2\rangle_2=a_{1,s}\oplus a_{2,s}$. The known $a_{2,s}$ gives $a_{1,s}$. This determines all parameters, hence also $\Phi_W$ in [(4.1)](#eq-routing). The $D_t+q-1$ doublets use exactly twice as many scalar entries. ∎
+
+<a id="rem-degree"></a>
+
+**Remark 2 (Degree at the affine endpoint).** An earlier proof assigned degree at most $t-1$ to the routing bit itself. That bound applies to the derivative in [(4.1)](#eq-routing). At $t=1$, $P_1=0$ and $a_2=0_q$ give $\Delta_r(x)=x_r$. The low-weight reconstruction uses the valid bound $\deg\Delta_r\le t$.
+
+<a id="sec-formal"></a>
+
+## 5. Formal Mechanization and Exact Computational Verification
+
+<a id="sec-kernel"></a>
+
+### 5.1. Kernel statements and their scope
+
+The release uses core Lean 4, pinned to `leanprover/lean4:v4.35.0`. Its 82 theorems span `WeylChart.PhasePolyChart` (30), `WeylChart.ReedMullerPeeling` (11), `WeylChart.BoundaryIdentifiability` (25) and `WeylChart.HadamardMixing` (16). The audit records 35 axiom-free, 13 with `[propext]`, and 34 with `[propext, Quot.sound]`. No theorem depends on `Classical.choice`, `sorryAx` or `Lean.ofReduceBool`. The sources use neither `sorry` nor `native_decide`. The project in `lean/weylchart/` includes `axcheck.lean` and its frozen output `axcheck.log`.
+
+The kernel proves Pauli biorthogonality, the stabilizer generators and anchored uniqueness. Table [1](#tab-lean) also identifies the general inversion, distance and fiber-count arguments proved in the text.
+
+<a id="tab-lean"></a>
+
+**Table 1.** Theorem-to-Lean crosswalk. Module names have the prefix `WeylChart.` The final column gives the axiom profile for every declaration in its row. The code 0 denotes no axioms, P denotes `[propext]`, and PQ denotes `[propext, Quot.sound]`.
+
+| Theorem / Result | Lean 4 Module | Primary Kernel Declarations | Axiom Profile |
+|---|---|---|---|
+| Lemma [1](#lem-characters) | PhasePolyChart | `charSum_eq_all_q` | PQ |
+| Thm. [2.1](#thm-isometry), carrier | PhasePolyChart | `weylChart_id_all_q`<br>`weylChart_pauli_basis_and_chirp_bridge_all_q` | P |
+| Thm. [2.1](#thm-isometry), Pauli pairing | PhasePolyChart | `weylChart_parseval_biorthog_all_q` | PQ |
+| Thm. [2.2](#thm-native-word), action and word | PhasePolyChart | `weylChart_phaseGate_right_all_q`<br>`weylChart_word_terminal_all_q` | PQ |
+| Thm. [2.3](#thm-edroh), rails | PhasePolyChart | `edroh_weylChart_defect_transport_all_q` | PQ |
+| Dense witness | PhasePolyChart | `dense_matmul_false_con_witness` | 0 |
+| Thm. [3.1](#thm-moebius), inversion | ReedMullerPeeling | `moebius_involution_all_q` | 0 |
+| Thms. [3.1](#thm-moebius), [3.2](#thm-shift-top), ball and shift | ReedMullerPeeling | `rm_determined_by_low_weight_probes_all_q`<br>`shift_rm_and_top_degree_all_q`<br>`directional_derivative_degree_drop_all_q` | PQ |
+| Thm. [3.2](#thm-shift-top), word layer | BoundaryIdentifiability | `wordPhase_top_degree_linear_all_q` | PQ |
+| Thm. [3.3](#thm-boundary-id), identification | BoundaryIdentifiability | `wordShift_from_boundary_probes_all_q`<br>`library_unique_of_invertible_B_all_q` | PQ |
+| Thm. [3.3](#thm-boundary-id), converse and bound | BoundaryIdentifiability | `gauge_indistinguishable_of_singular_B_all_q`<br>`binary_tree_query_lower_bound` | PQ |
+| Thm. [4.1](#thm-butterfly), two paths | HadamardMixing | `hadamard_square_eq_two_id_all_q`<br>`weylChart_hadamard_right_all_q`<br>`hadamardSandwich_eq_two_phaseGates_all_q`<br>`weylChart_hadamard_sandwich_all_q` | PQ |
+| Thm. [4.2](#thm-gauge), blindness and generators | HadamardMixing | `hadamard_single_slice_blindness_all_q`<br>`hadamard_pauli_XZ_gauge_all_q`<br>`hadamard_pauli_ZX_gauge_all_q`<br>`hadamard_wire_free_gauge_all_q` | PQ |
+| Thm. [4.3](#thm-doublet-id), doublets and anchor | HadamardMixing | `hadamard_doublet_complementary_and_extract_all_q`<br>`hadamard_sandwich_unique_with_anchor_all_q` | PQ |
+| Eq. [(2.2)](#eq-parseval), Prop. [3.4](#prop-rm-dist), Eq. [(4.6)](#eq-fiber) | Text proofs | General inversion and scaling, minimum distance, and completeness and count of the stabilizer. | n/a |
+
+Coordinates use `BV`, `bxor` and `bdot`. In `weylChart`, the Pauli input `pauliMat` gives the chirp bridge to `wcEntry` in the atlas [[10](#ref-yang15)]. The gate and word objects are `phaseGateMat`, `execWordMat`, `evalWordShift` and `evalWordPhase`, with `dualWeylStep` for the rails. The Boolean cube uses `bsub`, `bweight`, `moebius` and `isRM` for order, weight, transform and degree. Word parity is `wordParity` and the binary query tree is `BinDecisionTree`. The two mixing operators are `hadamardWireMat` and `hadamardSandwichMat`.
+
+<a id="sec-replay"></a>
+
+### 5.2. Exact arithmetic replays
+
+<a id="fact-replays"></a>
+
+**Fact 1 (Finite verification).** The three standard-library Python replays reproduce the outcomes in Table [2](#tab-verif) with integer arithmetic and arithmetic over $\mathbb{F}_2$. Every parameter recovery reported there agrees with the generating library.
+
+In `verification/`, the native, boundary and Hadamard runs are `replay_weyl_chart_native.py`, `replay_deep_boundary_id.py` and `replay_hadamard_mixing.py`. Their frozen outputs are `WEYL_CHART_NATIVE_RESULTS.out`, `DEEP_BOUNDARY_ID_RESULTS.out` and `HADAMARD_MIXING_RESULTS.out`, respectively. The native run compares the entire terminal chart to a dense product. The large boundary run evaluates individual signs without allocating the $4^{16}=4{,}294{,}967{,}296$ entries of one chart. The gauge counts exhaust all ordered gate pairs at the listed sizes. The anchored runs use ten trials on each of four wires per order.
+
+<a id="tab-verif"></a>
+
+**Table 2.** Exact Python replays. Boundary tuples give $(q,t,m,L)$. Parentheses after the query counts give $Q/4^q$, the fraction of one chart used as a size reference. Each anchored Hadamard probe counts one scalar entry.
+
+| Replay | Instance | Exact result |
+|---|---|---|
+| Native | Pauli charts and chirp, $q=1,2,3$ | All labels and all pairwise inner products exact |
+| Native | $\mathrm{RM}(3,4)$ word of depth 40 | Exact dense product, 0 new rail defects |
+| Native | $\mathrm{RM}(2,4)$ and $\mathrm{RM}(3,4)$ | 2,047 and 32,767 nonzero phases, minima $64/256$ and $32/256$ |
+| Boundary | $(3,1,5,9)$ | 35/35 bits in 35 queries ($5.47\times10^{-1}$) |
+| Boundary | $(4,1,7,11)$ | 63/63 bits in 63 queries ($2.46\times10^{-1}$) |
+| Boundary | $(4,2,5,9)$ | 75/75 bits in 75 queries ($2.93\times10^{-1}$) |
+| Boundary | $(4,3,12,15)$ | 228/228 bits in 228 queries ($8.91\times10^{-1}$) |
+| Boundary | $(8,2,25,33)$ | 1,125/1,125 bits in 1,125 queries ($1.72\times10^{-2}$) |
+| Boundary | $(16,2,15,29)$ | 2,295/2,295 bits in 2,295 queries ($5.34\times10^{-7}$) |
+| Boundary | New words at $q=8$, depth 65 | 0 errors in 2,048 terminal signs |
+| Boundary | Passive stream, $(q,t,m)=(6,2,14)$ | Exact recovery in 392 queries |
+| Boundary | Singular parity matrix, $q=4$ | All 256 entries agree on each of four words |
+| Hadamard | Butterfly and three gauge families | All checks passed at $q=1,2,3,4$ |
+| Hadamard | Exhaustive $(q,t)=(1,1)$ | 64 pairs, 8 operators, fiber size 8 |
+| Hadamard | Exhaustive $(q,t)=(2,1)$ | 1,024 pairs, 32 operators, fiber size 32 |
+| Hadamard | Exhaustive $(q,t)=(2,2)$ | 4,096 pairs, 128 operators, fiber size 32 |
+| Hadamard | Exhaustive $(q,t)=(3,1)$ | 16,384 pairs, 128 operators, fiber size 128 |
+| Hadamard | Anchored $q=4$, $t=1,2,3$ | 40/40 trials per order in 16, 28, 36 scalar probes, respectively |
+
+<a id="sec-scope"></a>
+
+## 6. Scope Boundaries and Multi-Hadamard Path Branching
+
+The optimal binary count assumes exact signed observations of known words in a translation library. Rank deficiency leaves a constant-phase ambiguity even with complete access to those words. With one Hadamard, the doublet determines the interference support and constructive sign. Recovering a particular factorization requires additional data such as the right anchor. The count in Theorem [4.3](#thm-doublet-id) covers scalar entries of the mixed word after that anchor has been supplied.
+
+For $h$ interposed unscaled Hadamards, expand each $Z_{e_r}+X_{e_r}$ by distributivity. Every choice of one of its two terms at each of the $h$ positions gives a product of signed translations, hence a signed translation by Definition [2](#def-word). Its chart is a character in frequency with a path-dependent spatial sign. Thus each terminal entry is a sum of $2^h$ signed terms before coincident paths are combined. Already two consecutive Hadamards on one wire give $2I_N$ by Theorem [4.1](#thm-butterfly). With intervening nonlinear phases the path signs can depend on the input. How the Walsh spectra of these path phases, including the ranks of quadratic phases, constrain the observable sums remains open. So does the minimum number of frequency probes as a function of $h$ and $q$.
+
+## Authorship and provenance
+
+Won Chul Yang developed the published dual-rail carrier foundations, the $T_0$ pointed-zero framework, negation-complexity filtration, socle-differential carry, receptor trichotomy and twisted-tower class $\delta_m(d_m)=xy$ [[1](#ref-yang2), [2](#ref-yang3), [3](#ref-yang4), [4](#ref-yang6), [5](#ref-yang8), [6](#ref-yang9), [7](#ref-yang10), [8](#ref-yang11), [9](#ref-yang14), [10](#ref-yang15)]. The chart execution laws, shift-peeling identification theorem, single-Hadamard dichotomy, formal proofs, exact replays and manuscript were developed with AI assistance. The kernel audit and replay artifacts identify the verifiable claims of this release. Correspondence may be sent to [wcy0969@gmail.com](mailto:wcy0969@gmail.com).
+
+Manuscript and artifacts, Concept DOI [10.5281/zenodo.24722581](https://doi.org/10.5281/zenodo.24722581).<br>
+[github.com/ycmath/weyl-chart-boundary-identification](https://github.com/ycmath/weyl-chart-boundary-identification)<br>
+Series repository, [github.com/ycmath/dual-rail-carrier-program](https://github.com/ycmath/dual-rail-carrier-program).
 
 ## References
 
-1. W. C. Yang, *The Cohomological Price of NOT*, Zenodo (2026), GitHub: https://github.com/ycmath/cohomological-price-of-not, DOI: [10.5281/zenodo.21774597](https://doi.org/10.5281/zenodo.21774597).
-2. W. C. Yang, *Finite-Energy Epistemic Logic with Conservative Pointed Extension and Negation Geometry*, Zenodo (2026), GitHub: https://github.com/ycmath/finite-energy-epistemic-logic, DOI: [10.5281/zenodo.21800031](https://doi.org/10.5281/zenodo.21800031).
-3. W. C. Yang, *The Price of NOT on D4*, Zenodo (2026), GitHub: https://github.com/ycmath/price-of-not-on-d4, DOI: [10.5281/zenodo.21800033](https://doi.org/10.5281/zenodo.21800033).
-4. W. C. Yang, *The Resolved-Face Crown of the Dual-Rail Carrier: Self-Dual Completeness, the Exact Count, and One-Constant Completion*, Zenodo (2026), GitHub: https://github.com/ycmath/dual-rail-crown, DOI: [10.5281/zenodo.21866741](https://doi.org/10.5281/zenodo.21866741).
-5. W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, Zenodo (2026), GitHub: https://github.com/ycmath/demorgan-degree-three-no-go, DOI: [10.5281/zenodo.21868927](https://doi.org/10.5281/zenodo.21868927).
-6. W. C. Yang, *Carry and Associator Decouple by Bidegree: the Socle Differential of the Dual-Rail Carrier*, Zenodo (2026), GitHub: https://github.com/ycmath/carry-bidegree-decoupling, DOI: [10.5281/zenodo.21869439](https://doi.org/10.5281/zenodo.21869439).
-7. W. C. Yang, *The Dual-Rail Carry and the Bockstein Obstructions of CSS Codes Are Distinct Siblings: a Scoped No-Go*, Zenodo (2026), GitHub: https://github.com/ycmath/carry-qec-distinct-siblings, DOI: [10.5281/zenodo.21869871](https://doi.org/10.5281/zenodo.21869871).
-8. W. C. Yang, *The Carrier R-Flip: One Degree-One, 2-Primary Obstruction with Three Faces*, Zenodo (2026), GitHub: https://github.com/ycmath/carrier-r-flip, DOI: [10.5281/zenodo.21870654](https://doi.org/10.5281/zenodo.21870654).
-9. W. C. Yang, *The One-Hot Law and the Assembly Dichotomy on Odd Flat Carriers*, Zenodo (2026), GitHub: https://github.com/ycmath/onehot-assembly-dichotomy, DOI: [10.5281/zenodo.22069704](https://doi.org/10.5281/zenodo.22069704).
-10. W. C. Yang, *From the Twisted Carry Defect to the Weyl–Clifford Operator Atlas: Central-Extension Realization, 𝔽₄ Graeco-Latin Interleaving, and Epistemic Dual-Rail Holography*, Dual-Rail Carrier Program Companion #15, Zenodo (2026), GitHub: https://github.com/ycmath/dual-rail-weyl-clifford-atlas, DOI: [10.5281/zenodo.24722511](https://doi.org/10.5281/zenodo.24722511).
-11. M. Amy, D. Maslov, and M. Mosca, "Polynomial-time T-depth optimization of Clifford+T circuits via matroid partitioning," *IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst.* **33**(10), 1476–1489 (2014), DOI: [10.1109/TCAD.2014.2341953](https://doi.org/10.1109/TCAD.2014.2341953).
-12. S. Aaronson and D. Gottesman, "Improved simulation of stabilizer circuits," *Phys. Rev. A* **70**, 052328 (2004), DOI: [10.1103/PhysRevA.70.052328](https://doi.org/10.1103/PhysRevA.70.052328).
-13. T. A. Plate, "Holographic reduced representations," *IEEE Trans. Neural Netw.* **6**(3), 623–641 (1995), DOI: [10.1109/72.377968](https://doi.org/10.1109/72.377968).
-14. P. Kanerva, "Hyperdimensional computing: An introduction to computing in distributed representation with high-dimensional random vectors," *Cogn. Comput.* **1**(2), 139–159 (2009), DOI: [10.1007/s12559-009-9009-8](https://doi.org/10.1007/s12559-009-9009-8).
-15. J. R. McClean, S. Boixo, V. N. Smelyanskiy, R. Babbush, and H. Neven, "Barren plateaus in quantum neural network training landscapes," *Nat. Commun.* **9**, 4812 (2018), DOI: [10.1038/s41467-018-07090-4](https://doi.org/10.1038/s41467-018-07090-4).
-16. D. Gross, "Hudson's theorem for finite-dimensional quantum systems," *J. Math. Phys.* **47**, 122107 (2006), DOI: [10.1063/1.2393152](https://doi.org/10.1063/1.2393152).
-17. F. J. MacWilliams and N. J. A. Sloane, *The Theory of Error-Correcting Codes*, North-Holland (1977).
+1. <a id="ref-yang2"></a>W. C. Yang, *The Cohomological Price of NOT*, Dual-Rail Carrier Program, Companion Release 2, Zenodo (2026). Concept DOI [10.5281/zenodo.21774597](https://doi.org/10.5281/zenodo.21774597). [github.com/ycmath/cohomological-price-of-not](https://github.com/ycmath/cohomological-price-of-not).
+2. <a id="ref-yang3"></a>W. C. Yang, *Finite-Energy Epistemic Logic with Conservative Pointed Extension and Negation Geometry*, Dual-Rail Carrier Program, Companion Release 3, Zenodo (2026). Concept DOI [10.5281/zenodo.21800031](https://doi.org/10.5281/zenodo.21800031). [github.com/ycmath/finite-energy-epistemic-logic](https://github.com/ycmath/finite-energy-epistemic-logic).
+3. <a id="ref-yang4"></a>W. C. Yang, *The Price of NOT on D4*, Dual-Rail Carrier Program, Companion Release 4, Zenodo (2026). Concept DOI [10.5281/zenodo.21800033](https://doi.org/10.5281/zenodo.21800033). [github.com/ycmath/price-of-not-on-d4](https://github.com/ycmath/price-of-not-on-d4).
+4. <a id="ref-yang6"></a>W. C. Yang, *The Resolved-Face Crown of the Dual-Rail Carrier: Self-Dual Completeness, the Exact Count, and One-Constant Completion*, Dual-Rail Carrier Program, Companion Release 6, Zenodo (2026). Concept DOI [10.5281/zenodo.21866741](https://doi.org/10.5281/zenodo.21866741). [github.com/ycmath/dual-rail-crown](https://github.com/ycmath/dual-rail-crown).
+5. <a id="ref-yang8"></a>W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, Dual-Rail Carrier Program, Companion Release 8, Zenodo (2026). Concept DOI [10.5281/zenodo.21868927](https://doi.org/10.5281/zenodo.21868927). [github.com/ycmath/demorgan-degree-three-no-go](https://github.com/ycmath/demorgan-degree-three-no-go).
+6. <a id="ref-yang9"></a>W. C. Yang, *Carry and Associator Decouple by Bidegree: the Socle Differential of the Dual-Rail Carrier*, Dual-Rail Carrier Program, Companion Release 9, Zenodo (2026). Concept DOI [10.5281/zenodo.21869439](https://doi.org/10.5281/zenodo.21869439). [github.com/ycmath/carry-bidegree-decoupling](https://github.com/ycmath/carry-bidegree-decoupling).
+7. <a id="ref-yang10"></a>W. C. Yang, *The Dual-Rail Carry and the Bockstein Obstructions of CSS Codes Are Distinct Siblings: a Scoped No-Go*, Dual-Rail Carrier Program, Companion Release 10, Zenodo (2026). Concept DOI [10.5281/zenodo.21869871](https://doi.org/10.5281/zenodo.21869871). [github.com/ycmath/carry-qec-distinct-siblings](https://github.com/ycmath/carry-qec-distinct-siblings).
+8. <a id="ref-yang11"></a>W. C. Yang, *The Carrier R-Flip: One Degree-One, 2-Primary Obstruction with Three Faces*, Dual-Rail Carrier Program, Companion Release 11, Zenodo (2026). Concept DOI [10.5281/zenodo.21870654](https://doi.org/10.5281/zenodo.21870654). [github.com/ycmath/carrier-r-flip](https://github.com/ycmath/carrier-r-flip).
+9. <a id="ref-yang14"></a>W. C. Yang, *The One-Hot Law and the Assembly Dichotomy on Odd Flat Carriers*, Dual-Rail Carrier Program, Companion Release 14, Zenodo (2026). Concept DOI [10.5281/zenodo.22069704](https://doi.org/10.5281/zenodo.22069704). [github.com/ycmath/onehot-assembly-dichotomy](https://github.com/ycmath/onehot-assembly-dichotomy).
+10. <a id="ref-yang15"></a>W. C. Yang, *From the Twisted Carry Defect to the Weyl–Clifford Operator Atlas: Central-Extension Realization, $\mathbb{F}_4$ Graeco-Latin Interleaving, and Epistemic Dual-Rail Holography*, Dual-Rail Carrier Program, Companion Release 15, Zenodo (2026). Concept DOI [10.5281/zenodo.24722511](https://doi.org/10.5281/zenodo.24722511). [github.com/ycmath/dual-rail-weyl-clifford-atlas](https://github.com/ycmath/dual-rail-weyl-clifford-atlas).
+11. <a id="ref-amymaslovmosca2014"></a>M. Amy, D. Maslov and M. Mosca, *Polynomial-time $T$-depth optimization of Clifford+$T$ circuits via matroid partitioning*, IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst. **33** (2014), no. 10, 1476–1489. DOI [10.1109/TCAD.2014.2341953](https://doi.org/10.1109/TCAD.2014.2341953).
+12. <a id="ref-aaronsongottesman2004"></a>S. Aaronson and D. Gottesman, *Improved simulation of stabilizer circuits*, Phys. Rev. A **70** (2004), 052328. DOI [10.1103/PhysRevA.70.052328](https://doi.org/10.1103/PhysRevA.70.052328).
+13. <a id="ref-plate1995"></a>T. A. Plate, *Holographic reduced representations*, IEEE Trans. Neural Netw. **6** (1995), no. 3, 623–641. DOI [10.1109/72.377968](https://doi.org/10.1109/72.377968).
+14. <a id="ref-kanerva2009"></a>P. Kanerva, *Hyperdimensional computing: An introduction to computing in distributed representation with high-dimensional random vectors*, Cogn. Comput. **1** (2009), no. 2, 139–159. DOI [10.1007/s12559-009-9009-8](https://doi.org/10.1007/s12559-009-9009-8).
+15. <a id="ref-mcclean2018"></a>J. R. McClean, S. Boixo, V. N. Smelyanskiy, R. Babbush and H. Neven, *Barren plateaus in quantum neural network training landscapes*, Nat. Commun. **9** (2018), 4812. DOI [10.1038/s41467-018-07090-4](https://doi.org/10.1038/s41467-018-07090-4).
+16. <a id="ref-gross2006"></a>D. Gross, *Hudson's theorem for finite-dimensional quantum systems*, J. Math. Phys. **47** (2006), 122107. DOI [10.1063/1.2393152](https://doi.org/10.1063/1.2393152).
+17. <a id="ref-macwilliamssloane1977"></a>F. J. MacWilliams and N. J. A. Sloane, *The Theory of Error-Correcting Codes*, North-Holland Mathematical Library **16**, North-Holland (1977), Ch. 13, 370–405. Chapter DOI [10.1016/S0924-6509(08)70538-5](https://doi.org/10.1016/S0924-6509(08)70538-5).
+18. <a id="ref-shi2003"></a>Y. Shi, *Both Toffoli and controlled-NOT need little help to do universal quantum computing*, Quantum Inf. Comput. **3** (2003), no. 1, 84–92. DOI [10.26421/QIC3.1-7](https://doi.org/10.26421/QIC3.1-7).
