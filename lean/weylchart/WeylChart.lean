@@ -2,3 +2,4 @@ import WeylChart.PhasePolyChart
 import WeylChart.ReedMullerPeeling
 import WeylChart.BoundaryIdentifiability
 import WeylChart.HadamardMixing
+import WeylChart.MultiHadamard

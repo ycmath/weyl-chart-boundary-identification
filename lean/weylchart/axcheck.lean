@@ -91,3 +91,33 @@ open WeylChart
 #print axioms hadamard_wire_free_gauge_all_q
 #print axioms isRM_bget_all_q
 #print axioms hadamard_sandwich_unique_with_anchor_all_q
+
+-- Module 5: WeylChart.MultiHadamard
+#print axioms weylChart_execMixedCircuit_eq_pathSum_all_q
+#print axioms matMulBV_assoc_all_q
+#print axioms phaseGateMat_orthog_all_q
+#print axioms hadamardWireMat_symm_all_q
+#print axioms execMixedCircuit_orthog_all_q
+#print axioms weylChart_column_parseval_all_q
+#print axioms weylChart_row_parseval_of_orthog_all_q
+#print axioms weylChart_mixedCircuit_col_row_energy_all_q
+#print axioms sumBV_translate_bxor_all_q
+#print axioms walsh_autocorr_sq_all_h
+#print axioms isRM1_eq_affine_all_h
+#print axioms isRM2_polar_law_all_h
+#print axioms quadratic_gauss_sq_rm2_all_h
+#print axioms radical_obstruction_cancels_rm2_all_h
+#print axioms symplectic_pair_elim_all_q
+#print axioms triangle_radical_offset_witness
+#print axioms ccz_hadamard3_weylChart_witness
+#print axioms hadamard_support_phase_decoupling_all_q
+#print axioms hadamard_sandwich_sharp_nonadaptive_unique_all_q
+#print axioms hadamard_sandwich_sharp_adaptive_unique_all_q
+#print axioms bv_pigeonhole_lt_all_dim
+#print axioms disjoint_support_nonadaptive_lower_bound
+#print axioms affine_product_ternary_lower_bound_all_dim
+#print axioms hidden_spike_ternary_lower_bound_all_dim
+#print axioms indexed_disjoint_support_nonadaptive_lower_bound_all_dim
+#print axioms multislice_rm_spike_ternary_lower_bound_all_dim
+#print axioms two_boundary_gauge_invariance_all_q
+#print axioms two_hadamard_cz_nonlocal_gauge_all_q

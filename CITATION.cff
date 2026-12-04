@@ -4,8 +4,8 @@ authors:
   - family-names: Yang
     given-names: Won Chul
 title: "Native Phase-Polynomial Execution, Optimal Deep Boundary Identification, and the Single-Hadamard Mixing Dichotomy on the Flat Weyl Operator Chart"
-version: v1.0.1
-date-released: 2026-12-02
+version: v1.0.3
+date-released: 2026-12-04
 doi: 10.5281/zenodo.24722581
 license: Apache-2.0
 repository-code: "https://github.com/ycmath/weyl-chart-boundary-identification"
