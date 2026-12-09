@@ -1,0 +1,88 @@
+{
+  "six_column_counts_by_relation_size": {
+    "0": 840,
+    "4": 6720,
+    "6": 448
+  },
+  "normalized_geometry_checks": {
+    "pair": 15,
+    "common_extra_hole": 182,
+    "triple": 210
+  },
+  "near_frame_incidence": {
+    "moving_counts_out_of_49": [
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "common_counts_out_of_56": [
+      0,
+      0,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "seeded_board_witnesses": {
+    "70": {
+      "contained-in-hyperplane": 80,
+      "coloop-3": 72,
+      "coloop-2": 7,
+      "aligned-three": 17,
+      "aligned-two": 64
+    },
+    "71": {
+      "contained-in-hyperplane": 80,
+      "coloop-3": 75,
+      "coloop-2": 5,
+      "aligned-two": 70,
+      "aligned-three": 10
+    },
+    "72": {
+      "contained-in-hyperplane": 80,
+      "coloop-3": 67,
+      "coloop-2": 13,
+      "aligned-three": 12,
+      "aligned-two": 68
+    },
+    "73": {
+      "contained-in-hyperplane": 80,
+      "coloop-3": 64,
+      "coloop-2": 16,
+      "aligned-two": 72,
+      "aligned-three": 8
+    },
+    "74": {
+      "contained-in-hyperplane": 80,
+      "coloop-2": 13,
+      "coloop-3": 67,
+      "aligned-two": 64,
+      "aligned-three": 16
+    }
+  },
+  "seed": 2026120542
+}

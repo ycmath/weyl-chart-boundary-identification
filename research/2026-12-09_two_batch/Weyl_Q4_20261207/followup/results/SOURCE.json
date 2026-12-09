@@ -1,0 +1,12 @@
+{
+  "previous_zip": "Weyl_MultiHadamard_20261203.zip",
+  "previous_zip_sha256": "d7682b219252a4bbf9b59da8c2301ca5b2af01c7230cd9570bbf72cec22581eb",
+  "baseline_report_sha256": "568117e8330872b71851f73b632bcc282d02a54f0c6a3f6a075cca24f6b841b8",
+  "base_commit": "3a70a2664be0eec55f54f56d4d2da666494e38d0",
+  "followup_date_KST": "2026-12-05",
+  "suggested_known_support_result": "user-supplied follow-up; proof audited and independently reimplemented",
+  "linked_conversation": "https://chatgpt.com/c/6b11390d-47ec-83ec-a1d6-a3265b792a33?messageId=375ace7c-1f43-52a6-ab1a-9bdbf5ff56d3",
+  "case_data": "independently generated; all random seeds are recorded in the associated JSON",
+  "remote_repository_writes": 0,
+  "additional_theorems_lean_checked": false
+}

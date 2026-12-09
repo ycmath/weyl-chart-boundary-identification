@@ -1,0 +1,425 @@
+{
+  "status": "PASS",
+  "oracle": "one exact signed scalar K(u,x)",
+  "query_model": "deterministic adaptive exact worst case; computation free",
+  "affine_cases": 3186,
+  "arbitrary_boolean_cases": 2122,
+  "affine_partial": [
+    {
+      "q": 0,
+      "m": 0,
+      "cases": 2,
+      "worst_queries": 1,
+      "claimed_optimum": 1,
+      "query_count_histogram": {
+        "1": 2
+      }
+    },
+    {
+      "q": 1,
+      "m": 0,
+      "cases": 8,
+      "worst_queries": 3,
+      "claimed_optimum": 3,
+      "query_count_histogram": {
+        "3": 8
+      }
+    },
+    {
+      "q": 1,
+      "m": 1,
+      "cases": 8,
+      "worst_queries": 3,
+      "claimed_optimum": 3,
+      "query_count_histogram": {
+        "2": 4,
+        "3": 4
+      }
+    },
+    {
+      "q": 2,
+      "m": 0,
+      "cases": 32,
+      "worst_queries": 5,
+      "claimed_optimum": 5,
+      "query_count_histogram": {
+        "5": 32
+      }
+    },
+    {
+      "q": 2,
+      "m": 1,
+      "cases": 32,
+      "worst_queries": 5,
+      "claimed_optimum": 5,
+      "query_count_histogram": {
+        "4": 16,
+        "5": 16
+      }
+    },
+    {
+      "q": 2,
+      "m": 2,
+      "cases": 32,
+      "worst_queries": 6,
+      "claimed_optimum": 6,
+      "query_count_histogram": {
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 8
+      }
+    },
+    {
+      "q": 3,
+      "m": 0,
+      "cases": 128,
+      "worst_queries": 7,
+      "claimed_optimum": 7,
+      "query_count_histogram": {
+        "7": 128
+      }
+    },
+    {
+      "q": 3,
+      "m": 1,
+      "cases": 128,
+      "worst_queries": 7,
+      "claimed_optimum": 7,
+      "query_count_histogram": {
+        "6": 64,
+        "7": 64
+      }
+    },
+    {
+      "q": 3,
+      "m": 2,
+      "cases": 128,
+      "worst_queries": 8,
+      "claimed_optimum": 8,
+      "query_count_histogram": {
+        "5": 32,
+        "6": 32,
+        "7": 32,
+        "8": 32
+      }
+    },
+    {
+      "q": 3,
+      "m": 3,
+      "cases": 128,
+      "worst_queries": 11,
+      "claimed_optimum": 11,
+      "query_count_histogram": {
+        "4": 16,
+        "5": 16,
+        "6": 16,
+        "7": 16,
+        "8": 16,
+        "9": 16,
+        "10": 16,
+        "11": 16
+      }
+    },
+    {
+      "q": 4,
+      "m": 0,
+      "cases": 512,
+      "worst_queries": 9,
+      "claimed_optimum": 9,
+      "query_count_histogram": {
+        "9": 512
+      }
+    },
+    {
+      "q": 4,
+      "m": 1,
+      "cases": 512,
+      "worst_queries": 9,
+      "claimed_optimum": 9,
+      "query_count_histogram": {
+        "8": 256,
+        "9": 256
+      }
+    },
+    {
+      "q": 4,
+      "m": 2,
+      "cases": 512,
+      "worst_queries": 10,
+      "claimed_optimum": 10,
+      "query_count_histogram": {
+        "7": 128,
+        "8": 128,
+        "9": 128,
+        "10": 128
+      }
+    },
+    {
+      "q": 4,
+      "m": 3,
+      "cases": 512,
+      "worst_queries": 13,
+      "claimed_optimum": 13,
+      "query_count_histogram": {
+        "6": 64,
+        "7": 64,
+        "8": 64,
+        "9": 64,
+        "10": 64,
+        "11": 64,
+        "12": 64,
+        "13": 64
+      }
+    },
+    {
+      "q": 4,
+      "m": 4,
+      "cases": 512,
+      "worst_queries": 20,
+      "claimed_optimum": 20,
+      "query_count_histogram": {
+        "5": 32,
+        "6": 32,
+        "7": 32,
+        "8": 32,
+        "9": 32,
+        "10": 32,
+        "11": 32,
+        "12": 32,
+        "13": 32,
+        "14": 32,
+        "15": 32,
+        "16": 32,
+        "17": 32,
+        "18": 32,
+        "19": 32,
+        "20": 32
+      }
+    }
+  ],
+  "arbitrary_full": [
+    {
+      "q": 0,
+      "all_boolean_phases": 2,
+      "cases": 2,
+      "queries": 1
+    },
+    {
+      "q": 1,
+      "all_boolean_phases": 4,
+      "cases": 8,
+      "queries": 3
+    },
+    {
+      "q": 2,
+      "all_boolean_phases": 16,
+      "cases": 64,
+      "queries": 6
+    },
+    {
+      "q": 3,
+      "all_boolean_phases": 256,
+      "cases": 2048,
+      "queries": 11
+    }
+  ],
+  "small_decision_tree_optima": [
+    {
+      "family": "affine_partial",
+      "q": 0,
+      "m": 0,
+      "operators": 2,
+      "optimum": 1,
+      "states": 2
+    },
+    {
+      "family": "affine_partial",
+      "q": 1,
+      "m": 0,
+      "operators": 8,
+      "optimum": 3,
+      "states": 27
+    },
+    {
+      "family": "affine_partial",
+      "q": 1,
+      "m": 1,
+      "operators": 8,
+      "optimum": 3,
+      "states": 13
+    },
+    {
+      "family": "affine_partial",
+      "q": 2,
+      "m": 0,
+      "operators": 32,
+      "optimum": 5,
+      "states": 1256
+    },
+    {
+      "family": "affine_partial",
+      "q": 2,
+      "m": 1,
+      "operators": 32,
+      "optimum": 5,
+      "states": 321
+    },
+    {
+      "family": "affine_partial",
+      "q": 2,
+      "m": 2,
+      "operators": 32,
+      "optimum": 6,
+      "states": 119
+    },
+    {
+      "family": "arbitrary_full",
+      "q": 0,
+      "operators": 2,
+      "optimum": 1,
+      "states": 2
+    },
+    {
+      "family": "arbitrary_full",
+      "q": 1,
+      "operators": 8,
+      "optimum": 3,
+      "states": 15
+    },
+    {
+      "family": "arbitrary_full",
+      "q": 2,
+      "operators": 64,
+      "optimum": 6,
+      "states": 491
+    },
+    {
+      "family": "arbitrary_partial",
+      "q": 1,
+      "m": 0,
+      "operators": 8,
+      "optimum": 3,
+      "states": 26
+    },
+    {
+      "family": "arbitrary_partial",
+      "q": 2,
+      "m": 0,
+      "operators": 64,
+      "optimum": 6,
+      "states": 4640
+    },
+    {
+      "family": "arbitrary_partial",
+      "q": 2,
+      "m": 1,
+      "operators": 64,
+      "optimum": 6,
+      "states": 699
+    }
+  ],
+  "elapsed_seconds": 0.48403106100158766,
+  "single_H_RM": [
+    {
+      "q": 1,
+      "t": 1,
+      "cases": 8,
+      "queries": 3,
+      "claimed_optimum": 3
+    },
+    {
+      "q": 2,
+      "t": 1,
+      "cases": 32,
+      "queries": 5,
+      "claimed_optimum": 5
+    },
+    {
+      "q": 2,
+      "t": 2,
+      "cases": 64,
+      "queries": 6,
+      "claimed_optimum": 6
+    },
+    {
+      "q": 3,
+      "t": 1,
+      "cases": 128,
+      "queries": 7,
+      "claimed_optimum": 7
+    },
+    {
+      "q": 3,
+      "t": 2,
+      "cases": 1024,
+      "queries": 10,
+      "claimed_optimum": 10
+    },
+    {
+      "q": 3,
+      "t": 3,
+      "cases": 2048,
+      "queries": 11,
+      "claimed_optimum": 11
+    }
+  ],
+  "single_H_RM_cases": 3304,
+  "arbitrary_partial": [
+    {
+      "q": 1,
+      "m": 0,
+      "cases": 8,
+      "queries": 3
+    },
+    {
+      "q": 1,
+      "m": 1,
+      "cases": 8,
+      "queries": 3
+    },
+    {
+      "q": 2,
+      "m": 0,
+      "cases": 64,
+      "queries": 6
+    },
+    {
+      "q": 2,
+      "m": 1,
+      "cases": 64,
+      "queries": 6
+    },
+    {
+      "q": 2,
+      "m": 2,
+      "cases": 64,
+      "queries": 6
+    },
+    {
+      "q": 3,
+      "m": 0,
+      "cases": 2048,
+      "queries": 11
+    },
+    {
+      "q": 3,
+      "m": 1,
+      "cases": 2048,
+      "queries": 11
+    },
+    {
+      "q": 3,
+      "m": 2,
+      "cases": 2048,
+      "queries": 11
+    },
+    {
+      "q": 3,
+      "m": 3,
+      "cases": 2048,
+      "queries": 11
+    }
+  ],
+  "arbitrary_partial_cases": 8400
+}

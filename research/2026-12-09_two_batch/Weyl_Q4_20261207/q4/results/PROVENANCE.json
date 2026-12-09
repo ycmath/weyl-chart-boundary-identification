@@ -1,0 +1,23 @@
+{
+  "date_kst": "2026-12-05",
+  "parent_archive": "Weyl_Endpoint_20261205.zip",
+  "parent_sha256": "a0fc22cbbe728ba7980ea271f862b1275ff7d6b2e3c6596ec3c172ee0eb4689b",
+  "circuit_paper_commit": "3a70a2664be0eec55f54f56d4d2da666494e38d0",
+  "source_verified_git_blob": "b7dec51ffafc0dda9c57a81665c47a017f51dbb4",
+  "source_snapshot_sha256": "67a9e13527446813aed7a56729122f7535072fd3132898180d684aed60f25287",
+  "remote_repository_mutations": 0,
+  "cpu_exact": "F2 bit elimination, integer counting, Python arbitrary precision, Farkas witnesses; SciPy is optional for finding witnesses only.",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "new_lean_kernel_run": false,
+  "global_two_batch_interval": [
+    75,
+    82
+  ],
+  "necessary_first_size_for_81": [
+    56,
+    74
+  ],
+  "global_81_feasibility": "open"
+}

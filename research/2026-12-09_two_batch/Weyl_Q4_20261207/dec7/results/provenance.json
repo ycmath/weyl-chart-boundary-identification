@@ -1,0 +1,14 @@
+{
+  "date_kst": "2026-12-07",
+  "pinned_source": "3a70a2664be0eec55f54f56d4d2da666494e38d0",
+  "previous_zip_sha256": "35ed8b831f8708a7fe37963f3e24fd193b431a1390e68207b1d53a93dccf4650",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.12.16",
+  "platform": "x86_64",
+  "oracle": "noiseless deterministic two-round identification, signed scalar cells of a quadratic affine-bijection graph, four binary wires",
+  "remote_writes": 0,
+  "phase0_branch": "all nonzero first signs +1",
+  "new_lean_status": "candidate, not kernel checked",
+  "prior_lean_checked": 29
+}

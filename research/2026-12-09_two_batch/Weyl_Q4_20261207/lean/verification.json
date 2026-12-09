@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source": "MultiHadamardCore.lean",
+  "source_sha256": "31c067a443baedbdd85eb4ab05c994df8889fc5e87168c48bb5e148caf4be572",
+  "exit_code": 0,
+  "declared_theorems": 29,
+  "audited_theorems": 29,
+  "axiom_free_theorems": 15,
+  "forbidden_axiom_dependencies": [],
+  "theorems": [
+    {
+      "theorem": "MultiHadamard.sign_xor",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.sign_square",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.sign_cancel_xor",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.sign_not",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.pair_cancellation",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.linear_elimination",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.quadratic_pair_elimination",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.quadratic_pair_elimination_parametric",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_add",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_mul_left",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_mul_right",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_neg",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_zero",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_translate",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.xor_comm",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_swap",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cubeSum_correlation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.walsh_square_autocorrelation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.translated_sign_cancellation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.radical_obstruction_cancels",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.cube_character_orthogonality",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.quadratic_sum_square",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "MultiHadamard.triangle_at_radical",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.triangle_radical_translation",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.triangle_polar_radical",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.triangle_zero_walsh",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.triangle_shifted_walsh",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.cubic_walsh_zero",
+      "axioms": []
+    },
+    {
+      "theorem": "MultiHadamard.cubic_walsh_nonzero",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "scope": "Core identities only; full rank, circuit, observation, gauge and query theorems remain written proofs/formalization candidates.",
+  "original_paper_toolchain": "leanprover/lean4:v4.35.0",
+  "original_toolchain_tested": false
+}

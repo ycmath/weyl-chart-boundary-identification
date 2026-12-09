@@ -1,0 +1,52 @@
+{
+  "known_82": {
+    "first_size": 75,
+    "largest_second_lower": 7,
+    "lower_total": 82,
+    "tested_block_linear_maps": 151200,
+    "witness": {
+      "input_normal": 1,
+      "input_bit": 1,
+      "output_normal": 1,
+      "output_bit": 1,
+      "linear_table": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "escape_lifts": 1,
+      "common_rank": 4,
+      "complementary_shift": 0
+    }
+  },
+  "mixed_board": {
+    "first_size": 58,
+    "largest_second_lower": 39,
+    "lower_total": 97,
+    "tested_block_linear_maps": 151200,
+    "witness": {
+      "input_normal": 4,
+      "input_bit": 1,
+      "output_normal": 4,
+      "output_bit": 1,
+      "linear_table": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "escape_lifts": 8,
+      "common_rank": 0,
+      "complementary_shift": 7
+    }
+  }
+}

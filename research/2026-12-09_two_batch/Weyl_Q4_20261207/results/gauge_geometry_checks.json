@@ -1,0 +1,151 @@
+{
+  "arithmetic": "integer only; no floating point",
+  "partial_hadamard": [
+    {
+      "q": 1,
+      "t": 1,
+      "mixed_wires": 0,
+      "tested": 8,
+      "stabilizer_size": 8,
+      "predicted": 8
+    },
+    {
+      "q": 1,
+      "t": 1,
+      "mixed_wires": 1,
+      "tested": 8,
+      "stabilizer_size": 8,
+      "predicted": 8
+    },
+    {
+      "q": 2,
+      "t": 1,
+      "mixed_wires": 0,
+      "tested": 32,
+      "stabilizer_size": 32,
+      "predicted": 32
+    },
+    {
+      "q": 2,
+      "t": 1,
+      "mixed_wires": 1,
+      "tested": 32,
+      "stabilizer_size": 32,
+      "predicted": 32
+    },
+    {
+      "q": 2,
+      "t": 1,
+      "mixed_wires": 2,
+      "tested": 32,
+      "stabilizer_size": 32,
+      "predicted": 32
+    },
+    {
+      "q": 2,
+      "t": 2,
+      "mixed_wires": 0,
+      "tested": 64,
+      "stabilizer_size": 64,
+      "predicted": 64
+    },
+    {
+      "q": 2,
+      "t": 2,
+      "mixed_wires": 1,
+      "tested": 64,
+      "stabilizer_size": 32,
+      "predicted": 32
+    },
+    {
+      "q": 2,
+      "t": 2,
+      "mixed_wires": 2,
+      "tested": 64,
+      "stabilizer_size": 32,
+      "predicted": 32
+    },
+    {
+      "q": 3,
+      "t": 2,
+      "mixed_wires": 0,
+      "tested": 1024,
+      "stabilizer_size": 1024,
+      "predicted": 1024
+    },
+    {
+      "q": 3,
+      "t": 2,
+      "mixed_wires": 1,
+      "tested": 1024,
+      "stabilizer_size": 256,
+      "predicted": 256
+    },
+    {
+      "q": 3,
+      "t": 2,
+      "mixed_wires": 2,
+      "tested": 1024,
+      "stabilizer_size": 128,
+      "predicted": 128
+    },
+    {
+      "q": 3,
+      "t": 2,
+      "mixed_wires": 3,
+      "tested": 1024,
+      "stabilizer_size": 128,
+      "predicted": 128
+    },
+    {
+      "q": 3,
+      "t": 3,
+      "mixed_wires": 0,
+      "tested": 2048,
+      "stabilizer_size": 2048,
+      "predicted": 2048
+    },
+    {
+      "q": 3,
+      "t": 3,
+      "mixed_wires": 1,
+      "tested": 2048,
+      "stabilizer_size": 256,
+      "predicted": 256
+    },
+    {
+      "q": 3,
+      "t": 3,
+      "mixed_wires": 2,
+      "tested": 2048,
+      "stabilizer_size": 128,
+      "predicted": 128
+    },
+    {
+      "q": 3,
+      "t": 3,
+      "mixed_wires": 3,
+      "tested": 2048,
+      "stabilizer_size": 128,
+      "predicted": 128
+    }
+  ],
+  "nonlocal_two_hadamard": {
+    "q": 2,
+    "t": 2,
+    "hadamard_wires": [
+      0,
+      0
+    ],
+    "ordered_triples": 262144,
+    "distinct_operators": 128,
+    "fiber_histogram": {
+      "2048": 128
+    },
+    "independent_local_gauge_orbit_size": 1024,
+    "local_orbits_per_operator": 2,
+    "nonlocal_witness": "(I,I,I) and (CZ,I,CZ)",
+    "witness_equal": true,
+    "CZ_not_in_local_intersection": true
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "q2": {
+    "two_batch_optimum": 11,
+    "first_mask": 119,
+    "all_masks_covered": 65536
+  },
+  "alternative_q3": {
+    "first": 24,
+    "second_max": 8,
+    "total_signed": 172032,
+    "graphs_per_total_cost": {
+      "27": 288,
+      "28": 192,
+      "31": 576,
+      "32": 288
+    }
+  },
+  "gap_counting_test": [
+    {
+      "q": 2,
+      "lower_side": 6,
+      "upper_side": 9,
+      "strict_gap_proved": false
+    },
+    {
+      "q": 3,
+      "lower_side": 336,
+      "upper_side": 278,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 4,
+      "lower_side": 60480,
+      "upper_side": 39837,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 5,
+      "lower_side": 39997440,
+      "upper_side": 25016854,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 6,
+      "lower_side": 100793548800,
+      "upper_side": 65181084014,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 7,
+      "lower_side": 983099957575680,
+      "upper_side": 687973162977148,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 8,
+      "lower_side": 37436446384481894400,
+      "upper_side": 29173461487993651005,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 9,
+      "lower_side": 5596898480265581140377600,
+      "upper_side": 4959191455413958990789814,
+      "strict_gap_proved": true
+    },
+    {
+      "q": 10,
+      "lower_side": 3297961235699533155805220044800,
+      "upper_side": 3378594324545113676428766335278,
+      "strict_gap_proved": false
+    },
+    {
+      "q": 11,
+      "lower_side": 7681054321182656705346315868962816000,
+      "upper_side": 9226841144068181814811252954842762812,
+      "strict_gap_proved": false
+    },
+    {
+      "q": 12,
+      "lower_side": 70859385220643383560668118695409673568256000,
+      "upper_side": 101026788464685903544160764030715974613221346,
+      "strict_gap_proved": false
+    }
+  ]
+}

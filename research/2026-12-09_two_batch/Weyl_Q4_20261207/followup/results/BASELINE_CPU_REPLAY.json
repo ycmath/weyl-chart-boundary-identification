@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "manifest_files_checked": 36,
+  "frozen_source_hashes_match": true,
+  "replays": [
+    {
+      "script": "run_exact.py",
+      "exit_code": 0,
+      "seconds": 6.924394018000044,
+      "stdout_sha256": "81fd7208e12700855b454b459fab1da35a2495fcce94d6ab893f6309bbc3862b"
+    },
+    {
+      "script": "query_recovery.py",
+      "exit_code": 0,
+      "seconds": 1.0824935090000736,
+      "stdout_sha256": "7d68d88bf46b0dbf6f10080c1c68252aa5732a16696a9cc6974e71793c3c34f8"
+    },
+    {
+      "script": "known_support_optimal.py",
+      "exit_code": 0,
+      "seconds": 1.1854609199999686,
+      "stdout_sha256": "e962b5ad3388e39b2ff27af97c0abf7f5b73d422d3432329fabe4c14d9639024"
+    },
+    {
+      "script": "gauge_geometry_checks.py",
+      "exit_code": 0,
+      "seconds": 1.7924078570000574,
+      "stdout_sha256": "d299380b9cc7313848c8ab8051fb94d0fdd12b916a72bc5d2a1501fc8eb1023e"
+    },
+    {
+      "script": "gauge_intersection.py",
+      "exit_code": 0,
+      "seconds": 0.8377266130000862,
+      "stdout_sha256": "92263bead9cde907edb03bad4312325e4e7941e9ca78528afe08d016a0dde144"
+    },
+    {
+      "script": "nonadaptive_queries.py",
+      "exit_code": 0,
+      "seconds": 1.0604489050000439,
+      "stdout_sha256": "e3bbd83987facf74c6ef60bf04a901d96c9ca6857b3b0e71facbde49519db39c"
+    }
+  ],
+  "lean_replayed": false,
+  "original_lean_4_35_tested": false
+}

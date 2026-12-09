@@ -1,0 +1,57 @@
+{
+  "exhaustive_q3": {
+    "affine_maps": 1344,
+    "quadratic_phases": 128,
+    "charts": 172032,
+    "worst_and_batch_sizes": {
+      "two": [
+        28,
+        4
+      ],
+      "three": [
+        14,
+        10,
+        5
+      ],
+      "four": [
+        14,
+        6,
+        4,
+        4
+      ]
+    },
+    "worst_total": {
+      "two": 32,
+      "three": 29,
+      "four": 28
+    },
+    "histogram_by_support": {
+      "two": {
+        "31": 672,
+        "32": 672
+      },
+      "three": {
+        "27": 672,
+        "28": 560,
+        "29": 112
+      },
+      "four": {
+        "27": 1008,
+        "28": 336
+      }
+    },
+    "distinct_signed_transcripts": {
+      "two": 172032,
+      "three": 172032,
+      "four": 172032
+    }
+  },
+  "general_q_samples": {
+    "q_range": [
+      1,
+      8
+    ],
+    "recovered_protocol_instances": 192,
+    "seed": 20261205
+  }
+}

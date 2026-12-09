@@ -1,0 +1,182 @@
+{
+  "arithmetic": "exact F2 and integers",
+  "seed": 20261203,
+  "theorem_scope": "all real Clifford charts with prescribed balanced affine support; no fixed-skeleton claim",
+  "records": [
+    {
+      "q": 1,
+      "k": 0,
+      "mode": "exhaustive",
+      "tests": 8,
+      "scalar_queries": 3,
+      "counting_lower_bound": 3
+    },
+    {
+      "q": 1,
+      "k": 1,
+      "mode": "exhaustive",
+      "tests": 4,
+      "scalar_queries": 2,
+      "counting_lower_bound": 2
+    },
+    {
+      "q": 2,
+      "k": 0,
+      "mode": "exhaustive",
+      "tests": 768,
+      "scalar_queries": 10,
+      "counting_lower_bound": 10
+    },
+    {
+      "q": 2,
+      "k": 1,
+      "mode": "exhaustive",
+      "tests": 64,
+      "scalar_queries": 6,
+      "counting_lower_bound": 6
+    },
+    {
+      "q": 2,
+      "k": 2,
+      "mode": "exhaustive",
+      "tests": 16,
+      "scalar_queries": 4,
+      "counting_lower_bound": 4
+    },
+    {
+      "q": 3,
+      "k": 0,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 21
+    },
+    {
+      "q": 3,
+      "k": 1,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 15
+    },
+    {
+      "q": 3,
+      "k": 3,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 7
+    },
+    {
+      "q": 4,
+      "k": 0,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 36
+    },
+    {
+      "q": 4,
+      "k": 1,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 28
+    },
+    {
+      "q": 4,
+      "k": 2,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 21
+    },
+    {
+      "q": 4,
+      "k": 4,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 11
+    },
+    {
+      "q": 5,
+      "k": 0,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 55
+    },
+    {
+      "q": 5,
+      "k": 1,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 45
+    },
+    {
+      "q": 5,
+      "k": 2,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 36
+    },
+    {
+      "q": 5,
+      "k": 5,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 16
+    },
+    {
+      "q": 8,
+      "k": 0,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 136
+    },
+    {
+      "q": 8,
+      "k": 1,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 120
+    },
+    {
+      "q": 8,
+      "k": 4,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 78
+    },
+    {
+      "q": 8,
+      "k": 8,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 37
+    },
+    {
+      "q": 12,
+      "k": 0,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 300
+    },
+    {
+      "q": 12,
+      "k": 1,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 276
+    },
+    {
+      "q": 12,
+      "k": 6,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 171
+    },
+    {
+      "q": 12,
+      "k": 12,
+      "mode": "seeded",
+      "tests": 30,
+      "scalar_queries": 79
+    }
+  ],
+  "total_trials": 1430,
+  "failures": 0
+}

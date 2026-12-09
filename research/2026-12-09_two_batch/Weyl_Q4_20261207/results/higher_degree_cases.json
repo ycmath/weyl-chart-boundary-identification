@@ -1,0 +1,3150 @@
+[
+  {
+    "n": 3,
+    "trial": 0,
+    "terms": [
+      2,
+      5,
+      7
+    ],
+    "branched_variables": 1,
+    "value": -2
+  },
+  {
+    "n": 3,
+    "trial": 1,
+    "terms": [
+      4,
+      6,
+      7
+    ],
+    "branched_variables": 1,
+    "value": 2
+  },
+  {
+    "n": 3,
+    "trial": 2,
+    "terms": [
+      0,
+      3,
+      4
+    ],
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "n": 3,
+    "trial": 3,
+    "terms": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "branched_variables": 1,
+    "value": 2
+  },
+  {
+    "n": 3,
+    "trial": 4,
+    "terms": [
+      1,
+      3,
+      6,
+      7
+    ],
+    "branched_variables": 1,
+    "value": 2
+  },
+  {
+    "n": 3,
+    "trial": 5,
+    "terms": [
+      3
+    ],
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "n": 3,
+    "trial": 6,
+    "terms": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "n": 3,
+    "trial": 7,
+    "terms": [
+      0,
+      4,
+      6
+    ],
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "n": 3,
+    "trial": 8,
+    "terms": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "n": 3,
+    "trial": 9,
+    "terms": [
+      0,
+      1,
+      7
+    ],
+    "branched_variables": 1,
+    "value": -2
+  },
+  {
+    "n": 3,
+    "trial": 10,
+    "terms": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "n": 3,
+    "trial": 11,
+    "terms": [
+      2,
+      4,
+      6
+    ],
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "n": 4,
+    "trial": 0,
+    "terms": [
+      0,
+      4,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "n": 4,
+    "trial": 1,
+    "terms": [
+      6,
+      15
+    ],
+    "branched_variables": 2,
+    "value": 10
+  },
+  {
+    "n": 4,
+    "trial": 2,
+    "terms": [
+      1,
+      9,
+      11
+    ],
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "n": 4,
+    "trial": 3,
+    "terms": [
+      1,
+      10,
+      12,
+      14
+    ],
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "n": 4,
+    "trial": 4,
+    "terms": [
+      1,
+      12,
+      15
+    ],
+    "branched_variables": 2,
+    "value": -2
+  },
+  {
+    "n": 4,
+    "trial": 5,
+    "terms": [
+      2,
+      8,
+      13,
+      14
+    ],
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "n": 4,
+    "trial": 6,
+    "terms": [
+      2,
+      5,
+      6,
+      7,
+      11
+    ],
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "n": 4,
+    "trial": 7,
+    "terms": [
+      0,
+      9,
+      12
+    ],
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "n": 4,
+    "trial": 8,
+    "terms": [
+      0,
+      1,
+      2,
+      7,
+      14
+    ],
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "n": 4,
+    "trial": 9,
+    "terms": [
+      0,
+      4,
+      5,
+      6,
+      11
+    ],
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "n": 4,
+    "trial": 10,
+    "terms": [
+      0,
+      3,
+      5,
+      6,
+      8,
+      14
+    ],
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "n": 4,
+    "trial": 11,
+    "terms": [
+      4,
+      6,
+      10,
+      11,
+      13
+    ],
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "n": 5,
+    "trial": 0,
+    "terms": [
+      12,
+      13,
+      25,
+      28
+    ],
+    "branched_variables": 1,
+    "value": 24
+  },
+  {
+    "n": 5,
+    "trial": 1,
+    "terms": [
+      5,
+      23
+    ],
+    "branched_variables": 2,
+    "value": 20
+  },
+  {
+    "n": 5,
+    "trial": 2,
+    "terms": [
+      3,
+      10,
+      19,
+      21,
+      28
+    ],
+    "branched_variables": 1,
+    "value": 12
+  },
+  {
+    "n": 5,
+    "trial": 3,
+    "terms": [
+      5,
+      6,
+      18,
+      21
+    ],
+    "branched_variables": 1,
+    "value": 16
+  },
+  {
+    "n": 5,
+    "trial": 4,
+    "terms": [
+      1,
+      5,
+      7,
+      20
+    ],
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "n": 5,
+    "trial": 5,
+    "terms": [
+      11,
+      12,
+      24,
+      25,
+      26,
+      28,
+      29
+    ],
+    "branched_variables": 2,
+    "value": 16
+  },
+  {
+    "n": 5,
+    "trial": 6,
+    "terms": [
+      21,
+      22,
+      29
+    ],
+    "branched_variables": 2,
+    "value": 24
+  },
+  {
+    "n": 5,
+    "trial": 7,
+    "terms": [
+      3,
+      6,
+      13,
+      21,
+      24
+    ],
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "n": 5,
+    "trial": 8,
+    "terms": [
+      12,
+      19,
+      20,
+      22,
+      23,
+      29
+    ],
+    "branched_variables": 2,
+    "value": 12
+  },
+  {
+    "n": 5,
+    "trial": 9,
+    "terms": [
+      3,
+      16,
+      24
+    ],
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "n": 5,
+    "trial": 10,
+    "terms": [
+      11,
+      15,
+      20,
+      23
+    ],
+    "branched_variables": 2,
+    "value": 16
+  },
+  {
+    "n": 5,
+    "trial": 11,
+    "terms": [
+      3,
+      5,
+      16,
+      21,
+      23,
+      27,
+      28
+    ],
+    "branched_variables": 2,
+    "value": 0
+  },
+  {
+    "n": 6,
+    "trial": 0,
+    "terms": [
+      6,
+      8,
+      25,
+      35
+    ],
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "n": 6,
+    "trial": 1,
+    "terms": [
+      5,
+      11,
+      14,
+      40,
+      41,
+      42,
+      54
+    ],
+    "branched_variables": 2,
+    "value": 16
+  },
+  {
+    "n": 6,
+    "trial": 2,
+    "terms": [
+      23,
+      30,
+      37,
+      60
+    ],
+    "branched_variables": 2,
+    "value": 48
+  },
+  {
+    "n": 6,
+    "trial": 3,
+    "terms": [
+      1,
+      11,
+      33,
+      40,
+      46,
+      50,
+      58
+    ],
+    "branched_variables": 2,
+    "value": 8
+  },
+  {
+    "n": 6,
+    "trial": 4,
+    "terms": [
+      6,
+      10,
+      25,
+      50,
+      54
+    ],
+    "branched_variables": 2,
+    "value": 20
+  },
+  {
+    "n": 6,
+    "trial": 5,
+    "terms": [
+      7,
+      29,
+      33,
+      46,
+      48,
+      58
+    ],
+    "branched_variables": 3,
+    "value": 20
+  },
+  {
+    "n": 6,
+    "trial": 6,
+    "terms": [
+      11,
+      13,
+      15,
+      20,
+      26,
+      35,
+      38,
+      42
+    ],
+    "branched_variables": 2,
+    "value": 24
+  },
+  {
+    "n": 6,
+    "trial": 7,
+    "terms": [
+      0,
+      14,
+      19,
+      34
+    ],
+    "branched_variables": 1,
+    "value": -32
+  },
+  {
+    "n": 6,
+    "trial": 8,
+    "terms": [
+      1,
+      6,
+      16,
+      17,
+      38,
+      40,
+      49,
+      57
+    ],
+    "branched_variables": 2,
+    "value": 0
+  },
+  {
+    "n": 6,
+    "trial": 9,
+    "terms": [
+      3,
+      4,
+      14,
+      16,
+      20,
+      23,
+      41,
+      43
+    ],
+    "branched_variables": 2,
+    "value": -12
+  },
+  {
+    "n": 6,
+    "trial": 10,
+    "terms": [
+      5,
+      27,
+      28,
+      44,
+      60
+    ],
+    "branched_variables": 2,
+    "value": 24
+  },
+  {
+    "n": 6,
+    "trial": 11,
+    "terms": [
+      4,
+      11,
+      13,
+      38,
+      45
+    ],
+    "branched_variables": 2,
+    "value": 8
+  },
+  {
+    "n": 7,
+    "trial": 0,
+    "terms": [
+      13,
+      23,
+      24,
+      35,
+      85,
+      92,
+      108
+    ],
+    "branched_variables": 3,
+    "value": 40
+  },
+  {
+    "n": 7,
+    "trial": 1,
+    "terms": [
+      9,
+      11,
+      21,
+      64,
+      67,
+      68,
+      84,
+      116
+    ],
+    "branched_variables": 3,
+    "value": 36
+  },
+  {
+    "n": 7,
+    "trial": 2,
+    "terms": [
+      6,
+      34,
+      53,
+      56,
+      67,
+      72,
+      80,
+      88,
+      106
+    ],
+    "branched_variables": 3,
+    "value": 12
+  },
+  {
+    "n": 7,
+    "trial": 3,
+    "terms": [
+      1,
+      4,
+      29,
+      45,
+      75,
+      82,
+      86
+    ],
+    "branched_variables": 3,
+    "value": -16
+  },
+  {
+    "n": 7,
+    "trial": 4,
+    "terms": [
+      17,
+      20,
+      51,
+      52,
+      76,
+      84,
+      99,
+      113,
+      114,
+      116
+    ],
+    "branched_variables": 3,
+    "value": 52
+  },
+  {
+    "n": 7,
+    "trial": 5,
+    "terms": [
+      1,
+      67,
+      74,
+      75
+    ],
+    "branched_variables": 2,
+    "value": 16
+  },
+  {
+    "n": 7,
+    "trial": 6,
+    "terms": [
+      20,
+      37,
+      68,
+      70,
+      101,
+      108
+    ],
+    "branched_variables": 2,
+    "value": 64
+  },
+  {
+    "n": 7,
+    "trial": 7,
+    "terms": [
+      27,
+      50,
+      60,
+      69,
+      70,
+      75,
+      85
+    ],
+    "branched_variables": 4,
+    "value": 60
+  },
+  {
+    "n": 7,
+    "trial": 8,
+    "terms": [
+      0,
+      10,
+      46,
+      67,
+      112,
+      113
+    ],
+    "branched_variables": 3,
+    "value": -60
+  },
+  {
+    "n": 7,
+    "trial": 9,
+    "terms": [
+      2,
+      8,
+      25,
+      27,
+      52,
+      73,
+      77,
+      80,
+      82,
+      92
+    ],
+    "branched_variables": 3,
+    "value": 0
+  },
+  {
+    "n": 7,
+    "trial": 10,
+    "terms": [
+      1,
+      10,
+      41,
+      64,
+      74,
+      114
+    ],
+    "branched_variables": 2,
+    "value": -8
+  },
+  {
+    "n": 7,
+    "trial": 11,
+    "terms": [
+      3,
+      39,
+      42,
+      73,
+      88,
+      102,
+      113
+    ],
+    "branched_variables": 3,
+    "value": 36
+  },
+  {
+    "n": 8,
+    "trial": 0,
+    "terms": [
+      15,
+      20,
+      30,
+      78,
+      85,
+      132,
+      180,
+      197,
+      202,
+      208,
+      209
+    ],
+    "branched_variables": 4,
+    "value": 96
+  },
+  {
+    "n": 8,
+    "trial": 1,
+    "terms": [
+      5,
+      12,
+      13,
+      36,
+      45,
+      131,
+      138,
+      141,
+      145,
+      152,
+      161,
+      226
+    ],
+    "branched_variables": 3,
+    "value": 72
+  },
+  {
+    "n": 8,
+    "trial": 2,
+    "terms": [
+      15,
+      66,
+      74,
+      129,
+      133,
+      147,
+      216,
+      224
+    ],
+    "branched_variables": 3,
+    "value": 112
+  },
+  {
+    "n": 8,
+    "trial": 3,
+    "terms": [
+      38,
+      97,
+      152,
+      192,
+      224
+    ],
+    "branched_variables": 2,
+    "value": 88
+  },
+  {
+    "n": 8,
+    "trial": 4,
+    "terms": [
+      1,
+      40,
+      53,
+      75,
+      130,
+      137,
+      154,
+      196
+    ],
+    "branched_variables": 4,
+    "value": 8
+  },
+  {
+    "n": 8,
+    "trial": 5,
+    "terms": [
+      1,
+      71,
+      89,
+      102,
+      136,
+      137,
+      148,
+      168,
+      195
+    ],
+    "branched_variables": 4,
+    "value": 16
+  },
+  {
+    "n": 8,
+    "trial": 6,
+    "terms": [
+      35,
+      51,
+      102,
+      104,
+      137,
+      150
+    ],
+    "branched_variables": 3,
+    "value": 136
+  },
+  {
+    "n": 8,
+    "trial": 7,
+    "terms": [
+      1,
+      37,
+      64,
+      86,
+      92,
+      99,
+      106
+    ],
+    "branched_variables": 3,
+    "value": 24
+  },
+  {
+    "n": 8,
+    "trial": 8,
+    "terms": [
+      14,
+      72,
+      80,
+      84,
+      90,
+      99,
+      164
+    ],
+    "branched_variables": 3,
+    "value": 80
+  },
+  {
+    "n": 8,
+    "trial": 9,
+    "terms": [
+      4,
+      51,
+      57,
+      76,
+      137,
+      178
+    ],
+    "branched_variables": 4,
+    "value": 32
+  },
+  {
+    "n": 8,
+    "trial": 10,
+    "terms": [
+      21,
+      70,
+      96,
+      108,
+      113,
+      135,
+      145,
+      149,
+      163,
+      224
+    ],
+    "branched_variables": 3,
+    "value": 104
+  },
+  {
+    "n": 8,
+    "trial": 11,
+    "terms": [
+      68,
+      76,
+      149,
+      193,
+      225
+    ],
+    "branched_variables": 3,
+    "value": 160
+  },
+  {
+    "n": 9,
+    "trial": 0,
+    "terms": [
+      19,
+      21,
+      32,
+      45,
+      89,
+      108,
+      145,
+      150,
+      193,
+      263,
+      304,
+      386,
+      396
+    ],
+    "branched_variables": 5,
+    "value": 40
+  },
+  {
+    "n": 9,
+    "trial": 1,
+    "terms": [
+      20,
+      98,
+      102,
+      112,
+      240,
+      270,
+      306,
+      418,
+      480
+    ],
+    "branched_variables": 4,
+    "value": 184
+  },
+  {
+    "n": 9,
+    "trial": 2,
+    "terms": [
+      16,
+      72,
+      154,
+      184,
+      192,
+      195,
+      208,
+      306,
+      320,
+      332
+    ],
+    "branched_variables": 4,
+    "value": 64
+  },
+  {
+    "n": 9,
+    "trial": 3,
+    "terms": [
+      66,
+      139,
+      142,
+      193,
+      281,
+      300,
+      385,
+      388,
+      389
+    ],
+    "branched_variables": 3,
+    "value": 144
+  },
+  {
+    "n": 9,
+    "trial": 4,
+    "terms": [
+      22,
+      83,
+      112,
+      133,
+      169,
+      266,
+      270,
+      300,
+      344,
+      360,
+      404
+    ],
+    "branched_variables": 5,
+    "value": 184
+  },
+  {
+    "n": 9,
+    "trial": 5,
+    "terms": [
+      13,
+      27,
+      132,
+      139,
+      150,
+      268,
+      275,
+      292,
+      394,
+      432
+    ],
+    "branched_variables": 4,
+    "value": 208
+  },
+  {
+    "n": 9,
+    "trial": 6,
+    "terms": [
+      22,
+      24,
+      39,
+      53,
+      80,
+      145,
+      178,
+      232,
+      240,
+      269,
+      304,
+      387,
+      394,
+      408
+    ],
+    "branched_variables": 5,
+    "value": 168
+  },
+  {
+    "n": 9,
+    "trial": 7,
+    "terms": [
+      41,
+      46,
+      48,
+      52,
+      153,
+      176,
+      193,
+      312,
+      354,
+      404
+    ],
+    "branched_variables": 4,
+    "value": 232
+  },
+  {
+    "n": 9,
+    "trial": 8,
+    "terms": [
+      15,
+      22,
+      44,
+      51,
+      156,
+      212,
+      261,
+      277,
+      304,
+      417
+    ],
+    "branched_variables": 4,
+    "value": 224
+  },
+  {
+    "n": 9,
+    "trial": 9,
+    "terms": [
+      145,
+      201,
+      268,
+      292,
+      293,
+      312,
+      320
+    ],
+    "branched_variables": 3,
+    "value": 192
+  },
+  {
+    "n": 9,
+    "trial": 10,
+    "terms": [
+      5,
+      6,
+      11,
+      29,
+      101,
+      106,
+      228,
+      340,
+      344
+    ],
+    "branched_variables": 3,
+    "value": 176
+  },
+  {
+    "n": 9,
+    "trial": 11,
+    "terms": [
+      11,
+      14,
+      28,
+      77,
+      89,
+      180,
+      209,
+      232,
+      257,
+      260,
+      296,
+      306
+    ],
+    "branched_variables": 4,
+    "value": 128
+  },
+  {
+    "n": 10,
+    "trial": 0,
+    "terms": [
+      2,
+      56,
+      150,
+      196,
+      209,
+      226,
+      265,
+      280,
+      404,
+      608,
+      768,
+      928
+    ],
+    "branched_variables": 4,
+    "value": 8
+  },
+  {
+    "n": 10,
+    "trial": 1,
+    "terms": [
+      97,
+      134,
+      146,
+      256,
+      320,
+      512,
+      582,
+      646,
+      649,
+      658,
+      770
+    ],
+    "branched_variables": 3,
+    "value": -64
+  },
+  {
+    "n": 10,
+    "trial": 2,
+    "terms": [
+      102,
+      139,
+      161,
+      261,
+      268,
+      338,
+      389,
+      521,
+      577,
+      596,
+      641,
+      643,
+      672,
+      768,
+      898
+    ],
+    "branched_variables": 5,
+    "value": 304
+  },
+  {
+    "n": 10,
+    "trial": 3,
+    "terms": [
+      76,
+      83,
+      164,
+      178,
+      554,
+      581,
+      608,
+      768,
+      784,
+      896
+    ],
+    "branched_variables": 4,
+    "value": 368
+  },
+  {
+    "n": 10,
+    "trial": 4,
+    "terms": [
+      1,
+      131,
+      204,
+      267,
+      417,
+      580,
+      656,
+      834
+    ],
+    "branched_variables": 4,
+    "value": 144
+  },
+  {
+    "n": 10,
+    "trial": 5,
+    "terms": [
+      46,
+      97,
+      267,
+      550,
+      592,
+      600,
+      656,
+      736,
+      769
+    ],
+    "branched_variables": 4,
+    "value": 432
+  },
+  {
+    "n": 10,
+    "trial": 6,
+    "terms": [
+      38,
+      45,
+      136,
+      141,
+      200,
+      224,
+      533,
+      708,
+      897
+    ],
+    "branched_variables": 3,
+    "value": 368
+  },
+  {
+    "n": 10,
+    "trial": 7,
+    "terms": [
+      28,
+      35,
+      70,
+      141,
+      612,
+      640,
+      720,
+      808,
+      836
+    ],
+    "branched_variables": 5,
+    "value": 288
+  },
+  {
+    "n": 10,
+    "trial": 8,
+    "terms": [
+      22,
+      33,
+      83,
+      289,
+      294,
+      448,
+      564,
+      586,
+      588,
+      640,
+      658,
+      736
+    ],
+    "branched_variables": 4,
+    "value": 216
+  },
+  {
+    "n": 10,
+    "trial": 9,
+    "terms": [
+      52,
+      70,
+      150,
+      162,
+      163,
+      169,
+      296,
+      368,
+      448,
+      516,
+      533,
+      546,
+      612,
+      708
+    ],
+    "branched_variables": 4,
+    "value": 272
+  },
+  {
+    "n": 10,
+    "trial": 10,
+    "terms": [
+      9,
+      105,
+      150,
+      210,
+      225,
+      269,
+      296,
+      536,
+      544,
+      676
+    ],
+    "branched_variables": 5,
+    "value": 256
+  },
+  {
+    "n": 10,
+    "trial": 11,
+    "terms": [
+      84,
+      176,
+      201,
+      224,
+      264,
+      272,
+      293,
+      554,
+      648,
+      649,
+      656,
+      792
+    ],
+    "branched_variables": 5,
+    "value": 224
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 4,
+    "x": 3,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 2,
+    "x": 3,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 3,
+    "x": 3,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 7,
+    "x": 1,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 3,
+    "x": 3,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 2,
+    "x": 6,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 0,
+    "x": 6,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 4,
+    "x": 5,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 5,
+    "x": 7,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 6,
+    "x": 6,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 1,
+    "x": 0,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 5,
+    "x": 5,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 1,
+    "x": 1,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 0,
+    "x": 7,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 1,
+    "x": 3,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 0,
+    "u": 5,
+    "x": 2,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 4,
+    "x": 0,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 2,
+    "x": 0,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 6,
+    "x": 2,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 5,
+    "x": 5,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 3,
+    "x": 1,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 2,
+    "x": 7,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 4,
+    "x": 7,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 6,
+    "x": 1,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 4,
+    "x": 2,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 4,
+    "x": 4,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 4,
+    "x": 0,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 2,
+    "x": 4,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 6,
+    "x": 5,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 0,
+    "x": 7,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 0,
+    "x": 1,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 1,
+    "u": 0,
+    "x": 5,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 5,
+    "x": 0,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 5,
+    "x": 6,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 2,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 3,
+    "x": 1,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 0,
+    "x": 3,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 4,
+    "x": 3,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 7,
+    "x": 5,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 0,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 4,
+    "x": 0,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 1,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 2,
+    "x": 1,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 6,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 4,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 4,
+    "x": 5,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 0,
+    "x": 1,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 2,
+    "u": 0,
+    "x": 0,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 5,
+    "x": 3,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 6,
+    "x": 0,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 0,
+    "x": 4,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 6,
+    "x": 1,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 2,
+    "x": 2,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 6,
+    "x": 1,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 6,
+    "x": 5,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 1,
+    "x": 2,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 1,
+    "x": 2,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 5,
+    "x": 2,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 6,
+    "x": 3,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 3,
+    "x": 3,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 3,
+    "x": 5,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 4,
+    "x": 5,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 5,
+    "x": 0,
+    "branched_variables": 0,
+    "value": -4
+  },
+  {
+    "q": 3,
+    "h": 4,
+    "circuit_trial": 3,
+    "u": 2,
+    "x": 1,
+    "branched_variables": 0,
+    "value": 4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 8,
+    "x": 6,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 15,
+    "x": 13,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 13,
+    "x": 5,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 9,
+    "x": 2,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 5,
+    "x": 9,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 11,
+    "x": 15,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 14,
+    "x": 6,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 0,
+    "x": 10,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 10,
+    "x": 1,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 13,
+    "x": 9,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 0,
+    "x": 8,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 15,
+    "x": 13,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 14,
+    "x": 2,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 6,
+    "x": 4,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 12,
+    "x": 15,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 0,
+    "u": 4,
+    "x": 7,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 5,
+    "x": 10,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 0,
+    "x": 6,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 5,
+    "x": 2,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 9,
+    "x": 8,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 11,
+    "x": 15,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 6,
+    "x": 6,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 7,
+    "x": 14,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 13,
+    "x": 1,
+    "branched_variables": 1,
+    "value": 12
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 6,
+    "x": 9,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 2,
+    "x": 5,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 5,
+    "x": 12,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 14,
+    "x": 10,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 1,
+    "x": 15,
+    "branched_variables": 1,
+    "value": 4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 1,
+    "x": 9,
+    "branched_variables": 1,
+    "value": 12
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 1,
+    "x": 13,
+    "branched_variables": 1,
+    "value": -12
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 1,
+    "u": 0,
+    "x": 6,
+    "branched_variables": 1,
+    "value": -4
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 0,
+    "branched_variables": 0,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 0,
+    "x": 5,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 10,
+    "x": 11,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 12,
+    "x": 13,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 6,
+    "x": 2,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 1,
+    "x": 4,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 14,
+    "x": 14,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 9,
+    "x": 0,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 2,
+    "x": 12,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 2,
+    "x": 9,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 4,
+    "x": 10,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 9,
+    "x": 2,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 10,
+    "x": 15,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 4,
+    "x": 14,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 14,
+    "x": 12,
+    "branched_variables": 0,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 2,
+    "u": 13,
+    "x": 10,
+    "branched_variables": 0,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 12,
+    "x": 7,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 15,
+    "x": 10,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 9,
+    "x": 1,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 1,
+    "x": 2,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 5,
+    "x": 1,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 13,
+    "x": 14,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 15,
+    "x": 6,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 1,
+    "x": 13,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 9,
+    "x": 4,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 2,
+    "x": 14,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 15,
+    "x": 8,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 1,
+    "x": 1,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 13,
+    "x": 2,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 2,
+    "x": 8,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 0,
+    "x": 14,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 4,
+    "h": 5,
+    "circuit_trial": 3,
+    "u": 0,
+    "x": 3,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 10,
+    "x": 19,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 19,
+    "x": 16,
+    "branched_variables": 2,
+    "value": 4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 26,
+    "x": 23,
+    "branched_variables": 2,
+    "value": -12
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 31,
+    "x": 15,
+    "branched_variables": 2,
+    "value": 12
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 4,
+    "x": 14,
+    "branched_variables": 2,
+    "value": 4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 19,
+    "x": 29,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 7,
+    "x": 13,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 3,
+    "x": 18,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 14,
+    "x": 21,
+    "branched_variables": 2,
+    "value": 12
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 12,
+    "x": 29,
+    "branched_variables": 2,
+    "value": -12
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 16,
+    "x": 1,
+    "branched_variables": 2,
+    "value": 12
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 0,
+    "x": 26,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 30,
+    "x": 24,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 7,
+    "x": 22,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 10,
+    "x": 0,
+    "branched_variables": 2,
+    "value": -12
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 0,
+    "u": 12,
+    "x": 5,
+    "branched_variables": 2,
+    "value": -4
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 17,
+    "x": 16,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 18,
+    "x": 31,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 26,
+    "x": 19,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 15,
+    "x": 29,
+    "branched_variables": 1,
+    "value": 16
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 19,
+    "x": 2,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 21,
+    "x": 0,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 29,
+    "x": 21,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 11,
+    "x": 3,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 9,
+    "x": 4,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 0,
+    "x": 5,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 10,
+    "x": 8,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 3,
+    "x": 4,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 31,
+    "x": 11,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 29,
+    "x": 12,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 23,
+    "x": 9,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 1,
+    "u": 11,
+    "x": 27,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 9,
+    "x": 31,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 28,
+    "x": 14,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 16,
+    "x": 30,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 2,
+    "x": 12,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 3,
+    "x": 24,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 0,
+    "x": 16,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 13,
+    "x": 26,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 24,
+    "x": 19,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 3,
+    "x": 26,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 20,
+    "x": 16,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 10,
+    "x": 23,
+    "branched_variables": 1,
+    "value": -16
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 8,
+    "x": 19,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 11,
+    "x": 23,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 15,
+    "x": 22,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 12,
+    "x": 23,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 2,
+    "u": 10,
+    "x": 5,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 4,
+    "x": 6,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 24,
+    "x": 20,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 0,
+    "x": 10,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 14,
+    "x": 0,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 19,
+    "x": 10,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 13,
+    "x": 24,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 26,
+    "x": 6,
+    "branched_variables": 1,
+    "value": -8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 30,
+    "x": 4,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 0,
+    "x": 31,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 8,
+    "x": 4,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 12,
+    "x": 7,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 27,
+    "x": 30,
+    "branched_variables": 1,
+    "value": 8
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 13,
+    "x": 7,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 9,
+    "x": 0,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 17,
+    "x": 0,
+    "branched_variables": 1,
+    "value": 0
+  },
+  {
+    "q": 5,
+    "h": 6,
+    "circuit_trial": 3,
+    "u": 19,
+    "x": 6,
+    "branched_variables": 1,
+    "value": -8
+  }
+]

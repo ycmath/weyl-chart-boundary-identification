@@ -1,0 +1,20 @@
+[
+  {
+    "first": 70,
+    "second": 12,
+    "maps": 322560,
+    "rows": 1652,
+    "variables": 2076,
+    "negative_slacks": 0,
+    "tight": 1548
+  },
+  {
+    "first": 75,
+    "second": 7,
+    "maps": 322560,
+    "rows": 1121,
+    "variables": 1716,
+    "negative_slacks": 0,
+    "tight": 1085
+  }
+]

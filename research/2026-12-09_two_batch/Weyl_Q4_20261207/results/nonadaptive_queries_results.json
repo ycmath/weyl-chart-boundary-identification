@@ -1,0 +1,262 @@
+{
+  "arithmetic": "exact integers and F2",
+  "query_design": "all query coordinates fixed before values read",
+  "q_range": [
+    1,
+    2,
+    3
+  ],
+  "records": [
+    {
+      "protocol": "single_H",
+      "q": 1,
+      "t": 1,
+      "tests": 8,
+      "queries": 4,
+      "optimal_count": 4
+    },
+    {
+      "protocol": "single_H",
+      "q": 2,
+      "t": 1,
+      "tests": 64,
+      "queries": 8,
+      "optimal_count": 8
+    },
+    {
+      "protocol": "single_H",
+      "q": 2,
+      "t": 2,
+      "tests": 128,
+      "queries": 8,
+      "optimal_count": 8
+    },
+    {
+      "protocol": "single_H",
+      "q": 3,
+      "t": 1,
+      "tests": 384,
+      "queries": 12,
+      "optimal_count": 12
+    },
+    {
+      "protocol": "single_H",
+      "q": 3,
+      "t": 2,
+      "tests": 3072,
+      "queries": 14,
+      "optimal_count": 14
+    },
+    {
+      "protocol": "single_H",
+      "q": 3,
+      "t": 3,
+      "tests": 6144,
+      "queries": 14,
+      "optimal_count": 14
+    },
+    {
+      "protocol": "full_H",
+      "q": 1,
+      "t": 1,
+      "tests": 8,
+      "queries": 4,
+      "optimal_count": 4
+    },
+    {
+      "protocol": "full_H",
+      "q": 2,
+      "t": 1,
+      "tests": 32,
+      "queries": 12,
+      "optimal_count": 12
+    },
+    {
+      "protocol": "full_H",
+      "q": 2,
+      "t": 2,
+      "tests": 64,
+      "queries": 12,
+      "optimal_count": 12
+    },
+    {
+      "protocol": "full_H",
+      "q": 3,
+      "t": 1,
+      "tests": 128,
+      "queries": 32,
+      "optimal_count": 32
+    },
+    {
+      "protocol": "full_H",
+      "q": 3,
+      "t": 2,
+      "tests": 1024,
+      "queries": 32,
+      "optimal_count": 32
+    },
+    {
+      "protocol": "full_H",
+      "q": 3,
+      "t": 3,
+      "tests": 2048,
+      "queries": 32,
+      "optimal_count": 32
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 1,
+      "m": 0,
+      "tests": 8,
+      "queries": 3,
+      "optimal_count": 3
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 1,
+      "m": 1,
+      "tests": 8,
+      "queries": 4,
+      "optimal_count": 4
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 2,
+      "m": 0,
+      "tests": 32,
+      "queries": 5,
+      "optimal_count": 5
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 2,
+      "m": 1,
+      "tests": 32,
+      "queries": 8,
+      "optimal_count": 8
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 2,
+      "m": 2,
+      "tests": 32,
+      "queries": 12,
+      "optimal_count": 12
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 3,
+      "m": 0,
+      "tests": 128,
+      "queries": 7,
+      "optimal_count": 7
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 3,
+      "m": 1,
+      "tests": 128,
+      "queries": 12,
+      "optimal_count": 12
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 3,
+      "m": 2,
+      "tests": 128,
+      "queries": 20,
+      "optimal_count": 20
+    },
+    {
+      "protocol": "affine_partial_H",
+      "q": 3,
+      "m": 3,
+      "tests": 128,
+      "queries": 32,
+      "optimal_count": 32
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 1,
+      "m": 0,
+      "t": 1,
+      "tests": 8,
+      "queries": 3,
+      "optimal_count": 3
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 1,
+      "m": 1,
+      "t": 1,
+      "tests": 8,
+      "queries": 4,
+      "optimal_count": 4
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 2,
+      "m": 0,
+      "t": 2,
+      "tests": 64,
+      "queries": 6,
+      "optimal_count": 6
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 2,
+      "m": 1,
+      "t": 2,
+      "tests": 64,
+      "queries": 8,
+      "optimal_count": 8
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 2,
+      "m": 2,
+      "t": 2,
+      "tests": 64,
+      "queries": 12,
+      "optimal_count": 12
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 3,
+      "m": 0,
+      "t": 3,
+      "tests": 2048,
+      "queries": 11,
+      "optimal_count": 11
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 3,
+      "m": 1,
+      "t": 3,
+      "tests": 2048,
+      "queries": 14,
+      "optimal_count": 14
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 3,
+      "m": 2,
+      "t": 3,
+      "tests": 2048,
+      "queries": 20,
+      "optimal_count": 20
+    },
+    {
+      "protocol": "arbitrary_partial_H",
+      "q": 3,
+      "m": 3,
+      "t": 3,
+      "tests": 2048,
+      "queries": 32,
+      "optimal_count": 32
+    }
+  ],
+  "total_trials": 22128,
+  "failures": 0
+}

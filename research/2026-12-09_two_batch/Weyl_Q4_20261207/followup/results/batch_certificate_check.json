@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "first_masks_covered": 39202,
+  "failed_last_batch_subsets": 36325,
+  "checked_two_batch_leaves": 1152,
+  "three_batch_leaves": 1152,
+  "three_batch_support_branches": 18,
+  "counts": {
+    "one_batch": 15,
+    "two_batches": 10,
+    "three_batches": 9,
+    "unrestricted": 9
+  }
+}

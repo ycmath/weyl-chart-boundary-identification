@@ -1,0 +1,32 @@
+{
+  "mask_count": 65536,
+  "phase_count": 2048,
+  "recoverable_by_holes": {
+    "0": 1,
+    "1": 16,
+    "2": 120,
+    "3": 560,
+    "4": 1680,
+    "5": 2688
+  },
+  "minimal_obstructions_by_size": {
+    "4": 140,
+    "6": 448
+  },
+  "invisible_phase_dimension": {
+    "0": 5065,
+    "1": 8988,
+    "2": 12040,
+    "3": 13080,
+    "4": 11470,
+    "5": 8008,
+    "6": 4368,
+    "7": 1820,
+    "8": 560,
+    "9": 120,
+    "10": 16,
+    "11": 1
+  },
+  "example_erased_mask": 31,
+  "example_hidden_word": 15
+}

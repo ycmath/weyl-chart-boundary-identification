@@ -1,0 +1,8 @@
+{
+  "strata": 16,
+  "cases": 4638,
+  "strictly_separated": 4638,
+  "distinct_vectors": 31,
+  "catalog_entries": 36,
+  "minimum_best_gap": 2250910
+}

@@ -1,0 +1,44 @@
+{
+  "five_holes_failure": {
+    "valid": false,
+    "map_index": 0,
+    "unseen": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "invisible_phase_support": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "five_holes_success": {
+    "valid": true,
+    "maps_checked": 1
+  },
+  "six_circuit": {
+    "valid": false,
+    "map_index": 0,
+    "unseen": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      15
+    ],
+    "invisible_phase_support": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      15
+    ]
+  },
+  "reconstructed_pair": 2
+}

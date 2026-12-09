@@ -1,0 +1,40 @@
+{
+  "q": 2,
+  "k": 1,
+  "supports": 18,
+  "candidates": 1152,
+  "fixed": {
+    "optimum": 15,
+    "counts_by_size": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      1
+    ],
+    "witness_mask": "0x7fff",
+    "distinct_phase_difference_masks": 918,
+    "masks_checked_by_two_methods": 65536
+  },
+  "adaptive": {
+    "optimum": 9,
+    "depth_feasibility": {
+      "7": false,
+      "8": false,
+      "9": true
+    },
+    "memo_states": 3726
+  }
+}

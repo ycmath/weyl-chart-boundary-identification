@@ -1,0 +1,152 @@
+{
+  "budget": 74,
+  "stratum_count": 16,
+  "excluded_integer_strata": 4638,
+  "surviving_strata": 0,
+  "strata": [
+    {
+      "first": 59,
+      "minimum_hits": 0,
+      "maximum_hits": 14,
+      "pair_min": 1215,
+      "pair_max": 1549,
+      "excluded_pair_counts": 335,
+      "separators_used": 3
+    },
+    {
+      "first": 60,
+      "minimum_hits": 0,
+      "maximum_hits": 13,
+      "pair_min": 1260,
+      "pair_max": 1602,
+      "excluded_pair_counts": 343,
+      "separators_used": 3
+    },
+    {
+      "first": 60,
+      "minimum_hits": 1,
+      "maximum_hits": 13,
+      "pair_min": 1260,
+      "pair_max": 1602,
+      "excluded_pair_counts": 343,
+      "separators_used": 2
+    },
+    {
+      "first": 61,
+      "minimum_hits": 0,
+      "maximum_hits": 12,
+      "pair_min": 1305,
+      "pair_max": 1656,
+      "excluded_pair_counts": 352,
+      "separators_used": 3
+    },
+    {
+      "first": 61,
+      "minimum_hits": 1,
+      "maximum_hits": 12,
+      "pair_min": 1305,
+      "pair_max": 1656,
+      "excluded_pair_counts": 352,
+      "separators_used": 3
+    },
+    {
+      "first": 61,
+      "minimum_hits": 2,
+      "maximum_hits": 12,
+      "pair_min": 1305,
+      "pair_max": 1656,
+      "excluded_pair_counts": 352,
+      "separators_used": 2
+    },
+    {
+      "first": 62,
+      "minimum_hits": 0,
+      "maximum_hits": 11,
+      "pair_min": 1350,
+      "pair_max": 1711,
+      "excluded_pair_counts": 362,
+      "separators_used": 2
+    },
+    {
+      "first": 62,
+      "minimum_hits": 1,
+      "maximum_hits": 11,
+      "pair_min": 1350,
+      "pair_max": 1711,
+      "excluded_pair_counts": 362,
+      "separators_used": 2
+    },
+    {
+      "first": 63,
+      "minimum_hits": 0,
+      "maximum_hits": 10,
+      "pair_min": 1395,
+      "pair_max": 1732,
+      "excluded_pair_counts": 338,
+      "separators_used": 3
+    },
+    {
+      "first": 63,
+      "minimum_hits": 1,
+      "maximum_hits": 10,
+      "pair_min": 1395,
+      "pair_max": 1732,
+      "excluded_pair_counts": 338,
+      "separators_used": 2
+    },
+    {
+      "first": 63,
+      "minimum_hits": 2,
+      "maximum_hits": 10,
+      "pair_min": 1395,
+      "pair_max": 1732,
+      "excluded_pair_counts": 338,
+      "separators_used": 2
+    },
+    {
+      "first": 64,
+      "minimum_hits": 1,
+      "maximum_hits": 9,
+      "pair_min": 1440,
+      "pair_max": 1693,
+      "excluded_pair_counts": 254,
+      "separators_used": 3
+    },
+    {
+      "first": 64,
+      "minimum_hits": 2,
+      "maximum_hits": 9,
+      "pair_min": 1440,
+      "pair_max": 1693,
+      "excluded_pair_counts": 254,
+      "separators_used": 3
+    },
+    {
+      "first": 65,
+      "minimum_hits": 2,
+      "maximum_hits": 8,
+      "pair_min": 1500,
+      "pair_max": 1668,
+      "excluded_pair_counts": 169,
+      "separators_used": 1
+    },
+    {
+      "first": 66,
+      "minimum_hits": 3,
+      "maximum_hits": 7,
+      "pair_min": 1560,
+      "pair_max": 1659,
+      "excluded_pair_counts": 100,
+      "separators_used": 1
+    },
+    {
+      "first": 67,
+      "minimum_hits": 4,
+      "maximum_hits": 7,
+      "pair_min": 1620,
+      "pair_max": 1665,
+      "excluded_pair_counts": 46,
+      "separators_used": 1
+    }
+  ]
+}

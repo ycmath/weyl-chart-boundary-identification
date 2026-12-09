@@ -1,0 +1,51 @@
+{
+  "all_replays_passed": true,
+  "receipts": [
+    "results/regression70.json",
+    "results/eight.json",
+    "results/board_controls.json",
+    "classification/rank17_audit.json",
+    "classification/rank18_audit.json",
+    "results/certificates_receipt.json",
+    "global/matching_receipt.json",
+    "results/point_receipt.json",
+    "global/point_positive.json",
+    "global/extended_receipt.json",
+    "global/exclude71.json",
+    "global/exclude74.json",
+    "search/board_audit.json",
+    "search/core_search.json"
+  ],
+  "global_two_batch_interval": [
+    80,
+    82
+  ],
+  "remaining_first_sizes": {
+    "79": [],
+    "80": [
+      60,
+      61,
+      65,
+      68,
+      69,
+      72
+    ],
+    "81": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      68,
+      69,
+      70,
+      72,
+      73
+    ]
+  }
+}

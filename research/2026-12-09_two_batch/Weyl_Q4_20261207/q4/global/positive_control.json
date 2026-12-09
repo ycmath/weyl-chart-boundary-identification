@@ -1,0 +1,13 @@
+{
+  "budget": 82,
+  "first": 75,
+  "signed_completion_max": 7,
+  "map_count": 322560,
+  "nonzero_bins": {
+    "4": 100800,
+    "5": 221760
+  },
+  "pair_count": 2100,
+  "satisfied_rows": 9,
+  "satisfied_box": true
+}

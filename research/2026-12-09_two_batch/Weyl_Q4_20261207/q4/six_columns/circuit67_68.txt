@@ -1,0 +1,2 @@
+opening 67 nodes_by_prefix 26 433 450 360 108 no_triple_or_cycle 720 uncovered 0
+opening 68 nodes_by_prefix 26 1354 52007 272355 121938 no_triple_or_cycle 14100 uncovered 0

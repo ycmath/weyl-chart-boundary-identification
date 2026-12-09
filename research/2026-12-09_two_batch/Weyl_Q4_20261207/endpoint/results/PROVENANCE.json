@@ -1,0 +1,9 @@
+{
+  "base_archive": "Weyl_Query_Update_20261205.zip",
+  "base_zip_sha256": "5c4fe05359ad8ccf4633eb78ceb04b41d5cf0632c9494627629582a9473a1837",
+  "source_commit": "3a70a2664be0eec55f54f56d4d2da666494e38d0",
+  "user_followup": "https://chatgpt.com/c/6b11390d-47ec-83ec-a1d6-a3265b792a33?messageId=8673acbf-c748-5243-b90f-969e952b7ded",
+  "attribution": "User supplied the q=3 one-batch specialization and common-hole two-batch upper. The general one-batch specification was already in the prior archive. The tight two-batch lower and three-batch optimum are the present extension.",
+  "new_lean_run": false,
+  "remote_repository_writes": 0
+}

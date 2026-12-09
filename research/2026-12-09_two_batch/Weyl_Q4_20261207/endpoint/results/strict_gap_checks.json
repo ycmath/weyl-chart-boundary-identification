@@ -1,0 +1,45 @@
+{
+  "q2": {
+    "first_sets_tested": 65536,
+    "optimum": 11,
+    "first_witness": "0x77",
+    "number_of_optimal_first_sets": 64
+  },
+  "q3_through_9": [
+    {
+      "q": 3,
+      "deficit_lower": 336,
+      "singleton_capacity_upper": 278
+    },
+    {
+      "q": 4,
+      "deficit_lower": 60480,
+      "singleton_capacity_upper": 39837
+    },
+    {
+      "q": 5,
+      "deficit_lower": 39997440,
+      "singleton_capacity_upper": 25016854
+    },
+    {
+      "q": 6,
+      "deficit_lower": 100793548800,
+      "singleton_capacity_upper": 65181084014
+    },
+    {
+      "q": 7,
+      "deficit_lower": 983099957575680,
+      "singleton_capacity_upper": 687973162977148
+    },
+    {
+      "q": 8,
+      "deficit_lower": 37436446384481894400,
+      "singleton_capacity_upper": 29173461487993651005
+    },
+    {
+      "q": 9,
+      "deficit_lower": 5596898480265581140377600,
+      "singleton_capacity_upper": 4959191455413958990789814
+    }
+  ]
+}

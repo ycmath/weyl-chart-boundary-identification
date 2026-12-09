@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "exact_replays": [
+    {
+      "script": "known_support_batch.py",
+      "against": "known_support_batch.json",
+      "matches": true
+    },
+    {
+      "script": "small_unknown.py",
+      "against": "small_unknown.json",
+      "matches": true
+    },
+    {
+      "script": "hyperplane_exact.py",
+      "against": "hyperplane_exact.json",
+      "matches": true
+    },
+    {
+      "script": "two_batches_small.py",
+      "against": "two_batches_small.json",
+      "matches": true
+    },
+    {
+      "script": "check_batch_certificate.py",
+      "against": "batch_certificate_check.json",
+      "matches": true
+    },
+    {
+      "script": "partial_anchor_exact.py",
+      "against": "partial_anchor_results.json",
+      "matches": true
+    }
+  ]
+}

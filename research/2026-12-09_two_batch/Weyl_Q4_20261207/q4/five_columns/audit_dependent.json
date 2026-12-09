@@ -1,0 +1,10 @@
+{
+  "witnesses": 16704,
+  "size_pairs": 136,
+  "normalized_hole_profiles": 82365,
+  "empty_exceptions": 0,
+  "five_column_shapes": {
+    "affine_frame": 2688,
+    "four_circuit_plus_one": 1680
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pairs_of_disjoint_missing_shifts_ordered": 56,
+  "common_restriction_extensions_per_pair": 8,
+  "forced_block_cells": [
+    56,
+    6,
+    6,
+    6
+  ],
+  "first_needed_if_collision": 74,
+  "frame_controls": [
+    {
+      "first": 75,
+      "min_first_hits": 4,
+      "unique_signatures": 322560,
+      "maps": 322560
+    },
+    {
+      "first": 70,
+      "min_first_hits": 3,
+      "unique_signatures": 262080,
+      "maps": 322560
+    }
+  ]
+}

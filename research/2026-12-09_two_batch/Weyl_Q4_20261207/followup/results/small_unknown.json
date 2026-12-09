@@ -1,0 +1,26 @@
+{
+  "q": 2,
+  "k": 1,
+  "d": 1,
+  "charts": 1152,
+  "supports": 18,
+  "adaptive_depths": [
+    {
+      "depth": 7,
+      "possible": false
+    },
+    {
+      "depth": 8,
+      "possible": false
+    },
+    {
+      "depth": 9,
+      "possible": true
+    }
+  ],
+  "memo_states": 5154,
+  "separating_designs_by_number_of_omitted_points": {
+    "1": 16,
+    "2": 0
+  }
+}

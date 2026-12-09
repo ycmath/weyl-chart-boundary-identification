@@ -1,0 +1,29 @@
+'MultiHadamard.sign_xor' does not depend on any axioms
+'MultiHadamard.sign_square' does not depend on any axioms
+'MultiHadamard.sign_cancel_xor' does not depend on any axioms
+'MultiHadamard.sign_not' does not depend on any axioms
+'MultiHadamard.pair_cancellation' does not depend on any axioms
+'MultiHadamard.linear_elimination' does not depend on any axioms
+'MultiHadamard.quadratic_pair_elimination' does not depend on any axioms
+'MultiHadamard.quadratic_pair_elimination_parametric' does not depend on any axioms
+'MultiHadamard.cubeSum_add' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.cubeSum_mul_left' depends on axioms: [propext]
+'MultiHadamard.cubeSum_mul_right' depends on axioms: [propext]
+'MultiHadamard.cubeSum_neg' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.cubeSum_zero' depends on axioms: [propext]
+'MultiHadamard.cubeSum_translate' depends on axioms: [propext]
+'MultiHadamard.xor_comm' does not depend on any axioms
+'MultiHadamard.cubeSum_swap' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.cubeSum_correlation' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.walsh_square_autocorrelation' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.translated_sign_cancellation' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.radical_obstruction_cancels' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.cube_character_orthogonality' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.quadratic_sum_square' depends on axioms: [propext, Quot.sound]
+'MultiHadamard.triangle_at_radical' does not depend on any axioms
+'MultiHadamard.triangle_radical_translation' does not depend on any axioms
+'MultiHadamard.triangle_polar_radical' does not depend on any axioms
+'MultiHadamard.triangle_zero_walsh' does not depend on any axioms
+'MultiHadamard.triangle_shifted_walsh' does not depend on any axioms
+'MultiHadamard.cubic_walsh_zero' does not depend on any axioms
+'MultiHadamard.cubic_walsh_nonzero' depends on axioms: [propext]

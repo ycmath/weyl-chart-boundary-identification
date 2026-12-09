@@ -1,0 +1,1 @@
+first=27 minhit=0 survivors=0 feasible=0 visits 1 4 28 576 8809 442957 483757 18254 0

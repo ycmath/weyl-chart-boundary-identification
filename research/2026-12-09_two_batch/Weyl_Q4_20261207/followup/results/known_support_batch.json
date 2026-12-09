@@ -1,0 +1,22 @@
+{
+  "seed": 20261205,
+  "max_rank_test_dimension": 64,
+  "all_matrices_decomposition_by_d": {
+    "2": 16,
+    "3": 512,
+    "4": 65536
+  },
+  "scrambled_rank_representatives": 2142,
+  "two_batch_recovery_cases_by_d": {
+    "0": 22,
+    "1": 80,
+    "2": 864,
+    "3": 4032
+  },
+  "two_batch_shared_dimensions": [
+    0,
+    1,
+    2
+  ],
+  "status": "passed"
+}

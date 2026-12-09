@@ -1,0 +1,12 @@
+{
+  "tests": {
+    "bridge_comparisons": 320,
+    "one_overlap_comparisons": 4,
+    "true_hinge_fiber": 3
+  },
+  "hinge_pair_ranks": [
+    4,
+    7,
+    4
+  ]
+}

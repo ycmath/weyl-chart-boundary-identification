@@ -1,0 +1,310 @@
+{
+  "assumed_budget": 31,
+  "maps": 1344,
+  "chart_count": 172032,
+  "obstructions_enumerated": 158312,
+  "positive_control": {
+    "budget": 32,
+    "first": 28,
+    "min_hits": 3,
+    "checked_clauses": 69003,
+    "all_clauses_pass": true,
+    "all_domains_pass": true,
+    "profile_covered": true
+  },
+  "strata": [
+    {
+      "first": 19,
+      "min_hits": 0,
+      "profiles": 1,
+      "clauses": 77314,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        1,
+        8,
+        192,
+        1536,
+        34560,
+        196032,
+        321440,
+        0
+      ]
+    },
+    {
+      "first": 20,
+      "min_hits": 0,
+      "profiles": 1,
+      "clauses": 169350,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        1,
+        24,
+        672,
+        1536,
+        30464,
+        33024,
+        64,
+        0
+      ]
+    },
+    {
+      "first": 21,
+      "min_hits": 0,
+      "profiles": 4,
+      "clauses": 227982,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        4,
+        96,
+        1976,
+        592,
+        6496,
+        1024,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 22,
+      "min_hits": 0,
+      "profiles": 2,
+      "clauses": 172808,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        2,
+        48,
+        336,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 23,
+      "min_hits": 0,
+      "profiles": 5,
+      "clauses": 198792,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        5,
+        120,
+        1364,
+        256,
+        320,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 24,
+      "min_hits": 0,
+      "profiles": 14,
+      "clauses": 214892,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        14,
+        276,
+        3744,
+        640,
+        384,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 20,
+      "min_hits": 1,
+      "profiles": 1,
+      "clauses": 126279,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        1,
+        2,
+        48,
+        232,
+        3488,
+        6136,
+        384,
+        0
+      ]
+    },
+    {
+      "first": 21,
+      "min_hits": 1,
+      "profiles": 1,
+      "clauses": 179038,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        1,
+        12,
+        236,
+        176,
+        2252,
+        1276,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 22,
+      "min_hits": 1,
+      "profiles": 4,
+      "clauses": 135176,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        4,
+        68,
+        1172,
+        1284,
+        2856,
+        1216,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 23,
+      "min_hits": 1,
+      "profiles": 2,
+      "clauses": 157100,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        2,
+        48,
+        896,
+        208,
+        432,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 24,
+      "min_hits": 1,
+      "profiles": 5,
+      "clauses": 173760,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        5,
+        120,
+        2336,
+        368,
+        1766,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 25,
+      "min_hits": 1,
+      "profiles": 14,
+      "clauses": 115100,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        14,
+        276,
+        5392,
+        6580,
+        47368,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 23,
+      "min_hits": 2,
+      "profiles": 3,
+      "clauses": 132935,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        3,
+        14,
+        140,
+        88,
+        244,
+        192,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 24,
+      "min_hits": 2,
+      "profiles": 2,
+      "clauses": 149532,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        2,
+        28,
+        336,
+        16,
+        68,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 25,
+      "min_hits": 2,
+      "profiles": 6,
+      "clauses": 99080,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        6,
+        84,
+        944,
+        144,
+        500,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 26,
+      "min_hits": 2,
+      "profiles": 22,
+      "clauses": 64712,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        22,
+        300,
+        3360,
+        672,
+        2072,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 27,
+      "min_hits": 3,
+      "profiles": 1,
+      "clauses": 69003,
+      "surviving_leaves": 0,
+      "nodes_by_level": [
+        1,
+        8,
+        48,
+        16,
+        16,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "nonempty_strata": 17,
+  "profiles": 88,
+  "dfs_nodes": 733230,
+  "feasible_leaves": 0
+}

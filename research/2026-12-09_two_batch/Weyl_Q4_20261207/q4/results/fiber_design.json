@@ -1,0 +1,8 @@
+[
+{"common_hole_mask":0,"first":80,"maps":322560,"fibers":322560,"balanced_fibers":322560,"max_fiber":1,"second_lower":6,"second_upper":6,"total_lower":86,"total_upper":86,"maps_by_second_upper":{"6":322560}},
+{"common_hole_mask":1,"first":75,"maps":322560,"fibers":322560,"balanced_fibers":322560,"max_fiber":1,"second_lower":7,"second_upper":7,"total_lower":82,"total_upper":82,"maps_by_second_upper":{"6":221760,"7":100800}},
+{"common_hole_mask":3,"first":70,"maps":322560,"fibers":262080,"balanced_fibers":262080,"max_fiber":2,"second_lower":12,"second_upper":12,"total_lower":82,"total_upper":82,"maps_by_second_upper":{"6":147840,"7":53760,"11":94080,"12":26880}},
+{"common_hole_mask":7,"first":65,"maps":322560,"fibers":189120,"balanced_fibers":180480,"max_fiber":6,"second_lower":23,"second_upper":23,"total_lower":88,"total_upper":88,"maps_by_second_upper":{"6":95040,"7":17280,"11":80640,"12":5760,"15":60480,"19":34560,"22":23040,"23":5760}},
+{"common_hole_mask":15,"first":60,"maps":322560,"fibers":125760,"balanced_fibers":125760,"max_fiber":24,"second_lower":31,"second_upper":31,"total_lower":91,"total_upper":91,"maps_by_second_upper":{"6":57600,"11":69120,"19":80640,"22":23040,"23":69120,"31":23040}},
+{"common_hole_mask":23,"first":60,"maps":322560,"fibers":127480,"balanced_fibers":115800,"max_fiber":24,"second_lower":41,"second_upper":41,"total_lower":101,"total_upper":101,"maps_by_second_upper":{"6":58560,"7":3840,"11":34560,"15":80640,"19":38400,"22":5760,"26":11520,"29":11520,"30":57600,"34":5760,"38":11520,"40":1920,"41":960}}
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "flat_dimension": 0,
+    "fixed_frame_signs": 1,
+    "affine_extensions": 20160,
+    "outside_multiplicity": 1344,
+    "one_batch": 150
+  },
+  {
+    "flat_dimension": 1,
+    "fixed_frame_signs": 2,
+    "affine_extensions": 1344,
+    "outside_multiplicity": 96,
+    "one_batch": 126
+  },
+  {
+    "flat_dimension": 2,
+    "fixed_frame_signs": 3,
+    "affine_extensions": 96,
+    "outside_multiplicity": 8,
+    "one_batch": 85
+  },
+  {
+    "flat_dimension": 3,
+    "fixed_frame_signs": 4,
+    "affine_extensions": 8,
+    "outside_multiplicity": 1,
+    "one_batch": 35
+  }
+]

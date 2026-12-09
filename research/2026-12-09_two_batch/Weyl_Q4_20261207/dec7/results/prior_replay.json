@@ -1,0 +1,73 @@
+{
+  "core_scripts": {
+    "status": "PASS",
+    "manifest_files_checked": 145,
+    "frozen_source_hashes_match": true,
+    "replays": [
+      {
+        "script": "run_exact.py",
+        "exit_code": 0,
+        "seconds": 7.420130615999369,
+        "stdout_sha256": "3bfcb09f3a2746ae2ebbd040fc64b34aaf3a4dfc1855f1d006c3e0c377096758"
+      },
+      {
+        "script": "query_recovery.py",
+        "exit_code": 0,
+        "seconds": 0.7983276909999404,
+        "stdout_sha256": "698db4928c8a4f8a059536be28b354d859df3ec2ce4128afe729694a8e7fc0d7"
+      },
+      {
+        "script": "known_support_optimal.py",
+        "exit_code": 0,
+        "seconds": 1.2977398770008222,
+        "stdout_sha256": "e962b5ad3388e39b2ff27af97c0abf7f5b73d422d3432329fabe4c14d9639024"
+      },
+      {
+        "script": "gauge_geometry_checks.py",
+        "exit_code": 0,
+        "seconds": 2.1620205899998837,
+        "stdout_sha256": "d299380b9cc7313848c8ab8051fb94d0fdd12b916a72bc5d2a1501fc8eb1023e"
+      },
+      {
+        "script": "gauge_intersection.py",
+        "exit_code": 0,
+        "seconds": 0.8946428559993365,
+        "stdout_sha256": "27bdef08e4b8c366e2c935b9ee641ce3a45ba5d5b19d076bb367a1c34d3791db"
+      },
+      {
+        "script": "nonadaptive_queries.py",
+        "exit_code": 0,
+        "seconds": 1.3557742459997826,
+        "stdout_sha256": "e3bbd83987facf74c6ef60bf04a901d96c9ca6857b3b0e71facbde49519db39c"
+      }
+    ],
+    "lean_replayed": false,
+    "original_lean_4_35_tested": false
+  },
+  "q4": {
+    "matched": 21,
+    "files": [
+      "five_columns/audit_dependent.json",
+      "five_columns/audit_frame82.json",
+      "five_columns/dependent.tsv",
+      "five_columns/dependent_witnesses.tsv",
+      "five_columns/flat_check.json",
+      "five_columns/frame82.json",
+      "five_columns/frame82.tsv",
+      "five_columns/frame82_witnesses.tsv",
+      "five_columns/hyperplane_filter.json",
+      "global/audit_integer.json",
+      "global/direction_receipt.json",
+      "global/lower74_receipt.json",
+      "global/positive_control.json",
+      "global/size81_receipt.json",
+      "results/check_completion.json",
+      "results/erasure_audit.json",
+      "results/fiber_design.json",
+      "results/solve_fiber.json",
+      "six_columns/circuit67_68.txt",
+      "six_columns/circuit69.txt",
+      "six_columns/frame_checks.json"
+    ]
+  }
+}

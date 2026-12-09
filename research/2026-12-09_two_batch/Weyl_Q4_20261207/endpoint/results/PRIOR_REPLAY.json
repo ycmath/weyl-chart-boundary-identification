@@ -1,0 +1,21 @@
+{
+  "previous_package_manifest_files": 55,
+  "previous_root_cpu_programs": [
+    "run_exact.py",
+    "query_recovery.py",
+    "known_support_optimal.py",
+    "gauge_geometry_checks.py",
+    "gauge_intersection.py",
+    "nonadaptive_queries.py"
+  ],
+  "previous_followup_exact_results": [
+    "known_support_batch.json",
+    "small_unknown.json",
+    "hyperplane_exact.json",
+    "two_batches_small.json",
+    "batch_certificate_check.json",
+    "partial_anchor_results.json"
+  ],
+  "new_lean_replay": false,
+  "status": "PASS"
+}

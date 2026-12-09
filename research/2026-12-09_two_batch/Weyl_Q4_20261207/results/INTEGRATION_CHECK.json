@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "manifest_files_checked": 0,
+  "frozen_source_hashes_match": true,
+  "replays": [
+    {
+      "script": "run_exact.py",
+      "exit_code": 0,
+      "seconds": 6.24348011300026,
+      "stdout_sha256": "1e40417c6b14d873eb0d3b10bf92ce9a04ede3bc95950c3be1434280f7139f5d"
+    },
+    {
+      "script": "query_recovery.py",
+      "exit_code": 0,
+      "seconds": 0.5238116979962797,
+      "stdout_sha256": "b0b5466a1da63ecdd691e2f8060b500c1f4e21ffd19aad3e7ca065a9ae090834"
+    },
+    {
+      "script": "known_support_optimal.py",
+      "exit_code": 0,
+      "seconds": 1.2148470929969335,
+      "stdout_sha256": "e962b5ad3388e39b2ff27af97c0abf7f5b73d422d3432329fabe4c14d9639024"
+    },
+    {
+      "script": "gauge_geometry_checks.py",
+      "exit_code": 0,
+      "seconds": 2.1077880509983515,
+      "stdout_sha256": "d299380b9cc7313848c8ab8051fb94d0fdd12b916a72bc5d2a1501fc8eb1023e"
+    },
+    {
+      "script": "gauge_intersection.py",
+      "exit_code": 0,
+      "seconds": 0.9842919599977904,
+      "stdout_sha256": "0bc083c2dae5b73e94130cc5a8f79943f5dad2e3830e3113d4fe030de451cda2"
+    },
+    {
+      "script": "nonadaptive_queries.py",
+      "exit_code": 0,
+      "seconds": 0.9450424120004755,
+      "stdout_sha256": "e3bbd83987facf74c6ef60bf04a901d96c9ca6857b3b0e71facbde49519db39c"
+    }
+  ],
+  "lean_replayed": true,
+  "original_lean_4_35_tested": false,
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_theorems": 29
+}

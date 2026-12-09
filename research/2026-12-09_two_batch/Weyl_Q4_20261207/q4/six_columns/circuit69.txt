@@ -1,0 +1,4 @@
+output_subset_orbits 32
+exceptional_masks_decimal 854 854
+circuit 4 candidate_pairs 1052368 without_three_aligned 1 surviving_pairs 0
+circuit 6 candidate_pairs 1112652 without_three_aligned 2277 surviving_pairs 0

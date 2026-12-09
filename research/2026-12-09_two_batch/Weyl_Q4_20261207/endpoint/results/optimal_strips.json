@@ -1,0 +1,87 @@
+{
+  "cells_per_batch": 56,
+  "designs": 16,
+  "total_chart_design_tests": 2752512,
+  "records": [
+    {
+      "omitted_axis": "input",
+      "omitted_index": 0,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 1,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 2,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 3,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 4,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 5,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 6,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "input",
+      "omitted_index": 7,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 0,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 1,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 2,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 3,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 4,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 5,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 6,
+      "distinct_transcripts": 172032
+    },
+    {
+      "omitted_axis": "output",
+      "omitted_index": 7,
+      "distinct_transcripts": 172032
+    }
+  ]
+}

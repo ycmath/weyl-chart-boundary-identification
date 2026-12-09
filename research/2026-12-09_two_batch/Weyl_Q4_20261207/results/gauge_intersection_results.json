@@ -1,0 +1,1981 @@
+{
+  "status": "PASS",
+  "seed": 20261203017,
+  "model": "G2 intersection C^-1 G2 C; exact signed observations retain global sign",
+  "cases": 23,
+  "total_G2_gates_checked": 12768,
+  "integer_arithmetic_only": true,
+  "formula": "2^(2q+1+dim L_C)",
+  "records": [
+    {
+      "label": "partial_H_q1_mask0",
+      "q": 1,
+      "h": 0,
+      "partial_H_m": 0,
+      "partial_H_formula": 8,
+      "gates": [],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [],
+        "constraint_columns": [],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          1,
+          2
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          2
+        ],
+        "predicted_gauge_size": 8
+      },
+      "dense_enumeration": {
+        "accepted": 8,
+        "gates_enumerated": 8,
+        "accepted_per_shear_mask": {
+          "0": 8
+        },
+        "scale_denominator": 1
+      }
+    },
+    {
+      "label": "partial_H_q1_mask1",
+      "q": 1,
+      "h": 1,
+      "partial_H_m": 1,
+      "partial_H_formula": 8,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [],
+        "constraint_columns": [],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          2,
+          1
+        ],
+        "inverse_symplectic_rows": [
+          2,
+          1
+        ],
+        "predicted_gauge_size": 8
+      },
+      "dense_enumeration": {
+        "accepted": 8,
+        "gates_enumerated": 8,
+        "accepted_per_shear_mask": {
+          "0": 8
+        },
+        "scale_denominator": 2
+      }
+    },
+    {
+      "label": "random_q1_trial0",
+      "q": 1,
+      "h": 2,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 1,
+          "phase": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            0
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [],
+        "constraint_columns": [],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          1,
+          2
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          2
+        ],
+        "predicted_gauge_size": 8
+      },
+      "dense_enumeration": {
+        "accepted": 8,
+        "gates_enumerated": 8,
+        "accepted_per_shear_mask": {
+          "0": 8
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "random_q1_trial1",
+      "q": 1,
+      "h": 3,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 1,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 1,
+          "phase": [
+            1
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [],
+        "constraint_columns": [],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          2,
+          1
+        ],
+        "inverse_symplectic_rows": [
+          2,
+          1
+        ],
+        "predicted_gauge_size": 8
+      },
+      "dense_enumeration": {
+        "accepted": 8,
+        "gates_enumerated": 8,
+        "accepted_per_shear_mask": {
+          "0": 8
+        },
+        "scale_denominator": 8
+      }
+    },
+    {
+      "label": "partial_H_q2_mask0",
+      "q": 2,
+      "h": 0,
+      "partial_H_m": 0,
+      "partial_H_formula": 64,
+      "gates": [],
+      "linear_constraints": {
+        "dimension": 1,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          0
+        ],
+        "valid_shear_coefficients": [
+          0,
+          1
+        ],
+        "symplectic_rows": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "predicted_gauge_size": 64
+      },
+      "dense_enumeration": {
+        "accepted": 64,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32,
+          "1": 32
+        },
+        "scale_denominator": 1
+      }
+    },
+    {
+      "label": "partial_H_q2_mask1",
+      "q": 2,
+      "h": 1,
+      "partial_H_m": 1,
+      "partial_H_formula": 32,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 1,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          1026
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          4,
+          2,
+          1,
+          8
+        ],
+        "inverse_symplectic_rows": [
+          4,
+          2,
+          1,
+          8
+        ],
+        "predicted_gauge_size": 32
+      },
+      "dense_enumeration": {
+        "accepted": 32,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32
+        },
+        "scale_denominator": 2
+      }
+    },
+    {
+      "label": "partial_H_q2_mask2",
+      "q": 2,
+      "h": 1,
+      "partial_H_m": 1,
+      "partial_H_formula": 32,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 1,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          528
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          1,
+          8,
+          4,
+          2
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          8,
+          4,
+          2
+        ],
+        "predicted_gauge_size": 32
+      },
+      "dense_enumeration": {
+        "accepted": 32,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32
+        },
+        "scale_denominator": 2
+      }
+    },
+    {
+      "label": "partial_H_q2_mask3",
+      "q": 2,
+      "h": 2,
+      "partial_H_m": 2,
+      "partial_H_formula": 32,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 1,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          72
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          4,
+          8,
+          1,
+          2
+        ],
+        "inverse_symplectic_rows": [
+          4,
+          8,
+          1,
+          2
+        ],
+        "predicted_gauge_size": 32
+      },
+      "dense_enumeration": {
+        "accepted": 32,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "random_q2_trial0",
+      "q": 2,
+      "h": 2,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            0,
+            2
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 1,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          72
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          4,
+          12,
+          3,
+          2
+        ],
+        "inverse_symplectic_rows": [
+          12,
+          8,
+          1,
+          3
+        ],
+        "predicted_gauge_size": 32
+      },
+      "dense_enumeration": {
+        "accepted": 32,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "random_q2_trial1",
+      "q": 2,
+      "h": 3,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            0,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            0,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 1,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          1026
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          4,
+          2,
+          1,
+          8
+        ],
+        "inverse_symplectic_rows": [
+          4,
+          2,
+          1,
+          8
+        ],
+        "predicted_gauge_size": 32
+      },
+      "dense_enumeration": {
+        "accepted": 32,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32
+        },
+        "scale_denominator": 8
+      }
+    },
+    {
+      "label": "random_q2_trial2",
+      "q": 2,
+      "h": 5,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 1,
+          "phase": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            2
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 1,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "constraint_columns": [
+          3891
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          8,
+          9,
+          6,
+          4
+        ],
+        "inverse_symplectic_rows": [
+          3,
+          12,
+          8,
+          1
+        ],
+        "predicted_gauge_size": 32
+      },
+      "dense_enumeration": {
+        "accepted": 32,
+        "gates_enumerated": 64,
+        "accepted_per_shear_mask": {
+          "0": 32
+        },
+        "scale_denominator": 32
+      }
+    },
+    {
+      "label": "partial_H_q3_mask0",
+      "q": 3,
+      "h": 0,
+      "partial_H_m": 0,
+      "partial_H_formula": 1024,
+      "gates": [],
+      "linear_constraints": {
+        "dimension": 3,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          0,
+          0,
+          0
+        ],
+        "valid_shear_coefficients": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "symplectic_rows": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "predicted_gauge_size": 1024
+      },
+      "dense_enumeration": {
+        "accepted": 1024,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "1": 128,
+          "2": 128,
+          "3": 128,
+          "4": 128,
+          "5": 128,
+          "6": 128,
+          "7": 128
+        },
+        "scale_denominator": 1
+      }
+    },
+    {
+      "label": "partial_H_q3_mask1",
+      "q": 3,
+      "h": 1,
+      "partial_H_m": 1,
+      "partial_H_formula": 256,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 1,
+        "constraint_rank": 2,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          2097154,
+          16777220,
+          0
+        ],
+        "valid_shear_coefficients": [
+          0,
+          4
+        ],
+        "symplectic_rows": [
+          8,
+          2,
+          4,
+          1,
+          16,
+          32
+        ],
+        "inverse_symplectic_rows": [
+          8,
+          2,
+          4,
+          1,
+          16,
+          32
+        ],
+        "predicted_gauge_size": 256
+      },
+      "dense_enumeration": {
+        "accepted": 256,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "4": 128
+        },
+        "scale_denominator": 2
+      }
+    },
+    {
+      "label": "partial_H_q3_mask2",
+      "q": 3,
+      "h": 1,
+      "partial_H_m": 1,
+      "partial_H_formula": 256,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 1,
+        "constraint_rank": 2,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          524352,
+          0,
+          33554688
+        ],
+        "valid_shear_coefficients": [
+          0,
+          2
+        ],
+        "symplectic_rows": [
+          1,
+          16,
+          4,
+          8,
+          2,
+          32
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          16,
+          4,
+          8,
+          2,
+          32
+        ],
+        "predicted_gauge_size": 256
+      },
+      "dense_enumeration": {
+        "accepted": 256,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "2": 128
+        },
+        "scale_denominator": 2
+      }
+    },
+    {
+      "label": "partial_H_q3_mask3",
+      "q": 3,
+      "h": 2,
+      "partial_H_m": 2,
+      "partial_H_formula": 128,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 3,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          528,
+          16777220,
+          33554688
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          8,
+          16,
+          4,
+          1,
+          2,
+          32
+        ],
+        "inverse_symplectic_rows": [
+          8,
+          16,
+          4,
+          1,
+          2,
+          32
+        ],
+        "predicted_gauge_size": 128
+      },
+      "dense_enumeration": {
+        "accepted": 128,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "partial_H_q3_mask4",
+      "q": 3,
+      "h": 1,
+      "partial_H_m": 1,
+      "partial_H_formula": 256,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 1,
+        "constraint_rank": 2,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          0,
+          1052672,
+          8396800
+        ],
+        "valid_shear_coefficients": [
+          0,
+          1
+        ],
+        "symplectic_rows": [
+          1,
+          2,
+          32,
+          8,
+          16,
+          4
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          2,
+          32,
+          8,
+          16,
+          4
+        ],
+        "predicted_gauge_size": 256
+      },
+      "dense_enumeration": {
+        "accepted": 256,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "1": 128
+        },
+        "scale_denominator": 2
+      }
+    },
+    {
+      "label": "partial_H_q3_mask5",
+      "q": 3,
+      "h": 2,
+      "partial_H_m": 2,
+      "partial_H_formula": 128,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 3,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          2097154,
+          32800,
+          8396800
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          8,
+          2,
+          32,
+          1,
+          16,
+          4
+        ],
+        "inverse_symplectic_rows": [
+          8,
+          2,
+          32,
+          1,
+          16,
+          4
+        ],
+        "predicted_gauge_size": 128
+      },
+      "dense_enumeration": {
+        "accepted": 128,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "partial_H_q3_mask6",
+      "q": 3,
+      "h": 2,
+      "partial_H_m": 2,
+      "partial_H_formula": 128,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 3,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          524352,
+          1052672,
+          67584
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          1,
+          16,
+          32,
+          8,
+          2,
+          4
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          16,
+          32,
+          8,
+          2,
+          4
+        ],
+        "predicted_gauge_size": 128
+      },
+      "dense_enumeration": {
+        "accepted": 128,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "partial_H_q3_mask7",
+      "q": 3,
+      "h": 3,
+      "partial_H_m": 3,
+      "partial_H_formula": 128,
+      "gates": [
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 3,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          528,
+          32800,
+          67584
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          8,
+          16,
+          32,
+          1,
+          2,
+          4
+        ],
+        "inverse_symplectic_rows": [
+          8,
+          16,
+          32,
+          1,
+          2,
+          4
+        ],
+        "predicted_gauge_size": 128
+      },
+      "dense_enumeration": {
+        "accepted": 128,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128
+        },
+        "scale_denominator": 8
+      }
+    },
+    {
+      "label": "random_q3_trial0",
+      "q": 3,
+      "h": 2,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            0,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 4,
+          "phase": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 3,
+        "constraint_rank": 0,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          0,
+          0,
+          0
+        ],
+        "valid_shear_coefficients": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "symplectic_rows": [
+          1,
+          2,
+          4,
+          14,
+          17,
+          33
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          2,
+          4,
+          14,
+          17,
+          33
+        ],
+        "predicted_gauge_size": 1024
+      },
+      "dense_enumeration": {
+        "accepted": 1024,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "1": 128,
+          "2": 128,
+          "3": 128,
+          "4": 128,
+          "5": 128,
+          "6": 128,
+          "7": 128
+        },
+        "scale_denominator": 4
+      }
+    },
+    {
+      "label": "random_q3_trial1",
+      "q": 3,
+      "h": 3,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 7,
+          "phase": [
+            0,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 5,
+          "phase": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 5,
+          "phase": [
+            0,
+            3,
+            6
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 1,
+        "constraint_rank": 2,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          524352,
+          0,
+          33554688
+        ],
+        "valid_shear_coefficients": [
+          0,
+          2
+        ],
+        "symplectic_rows": [
+          1,
+          20,
+          4,
+          24,
+          3,
+          35
+        ],
+        "inverse_symplectic_rows": [
+          1,
+          17,
+          4,
+          14,
+          6,
+          48
+        ],
+        "predicted_gauge_size": 256
+      },
+      "dense_enumeration": {
+        "accepted": 256,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "2": 128
+        },
+        "scale_denominator": 8
+      }
+    },
+    {
+      "label": "random_q3_trial2",
+      "q": 3,
+      "h": 5,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 6,
+          "phase": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 3,
+          "phase": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 1,
+          "phase": [
+            1,
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 4,
+          "phase": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 1,
+        "constraint_rank": 2,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          18874374,
+          16777220,
+          0
+        ],
+        "valid_shear_coefficients": [
+          0,
+          4
+        ],
+        "symplectic_rows": [
+          14,
+          6,
+          4,
+          7,
+          31,
+          48
+        ],
+        "inverse_symplectic_rows": [
+          10,
+          6,
+          4,
+          3,
+          27,
+          59
+        ],
+        "predicted_gauge_size": 256
+      },
+      "dense_enumeration": {
+        "accepted": 256,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128,
+          "4": 128
+        },
+        "scale_denominator": 32
+      }
+    },
+    {
+      "label": "random_q3_trial3",
+      "q": 3,
+      "h": 6,
+      "partial_H_m": null,
+      "partial_H_formula": null,
+      "gates": [
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 5,
+          "phase": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 2,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 0,
+          "phase": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 4,
+          "phase": [
+            1,
+            3
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 2,
+          "phase": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 5,
+          "phase": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 1,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 6,
+          "phase": [
+            0,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "kind": "H",
+          "wire": 0,
+          "shift": 0,
+          "phase": []
+        },
+        {
+          "kind": "U",
+          "wire": 0,
+          "shift": 1,
+          "phase": [
+            0,
+            4
+          ]
+        }
+      ],
+      "linear_constraints": {
+        "dimension": 0,
+        "constraint_rank": 3,
+        "shear_basis_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "constraint_columns": [
+          7078083,
+          16527555,
+          73517218
+        ],
+        "valid_shear_coefficients": [
+          0
+        ],
+        "symplectic_rows": [
+          49,
+          48,
+          33,
+          14,
+          45,
+          54
+        ],
+        "inverse_symplectic_rows": [
+          3,
+          28,
+          62,
+          42,
+          5,
+          7
+        ],
+        "predicted_gauge_size": 128
+      },
+      "dense_enumeration": {
+        "accepted": 128,
+        "gates_enumerated": 1024,
+        "accepted_per_shear_mask": {
+          "0": 128
+        },
+        "scale_denominator": 64
+      }
+    }
+  ],
+  "nonlocal_counterexample": {
+    "q": 2,
+    "h": 2,
+    "wire": 0,
+    "factorization_left_middle_right_1": [
+      "I",
+      "I",
+      "I"
+    ],
+    "factorization_left_middle_right_2": [
+      "CZ_01",
+      "I",
+      "CZ_01"
+    ],
+    "both_operator_matrices": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "H_CZ_H_matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "H_CZ_H_input_dependent_shifts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "CZ_in_local_H_signed_translation_gauge": false,
+    "conclusion": "Two local seam gauge groups do not generate this full factorization fiber."
+  },
+  "elapsed_seconds": 0.7561120819955249,
+  "source_sha256": "c593ecc4224dcbd56e770bc2382bc90db57760878cd7daa599396acf6d57954a"
+}

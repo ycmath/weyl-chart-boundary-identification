@@ -1,0 +1,18 @@
+[
+  {
+    "p": 70,
+    "h": 3,
+    "second": 12,
+    "total": 82,
+    "distinct_direction_form_pairs_passing": 16,
+    "dp_lower": 78
+  },
+  {
+    "p": 75,
+    "h": 4,
+    "second": 7,
+    "total": 82,
+    "distinct_direction_form_pairs_passing": 15,
+    "dp_lower": 82
+  }
+]

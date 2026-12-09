@@ -1,0 +1,26 @@
+{
+  "matched": 21,
+  "files": [
+    "five_columns/audit_dependent.json",
+    "five_columns/audit_frame82.json",
+    "five_columns/dependent.tsv",
+    "five_columns/dependent_witnesses.tsv",
+    "five_columns/flat_check.json",
+    "five_columns/frame82.json",
+    "five_columns/frame82.tsv",
+    "five_columns/frame82_witnesses.tsv",
+    "five_columns/hyperplane_filter.json",
+    "global/audit_integer.json",
+    "global/direction_receipt.json",
+    "global/lower74_receipt.json",
+    "global/positive_control.json",
+    "global/size81_receipt.json",
+    "results/check_completion.json",
+    "results/erasure_audit.json",
+    "results/fiber_design.json",
+    "results/solve_fiber.json",
+    "six_columns/circuit67_68.txt",
+    "six_columns/circuit69.txt",
+    "six_columns/frame_checks.json"
+  ]
+}

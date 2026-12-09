@@ -1,0 +1,478 @@
+{
+  "seed": 2026120521,
+  "arithmetic": "exact Python integers",
+  "groups": [
+    {
+      "q": 1,
+      "m": 0,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 8,
+      "adaptive": 3,
+      "fixed": 3,
+      "two_batch_sizes": [
+        1,
+        2
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 1,
+      "m": 1,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 8,
+      "adaptive": 3,
+      "fixed": 4,
+      "two_batch_sizes": [
+        2,
+        1
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 2,
+      "m": 0,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 32,
+      "adaptive": 5,
+      "fixed": 5,
+      "two_batch_sizes": [
+        1,
+        4
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 2,
+      "m": 1,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 32,
+      "adaptive": 5,
+      "fixed": 8,
+      "two_batch_sizes": [
+        2,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 2,
+      "m": 2,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 32,
+      "adaptive": 6,
+      "fixed": 12,
+      "two_batch_sizes": [
+        4,
+        2
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 2,
+      "m": 0,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 64,
+      "adaptive": 6,
+      "fixed": 6,
+      "two_batch_sizes": [
+        3,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 2,
+      "m": 1,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 64,
+      "adaptive": 6,
+      "fixed": 8,
+      "two_batch_sizes": [
+        4,
+        2
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 2,
+      "m": 2,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 64,
+      "adaptive": 6,
+      "fixed": 12,
+      "two_batch_sizes": [
+        4,
+        2
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 32
+    },
+    {
+      "q": 3,
+      "m": 0,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 128,
+      "adaptive": 7,
+      "fixed": 7,
+      "two_batch_sizes": [
+        1,
+        6
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 1,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 128,
+      "adaptive": 7,
+      "fixed": 12,
+      "two_batch_sizes": [
+        2,
+        5
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 2,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 128,
+      "adaptive": 8,
+      "fixed": 20,
+      "two_batch_sizes": [
+        4,
+        4
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 3,
+      "t": 1,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 128,
+      "adaptive": 11,
+      "fixed": 32,
+      "two_batch_sizes": [
+        8,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 0,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 1024,
+      "adaptive": 10,
+      "fixed": 10,
+      "two_batch_sizes": [
+        4,
+        6
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 1,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 1024,
+      "adaptive": 10,
+      "fixed": 14,
+      "two_batch_sizes": [
+        6,
+        4
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 2,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 1024,
+      "adaptive": 11,
+      "fixed": 20,
+      "two_batch_sizes": [
+        8,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 512
+    },
+    {
+      "q": 3,
+      "m": 3,
+      "t": 2,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 1024,
+      "adaptive": 11,
+      "fixed": 32,
+      "two_batch_sizes": [
+        8,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 896
+    },
+    {
+      "q": 3,
+      "m": 0,
+      "t": 3,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 2048,
+      "adaptive": 11,
+      "fixed": 11,
+      "two_batch_sizes": [
+        7,
+        4
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 1,
+      "t": 3,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 2048,
+      "adaptive": 11,
+      "fixed": 14,
+      "two_batch_sizes": [
+        8,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 0
+    },
+    {
+      "q": 3,
+      "m": 2,
+      "t": 3,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 2048,
+      "adaptive": 11,
+      "fixed": 20,
+      "two_batch_sizes": [
+        8,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 1024
+    },
+    {
+      "q": 3,
+      "m": 3,
+      "t": 3,
+      "mode": "exhaustive_all_shift_phase_pairs",
+      "cases": 2048,
+      "adaptive": 11,
+      "fixed": 32,
+      "two_batch_sizes": [
+        8,
+        3
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 1920
+    },
+    {
+      "q": 4,
+      "m": 2,
+      "t": 2,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 96,
+      "adaptive": 17,
+      "fixed": 32,
+      "two_batch_sizes": [
+        12,
+        5
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 51
+    },
+    {
+      "q": 5,
+      "m": 2,
+      "t": 2,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 256,
+      "adaptive": 24,
+      "fixed": 48,
+      "two_batch_sizes": [
+        16,
+        8
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 132
+    },
+    {
+      "q": 5,
+      "m": 2,
+      "t": 3,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 96,
+      "adaptive": 34,
+      "fixed": 52,
+      "two_batch_sizes": [
+        28,
+        6
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 40
+    },
+    {
+      "q": 6,
+      "m": 3,
+      "t": 2,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 128,
+      "adaptive": 41,
+      "fixed": 104,
+      "two_batch_sizes": [
+        32,
+        9
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 114
+    },
+    {
+      "q": 6,
+      "m": 2,
+      "t": 3,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 96,
+      "adaptive": 54,
+      "fixed": 84,
+      "two_batch_sizes": [
+        44,
+        10
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 41
+    },
+    {
+      "q": 7,
+      "m": 3,
+      "t": 2,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 72,
+      "adaptive": 53,
+      "fixed": 144,
+      "two_batch_sizes": [
+        40,
+        13
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 63
+    },
+    {
+      "q": 7,
+      "m": 3,
+      "t": 3,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 48,
+      "adaptive": 99,
+      "fixed": 176,
+      "two_batch_sizes": [
+        88,
+        11
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 48
+    },
+    {
+      "q": 7,
+      "m": 2,
+      "t": 4,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 48,
+      "adaptive": 116,
+      "fixed": 152,
+      "two_batch_sizes": [
+        104,
+        12
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 21
+    },
+    {
+      "q": 8,
+      "m": 4,
+      "t": 3,
+      "mode": "seeded_uniform_anf_and_shift",
+      "cases": 24,
+      "adaptive": 188,
+      "fixed": 368,
+      "two_batch_sizes": [
+        176,
+        12
+      ],
+      "cases_with_multiple_nonzero_frequencies_at_z0": 24
+    }
+  ],
+  "total_shift_phase_instances": 13968,
+  "recovery_protocols_per_instance": 2,
+  "punctured_cover_exhaustions": [
+    {
+      "m": 1,
+      "p": 3,
+      "t": 2,
+      "coefficient_vectors": 16,
+      "distinct_avoiding_probes": 8,
+      "sharp_minimum": 4,
+      "all_size_L_minus_1_families": 56,
+      "first_size_L_witness_zero_index": 1
+    },
+    {
+      "m": 2,
+      "p": 1,
+      "t": 2,
+      "coefficient_vectors": 16,
+      "distinct_avoiding_probes": 6,
+      "sharp_minimum": 6,
+      "all_size_L_minus_1_families": 6,
+      "first_size_L_witness_zero_index": 0
+    },
+    {
+      "m": 2,
+      "p": 2,
+      "t": 2,
+      "coefficient_vectors": 64,
+      "distinct_avoiding_probes": 12,
+      "sharp_minimum": 9,
+      "all_size_L_minus_1_families": 495,
+      "first_size_L_witness_zero_index": 3
+    },
+    {
+      "m": 2,
+      "p": 2,
+      "t": 3,
+      "coefficient_vectors": 256,
+      "distinct_avoiding_probes": 12,
+      "sharp_minimum": 12,
+      "all_size_L_minus_1_families": 12,
+      "first_size_L_witness_zero_index": 0
+    },
+    {
+      "m": 3,
+      "p": 1,
+      "t": 2,
+      "coefficient_vectors": 64,
+      "distinct_avoiding_probes": 14,
+      "sharp_minimum": 14,
+      "all_size_L_minus_1_families": 14,
+      "first_size_L_witness_zero_index": 0
+    }
+  ],
+  "unknown_support_q2_k1": {
+    "supports": 18,
+    "charts": 1152,
+    "rectangles": 36,
+    "exact_fixed_optimum": 15,
+    "passing_query_sets_by_size": {
+      "15": 16,
+      "16": 1
+    },
+    "query_sets_examined": 65536,
+    "top_level_sets_cross_checked_on_all_charts": 136
+  }
+}
