@@ -1,0 +1,259 @@
+{
+  "status": "passed",
+  "geometry": [
+    {
+      "first": 48,
+      "supports": 96,
+      "families": 12,
+      "inside_addresses": 22,
+      "outside_addresses": 112,
+      "incidence_maxima": [
+        32,
+        8
+      ],
+      "shared_unread_inside_histogram": {
+        "0": 24,
+        "2": 42
+      },
+      "component_histogram": {
+        "2 2 2 2 2 2 2 2": 36,
+        "4 4 4 4": 30
+      },
+      "agreement_rank_histogram": [
+        {
+          "components": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rank": 4,
+          "pairs": 2016
+        },
+        {
+          "components": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rank": 7,
+          "pairs": 288
+        },
+        {
+          "components": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "rank": 2,
+          "pairs": 1152
+        },
+        {
+          "components": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "rank": 4,
+          "pairs": 672
+        },
+        {
+          "components": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "rank": 7,
+          "pairs": 96
+        }
+      ],
+      "fourfold_all_inside_hit_patterns": {
+        "1": 6,
+        "2": 3
+      }
+    },
+    {
+      "first": 50,
+      "supports": 96,
+      "families": 12,
+      "inside_addresses": 28,
+      "outside_addresses": 112,
+      "incidence_maxima": [
+        32,
+        9
+      ],
+      "shared_unread_inside_histogram": {
+        "0": 30,
+        "2": 36
+      },
+      "component_histogram": {
+        "2 2 2 2 2 2 2 2": 29,
+        "4 4 4 4": 35,
+        "8 8": 2
+      },
+      "agreement_rank_histogram": [
+        {
+          "components": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rank": 4,
+          "pairs": 1624
+        },
+        {
+          "components": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rank": 7,
+          "pairs": 232
+        },
+        {
+          "components": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "rank": 2,
+          "pairs": 1344
+        },
+        {
+          "components": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "rank": 4,
+          "pairs": 784
+        },
+        {
+          "components": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "rank": 7,
+          "pairs": 112
+        },
+        {
+          "components": [
+            8,
+            8
+          ],
+          "rank": 2,
+          "pairs": 64
+        },
+        {
+          "components": [
+            8,
+            8
+          ],
+          "rank": 4,
+          "pairs": 64
+        }
+      ],
+      "fourfold_all_inside_hit_patterns": null
+    }
+  ],
+  "integer_cases": {
+    "first48": [
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "first50": [
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        10
+      ]
+    ],
+    "forbidden_exterior_weight01_margin_first48": [
+      1,
+      2,
+      3,
+      2,
+      3,
+      3
+    ],
+    "forbidden_exterior_weight01_margin_first50": [
+      2,
+      3,
+      3
+    ]
+  },
+  "lowweight_component_bounds": [
+    {
+      "vertices": 2,
+      "nonzero_lower": 2,
+      "one_zero_lower": 1
+    },
+    {
+      "vertices": 4,
+      "nonzero_lower": 3,
+      "one_zero_lower": 2
+    },
+    {
+      "vertices": 8,
+      "nonzero_lower": 6,
+      "one_zero_lower": 5
+    }
+  ],
+  "important_correction": "Matching components can have agreement rank 7. Only c<=7 is used.",
+  "scope": "Fixed first48 and first50 masks, allowing final joint support and phase recovery."
+}

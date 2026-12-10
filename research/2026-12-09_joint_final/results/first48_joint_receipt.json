@@ -1,0 +1,67 @@
+{
+  "candidate_supports": 96,
+  "inside_addresses": 22,
+  "outside_addresses": 112,
+  "pair_components": {
+    "eight_pairs": 36,
+    "four_squares": 30
+  },
+  "cases": [
+    {
+      "inside": 3,
+      "outside": 11,
+      "patterns": 275,
+      "rejections": {
+        "eight_disjoint_pairs_need_fifteen": 275
+      }
+    },
+    {
+      "inside": 3,
+      "outside": 12,
+      "patterns": 275,
+      "rejections": {
+        "eight_disjoint_pairs_need_fifteen": 275
+      }
+    },
+    {
+      "inside": 3,
+      "outside": 13,
+      "patterns": 275,
+      "rejections": {
+        "eight_disjoint_pairs_need_fifteen": 1,
+        "insufficient_positive_answers": 274
+      }
+    },
+    {
+      "inside": 4,
+      "outside": 11,
+      "patterns": 880,
+      "rejections": {
+        "eight_disjoint_pairs_need_fifteen": 863,
+        "four_squares_need_twelve_with_no_zero": 17
+      }
+    },
+    {
+      "inside": 4,
+      "outside": 12,
+      "patterns": 880,
+      "rejections": {
+        "eight_disjoint_pairs_need_fifteen": 13,
+        "insufficient_positive_answers": 867
+      }
+    },
+    {
+      "inside": 5,
+      "outside": 11,
+      "patterns": 2277,
+      "rejections": {
+        "eight_disjoint_pairs_need_fifteen": 82,
+        "four_squares_need_twelve_with_no_zero": 9,
+        "insufficient_positive_answers": 2186
+      }
+    }
+  ],
+  "surviving_patterns": [],
+  "conclusion": "This opening requires total at least 72 even with joint final support and phase recovery.",
+  "final_joint_support_phase_recovery": "included in the proved lower bound"
+}

@@ -1,0 +1,116 @@
+{
+  "first48": {
+    "three_batch_lower": 72,
+    "joint_final_allowed": true,
+    "fixed_opening_upper_72_established": false
+  },
+  "first50": {
+    "three_batch_lower": 72,
+    "joint_final_allowed": true,
+    "fixed_opening_upper_72_established": false
+  },
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "joint_final_exact_criterion": "quadratic evaluation rank11 on every candidate graph",
+  "minimal_omission_circuits": {
+    "size4": 140,
+    "size6": 448
+  },
+  "first46_partial": {
+    "first": 46,
+    "total_supports": 322560,
+    "first_signatures": 14513,
+    "output_stabilizer": 192,
+    "input_permutations": 4,
+    "orbits": 90,
+    "certified_orbits": 85,
+    "certified_supports": 284160,
+    "cost_histogram": {
+      "59": 63840,
+      "60": 9120,
+      "62": 42588,
+      "63": 40104,
+      "64": 16332,
+      "65": 17064,
+      "66": 21300,
+      "67": 24682,
+      "68": 15320,
+      "69": 19612,
+      "70": 12020,
+      "71": 2178
+    },
+    "covered_first_hit_histogram": {
+      "0": 384,
+      "1": 3840,
+      "2": 55296,
+      "3": 151680,
+      "4": 72960
+    },
+    "unresolved_orbits": [
+      {
+        "key": [
+          8,
+          255,
+          12,
+          255
+        ],
+        "supports": 15360
+      },
+      {
+        "key": [
+          8,
+          255,
+          255,
+          255
+        ],
+        "supports": 4608
+      },
+      {
+        "key": [
+          255,
+          255,
+          5,
+          8
+        ],
+        "supports": 7680
+      },
+      {
+        "key": [
+          255,
+          255,
+          8,
+          12
+        ],
+        "supports": 4608
+      },
+      {
+        "key": [
+          255,
+          255,
+          8,
+          255
+        ],
+        "supports": 6144
+      }
+    ],
+    "phase_fixtures": 246,
+    "quadratic_phases_per_fixture": 2048,
+    "phase_interpolations": 503808,
+    "scope": "Partial protocol only: five listed first-response orbits remain unresolved."
+  },
+  "lean_status": "No new executed Lean proof.",
+  "first46_next_filters": {
+    "only_first_hit": [
+      2,
+      8
+    ],
+    "middle_exterior_lower": 8,
+    "exact_last_window": [
+      15,
+      16,
+      17
+    ]
+  }
+}

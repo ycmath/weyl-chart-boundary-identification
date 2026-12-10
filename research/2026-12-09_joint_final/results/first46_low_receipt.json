@@ -1,0 +1,70 @@
+{
+  "first": 46,
+  "first_hit": [
+    2,
+    8
+  ],
+  "supports": 384,
+  "restrictions": 48,
+  "inside_addresses": 42,
+  "max_inside_families": 12,
+  "max_two_inside_intersection": 4,
+  "maximum_outer_incidence": 40,
+  "b6": [
+    {
+      "inside": 0,
+      "residual_at_least": 144,
+      "needed": 1440,
+      "capacity": 760
+    },
+    {
+      "inside": 1,
+      "residual_at_least": 108,
+      "needed": 1080,
+      "capacity": 720
+    }
+  ],
+  "b7_a0": {
+    "needed": 1040,
+    "capacity": 720
+  },
+  "b7_a1": [
+    {
+      "inside_hit_families": 8,
+      "residual_at_least": 80,
+      "needed": 800,
+      "capacity": 680
+    },
+    {
+      "inside_hit_families": 9,
+      "residual_at_least": 77,
+      "needed": 770,
+      "capacity": 663
+    },
+    {
+      "inside_hit_families": 10,
+      "residual_at_least": 74,
+      "needed": 740,
+      "capacity": 646
+    },
+    {
+      "inside_hit_families": 11,
+      "residual_at_least": 71,
+      "needed": 710,
+      "capacity": 629
+    },
+    {
+      "inside_hit_families": 12,
+      "residual_at_least": 68,
+      "needed": 680,
+      "capacity": 612
+    }
+  ],
+  "b7_a234": {
+    "unhit_upper": 100,
+    "unhit_lower": 104
+  },
+  "conclusion": "Any total-71 three-batch protocol with this first mask must use at least eight exterior queries in batch two on this first response.",
+  "final_joint_support_phase": "allowed",
+  "global_first46_status": "not excluded"
+}

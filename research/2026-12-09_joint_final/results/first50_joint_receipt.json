@@ -1,0 +1,48 @@
+{
+  "first_cells": 50,
+  "first_positive": {
+    "1": 5,
+    "2": 8
+  },
+  "candidate_supports": 96,
+  "query_incidence_maxima": [
+    32,
+    9
+  ],
+  "compatibility_components": {
+    "eight_pairs": 29,
+    "four_squares": 35,
+    "two_size8_components": 2
+  },
+  "cases": [
+    {
+      "inside": 3,
+      "outside": 10,
+      "patterns": 546,
+      "rejections": {
+        "extension_pair_components": 546
+      }
+    },
+    {
+      "inside": 3,
+      "outside": 11,
+      "patterns": 546,
+      "rejections": {
+        "extension_pair_components": 1,
+        "insufficient_positive_answers": 545
+      }
+    },
+    {
+      "inside": 4,
+      "outside": 10,
+      "patterns": 2184,
+      "rejections": {
+        "extension_pair_components": 15,
+        "insufficient_positive_answers": 2169
+      }
+    }
+  ],
+  "survivors": 0,
+  "conclusion": "Total 71 is impossible even with joint final support and phase recovery.",
+  "final_joint_support_phase_recovery": "included in the proved lower bound"
+}

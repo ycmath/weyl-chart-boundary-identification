@@ -1,0 +1,18 @@
+{
+  "affine_check_rank": 5,
+  "quadratic_evaluation_rank": 11,
+  "minimal_missing_circuits": {
+    "4": 140,
+    "6": 448
+  },
+  "missing_patterns_checked": 65536,
+  "full_rank_patterns": 5065,
+  "support_pairs_checked": 4560,
+  "optimum_pair_query_histogram": {
+    "13": 720,
+    "16": 2688,
+    "18": 1152
+  },
+  "arithmetic": "integer and GF(2) only",
+  "final_criterion": "rank 11 on every candidate graph; binary support separation follows automatically"
+}

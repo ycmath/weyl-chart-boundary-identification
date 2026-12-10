@@ -1,0 +1,37 @@
+{
+  "date_kst": "2026-12-09",
+  "scope": "Joint-final exact criterion; unconditional exclusions of first48 and first50 for total71; partial first46 construction.",
+  "predecessor_bundle": {
+    "filename": "Weyl_ThreeBatch_20261209.zip",
+    "sha256": "97fc2927e5d90933d44231809d294d7d557ce45c1a61f64fbf8f55276877252d"
+  },
+  "new_dependencies": "Python standard library only",
+  "core_proofs": [
+    "theory/JOINT_FINAL_KO.md",
+    "theory/LOW_OUTSIDE_KO.md",
+    "theory/PROOF_JOINT_KO.md"
+  ],
+  "independent_geometry_generation": "code/audit.py creates both96-support families independently from affine frame images.",
+  "reused_finite_case_structure": "Earlier conditional first48/first50 enumeration, now with proved low-weight-only uniqueness and explicit joint-final rank-margin assertions.",
+  "original_conditional_files_preserved_in_predecessor": true,
+  "search_timeout_used_as_proof": false,
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "fixed_opening_72_upper_claim": false,
+  "first46_scope": "85of90 response orbits have complete <=71 policies; five orbits remain unresolved.",
+  "formalization": "No newly executed Lean proof in this packet.",
+  "additional_first46_filters": {
+    "sole_hit": [
+      2,
+      8
+    ],
+    "middle_exterior_lower": 8,
+    "exact_final_window_middle_sizes": [
+      15,
+      16,
+      17
+    ]
+  }
+}

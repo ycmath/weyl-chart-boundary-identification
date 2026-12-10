@@ -1,0 +1,86 @@
+{
+  "first48_low_incidence_cases": [
+    {
+      "inside": 0,
+      "outside": 9,
+      "zero_reply_candidates_at_least": 24,
+      "rank_needed_per_candidate": 9,
+      "max_incidence": 8,
+      "last_queries": 14,
+      "required_incidences": 216,
+      "available_incidences": 112
+    },
+    {
+      "inside": 1,
+      "outside": 9,
+      "zero_reply_candidates_at_least": 16,
+      "rank_needed_per_candidate": 9,
+      "max_incidence": 8,
+      "last_queries": 13,
+      "required_incidences": 144,
+      "available_incidences": 104
+    },
+    {
+      "inside": 0,
+      "outside": 10,
+      "zero_reply_candidates_at_least": 16,
+      "rank_needed_per_candidate": 9,
+      "max_incidence": 8,
+      "last_queries": 13,
+      "required_incidences": 144,
+      "available_incidences": 104
+    }
+  ],
+  "first48_outside10_patterns": [
+    {
+      "inside": 1,
+      "outside": 10,
+      "patterns": 11,
+      "rejections": {
+        "exterior_coverage_exceeds_eighty": 8,
+        "eight_zero_reply_candidates_need_thirteen": 3
+      }
+    },
+    {
+      "inside": 2,
+      "outside": 10,
+      "patterns": 66,
+      "rejections": {
+        "exterior_coverage_exceeds_eighty": 63,
+        "eight_zero_reply_candidates_need_thirteen": 3
+      }
+    },
+    {
+      "inside": 3,
+      "outside": 10,
+      "patterns": 275,
+      "rejections": {
+        "exterior_coverage_exceeds_eighty": 275
+      }
+    },
+    {
+      "inside": 4,
+      "outside": 10,
+      "patterns": 880,
+      "rejections": {
+        "exterior_coverage_exceeds_eighty": 880
+      }
+    }
+  ],
+  "first48_outside10_patterns_checked": 1232,
+  "first50_outside8": {
+    "inside": 0,
+    "survivors": 24,
+    "required": 216,
+    "capacity": 117
+  },
+  "first50_outside9": {
+    "required_covered_extensions": 84,
+    "capacity": 81
+  },
+  "conclusions": {
+    "first48": "outside>=11",
+    "first50": "outside>=10"
+  },
+  "scope": "Any joint final support-and-phase reconstruction within total71."
+}

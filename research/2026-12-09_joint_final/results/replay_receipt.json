@@ -1,0 +1,26 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    "joint_final.py",
+    "verify_low_outside.py",
+    "audit.py",
+    "verify_first48_joint.py",
+    "verify_first50_joint.py",
+    "verify_construct46.py",
+    "verify_first46_low.py"
+  ],
+  "first48_71_excluded_with_joint_final": true,
+  "first50_71_excluded_with_joint_final": true,
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "first46_partial": {
+    "certified_orbits": 85,
+    "total_orbits": 90,
+    "certified_supports": 284160,
+    "unresolved_supports": 38400
+  },
+  "fixed_opening_72_upper_bounds": "not asserted in this packet",
+  "numerical_method": "Python standard library, integer and GF(2) arithmetic"
+}
