@@ -1,0 +1,69 @@
+{
+  "date_kst": "2026-12-09",
+  "model": "q=k=4 signed affine permutation graphs, degree<=2 Boolean phase incl. constant, deterministic exact cell queries",
+  "two_batch_optimum_prior_work": 82,
+  "three_batch_global_interval": [
+    71,
+    72
+  ],
+  "fully_adaptive_lower": 71,
+  "fixed_first56_optimum": 73,
+  "fixed_first52_optimum": 72,
+  "fixed_first_lower_scope": "all later adaptivity, including one-at-a-time queries",
+  "first52_any_single_deletion_lower": 72,
+  "conditional_first48_first50_no_71": "requires support uniquely known after second batch on every response branch",
+  "partial_branch_optima": {
+    "first48_minimum_single_hit": 71,
+    "first50_all_zero": 71,
+    "first46_all_zero": 71
+  },
+  "unresolved": "Existence or impossibility of an unrestricted three-batch 71-query protocol.",
+  "lean": "uncompiled candidates; core rank/isolation lemmas are not formalized in this update",
+  "verification": {
+    "all_replays_passed": true,
+    "passed": [
+      "protocol.py",
+      "protocol72.py",
+      "verify_fixed56.py",
+      "opening_bound.py",
+      "h1_plane48.py",
+      "nonminimal_counterexample.py",
+      "opening_structure.py",
+      "verify_first48_middle.py",
+      "zero46.py",
+      "promising_openings.py",
+      "verify_first50_middle.py"
+    ],
+    "independent_opening_filter": {
+      "first44_frame": {
+        "lower": 72,
+        "witness_supports": 960
+      },
+      "first44_plane_point": {
+        "lower": 71,
+        "witness_supports": 768
+      },
+      "first48": {
+        "lower": 71,
+        "witness_supports": 192
+      },
+      "first52": {
+        "lower": 72,
+        "witness_supports": 48
+      },
+      "first56": {
+        "lower": 73,
+        "witness_supports": 16
+      }
+    },
+    "global_three_batch_interval": [
+      71,
+      72
+    ],
+    "fixed_first_minima_with_arbitrary_later_adaptivity": {
+      "56": 73,
+      "52": 72
+    },
+    "lean_status": "candidates; not compiled in this update"
+  }
+}

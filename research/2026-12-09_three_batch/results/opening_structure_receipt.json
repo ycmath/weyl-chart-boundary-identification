@@ -1,0 +1,15 @@
+{
+  "seed": 20261209071,
+  "supports_for_minimum_search": 322560,
+  "opening_masks": 45,
+  "minimum_supports_checked": 1369,
+  "first_minimum_histogram": {
+    "0": 490,
+    "1": 273,
+    "2": 350,
+    "3": 128,
+    "4": 128
+  },
+  "improving_switches_checked": 1500,
+  "violations": 0
+}

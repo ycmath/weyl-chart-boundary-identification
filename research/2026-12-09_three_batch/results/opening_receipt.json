@@ -1,0 +1,338 @@
+{
+  "56": {
+    "holes": [
+      0,
+      1
+    ],
+    "min_first_hits": 2,
+    "normalized_fiber_size": 16,
+    "lower_after_first": 73,
+    "supports_checked": 16,
+    "identity": {
+      "first": 56,
+      "first_hits": 2,
+      "first_negatives": 54,
+      "phase_dimension": 11,
+      "additional_negatives": 8,
+      "unavoidable_total": 73,
+      "excess_over_fully_adaptive": 2,
+      "directions": [
+        {
+          "displacement": 1,
+          "negative_count": 2,
+          "rank": 2,
+          "deficit": 2
+        },
+        {
+          "displacement": 2,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 3,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 4,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 5,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 6,
+          "negative_count": 4,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 7,
+          "negative_count": 4,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 8,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 9,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 10,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 11,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 12,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 13,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 14,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 15,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        }
+      ]
+    }
+  },
+  "52": {
+    "holes": [
+      0,
+      1,
+      2
+    ],
+    "min_first_hits": 1,
+    "normalized_fiber_size": 48,
+    "lower_after_first": 72,
+    "supports_checked": 48,
+    "identity": {
+      "first": 52,
+      "first_hits": 1,
+      "first_negatives": 51,
+      "phase_dimension": 11,
+      "additional_negatives": 10,
+      "unavoidable_total": 72,
+      "excess_over_fully_adaptive": 1,
+      "directions": [
+        {
+          "displacement": 1,
+          "negative_count": 2,
+          "rank": 2,
+          "deficit": 2
+        },
+        {
+          "displacement": 2,
+          "negative_count": 2,
+          "rank": 2,
+          "deficit": 2
+        },
+        {
+          "displacement": 3,
+          "negative_count": 2,
+          "rank": 2,
+          "deficit": 2
+        },
+        {
+          "displacement": 4,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 5,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 6,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 7,
+          "negative_count": 4,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 8,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 9,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 10,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 11,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 12,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 13,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 14,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 15,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        }
+      ]
+    }
+  },
+  "48": {
+    "holes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "min_first_hits": 1,
+    "normalized_fiber_size": 192,
+    "lower_after_first": 71,
+    "supports_checked": 192,
+    "identity": {
+      "first": 48,
+      "first_hits": 1,
+      "first_negatives": 47,
+      "phase_dimension": 11,
+      "additional_negatives": 13,
+      "unavoidable_total": 71,
+      "excess_over_fully_adaptive": 0,
+      "directions": [
+        {
+          "displacement": 1,
+          "negative_count": 1,
+          "rank": 1,
+          "deficit": 3
+        },
+        {
+          "displacement": 2,
+          "negative_count": 1,
+          "rank": 1,
+          "deficit": 3
+        },
+        {
+          "displacement": 3,
+          "negative_count": 1,
+          "rank": 1,
+          "deficit": 3
+        },
+        {
+          "displacement": 4,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 5,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 6,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 7,
+          "negative_count": 3,
+          "rank": 3,
+          "deficit": 1
+        },
+        {
+          "displacement": 8,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 9,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 10,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 11,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 12,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 13,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 14,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        },
+        {
+          "displacement": 15,
+          "negative_count": 4,
+          "rank": 4,
+          "deficit": 0
+        }
+      ]
+    }
+  }
+}

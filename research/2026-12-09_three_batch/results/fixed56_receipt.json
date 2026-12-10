@@ -1,0 +1,24 @@
+{
+  "first_queries": 56,
+  "initial_supports": 16,
+  "initial_rank": 2,
+  "relevant_new_cells": {
+    "only_assignment_0": 4,
+    "only_assignment_1": 4,
+    "shared_internal": 2,
+    "external": 64
+  },
+  "pair_agreement_rank": {
+    "4": 48,
+    "7": 72
+  },
+  "count_patterns_checked": 900,
+  "pattern_classes": {
+    "at_most_six_external": 525,
+    "seven_external": 74,
+    "eight_external_no_exclusive": 3,
+    "averaged_eight_misses": 298
+  },
+  "second_and_third_lower": 17,
+  "total_lower": 73
+}

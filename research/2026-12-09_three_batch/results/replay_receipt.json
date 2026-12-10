@@ -1,0 +1,47 @@
+{
+  "all_replays_passed": true,
+  "passed": [
+    "protocol.py",
+    "protocol72.py",
+    "verify_fixed56.py",
+    "opening_bound.py",
+    "h1_plane48.py",
+    "nonminimal_counterexample.py",
+    "opening_structure.py",
+    "verify_first48_middle.py",
+    "zero46.py",
+    "promising_openings.py",
+    "verify_first50_middle.py"
+  ],
+  "independent_opening_filter": {
+    "first44_frame": {
+      "lower": 72,
+      "witness_supports": 960
+    },
+    "first44_plane_point": {
+      "lower": 71,
+      "witness_supports": 768
+    },
+    "first48": {
+      "lower": 71,
+      "witness_supports": 192
+    },
+    "first52": {
+      "lower": 72,
+      "witness_supports": 48
+    },
+    "first56": {
+      "lower": 73,
+      "witness_supports": 16
+    }
+  },
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "fixed_first_minima_with_arbitrary_later_adaptivity": {
+    "56": 73,
+    "52": 72
+  },
+  "lean_status": "candidates; not compiled in this update"
+}

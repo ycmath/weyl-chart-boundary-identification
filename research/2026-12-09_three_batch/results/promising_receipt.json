@@ -1,0 +1,246 @@
+{
+  "delete_plane_point": {
+    "first": 51,
+    "minimum_hits": 1,
+    "chosen_first_hits": [
+      [
+        4,
+        4
+      ]
+    ],
+    "compatible_supports": 96,
+    "opening_bound_histogram": {
+      "72": 96
+    },
+    "excess_histogram": {
+      "1": 96
+    }
+  },
+  "delete_outside_plane": {
+    "first": 51,
+    "minimum_hits": 0,
+    "chosen_first_hits": [],
+    "compatible_supports": 48,
+    "opening_bound_histogram": {
+      "72": 48
+    },
+    "excess_histogram": {
+      "1": 48
+    }
+  },
+  "first50": {
+    "first": 50,
+    "minimum_hits": 0,
+    "chosen_first_hits": [],
+    "compatible_supports": 48,
+    "opening_bound_histogram": {
+      "71": 48
+    },
+    "excess_histogram": {
+      "0": 48
+    },
+    "empty_branch_protocol": {
+      "second": 11,
+      "supports": 48,
+      "total_histogram": {
+        "69": 14,
+        "70": 30,
+        "71": 4
+      },
+      "example": {
+        "basis_images": [
+          4,
+          0,
+          2,
+          1,
+          15
+        ],
+        "second_cells": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        "second_hits": [
+          [
+            1,
+            0
+          ]
+        ],
+        "third_inputs": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12
+        ]
+      }
+    }
+  },
+  "first46": {
+    "first": 46,
+    "minimum_hits": 0,
+    "chosen_first_hits": [],
+    "compatible_supports": 384,
+    "opening_bound_histogram": {
+      "71": 384
+    },
+    "excess_histogram": {
+      "0": 384
+    },
+    "empty_branch_protocol": {
+      "second": 15,
+      "supports": 384,
+      "total_histogram": {
+        "67": 42,
+        "68": 146,
+        "69": 146,
+        "70": 46,
+        "71": 4
+      },
+      "example": {
+        "basis_images": [
+          0,
+          4,
+          3,
+          1,
+          15
+        ],
+        "second_cells": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        "second_hits": [
+          [
+            5,
+            5
+          ]
+        ],
+        "third_inputs": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          10,
+          12
+        ]
+      }
+    }
+  },
+  "single_deletion_symmetry": {
+    "output_stabilizer": 576,
+    "deleted_output_orbit_sizes": [
+      1,
+      12
+    ],
+    "input_frame_permutations": 24,
+    "one_cell_orbits": 2
+  }
+}

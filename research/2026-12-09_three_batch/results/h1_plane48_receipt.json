@@ -1,0 +1,118 @@
+{
+  "first": 48,
+  "second": 14,
+  "branch": "exactly one first hit, normalized at input4/output4",
+  "maps_checked": 192,
+  "total_histogram": {
+    "68": 42,
+    "69": 104,
+    "70": 42,
+    "71": 4
+  },
+  "worst": [
+    {
+      "basis_images": [
+        3,
+        0,
+        1,
+        4,
+        15
+      ],
+      "second_hits": [
+        [
+          6,
+          6
+        ]
+      ],
+      "third_inputs": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "basis_images": [
+        3,
+        0,
+        2,
+        4,
+        15
+      ],
+      "second_hits": [
+        [
+          6,
+          5
+        ]
+      ],
+      "third_inputs": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "basis_images": [
+        3,
+        1,
+        0,
+        4,
+        15
+      ],
+      "second_hits": [
+        [
+          5,
+          6
+        ]
+      ],
+      "third_inputs": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "basis_images": [
+        3,
+        2,
+        0,
+        4,
+        15
+      ],
+      "second_hits": [
+        [
+          5,
+          5
+        ]
+      ],
+      "third_inputs": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        10,
+        12
+      ]
+    }
+  ]
+}

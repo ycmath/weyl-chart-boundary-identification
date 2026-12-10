@@ -1,0 +1,145 @@
+{
+  "supports": {
+    "supports": 322560,
+    "first_signatures": 23688,
+    "cost_histogram": {
+      "65": 110880,
+      "66": 26928,
+      "67": 65088,
+      "68": 35280,
+      "69": 15840,
+      "70": 26592,
+      "71": 26400,
+      "72": 15552
+    },
+    "first_hits": {
+      "1": 2304,
+      "2": 41472,
+      "3": 152064,
+      "4": 126720
+    },
+    "rank_after_second": {
+      "2": 192,
+      "3": 10224,
+      "4": 104160,
+      "5": 207984
+    },
+    "cases": [
+      {
+        "first_hits": 1,
+        "second_queries": 11,
+        "supports": 2304
+      },
+      {
+        "first_hits": 2,
+        "second_queries": 11,
+        "supports": 41472
+      },
+      {
+        "first_hits": 3,
+        "second_queries": 8,
+        "supports": 25344
+      },
+      {
+        "first_hits": 3,
+        "second_queries": 9,
+        "supports": 89856
+      },
+      {
+        "first_hits": 3,
+        "second_queries": 13,
+        "supports": 36864
+      },
+      {
+        "first_hits": 4,
+        "second_queries": 7,
+        "supports": 126720
+      }
+    ],
+    "worst_witness": {
+      "basis_images": [
+        3,
+        4,
+        8,
+        0,
+        2
+      ],
+      "first_images": {
+        "0": 3,
+        "1": 4,
+        "2": 8
+      },
+      "second": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "second_hit_inputs": [
+        4
+      ],
+      "third_inputs": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12
+      ]
+    }
+  },
+  "phases": {
+    "support_fixtures": 16,
+    "quadratic_phases_per_fixture": 2048,
+    "full_signed_recoveries": 32768
+  }
+}
