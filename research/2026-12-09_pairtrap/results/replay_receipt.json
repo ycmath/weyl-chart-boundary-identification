@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "replays": [
+    "audit_pairtrap.py",
+    "verify_regression.py"
+  ],
+  "pair_final_costs": [
+    11,
+    11,
+    11
+  ],
+  "joint_final_cost": 15,
+  "residual_budget": 13,
+  "explicit_71_observation_collision": true,
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "lean_executed": false
+}

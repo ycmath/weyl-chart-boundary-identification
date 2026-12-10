@@ -1,0 +1,86 @@
+{
+  "coordinate_convention": "hex xy: input x, output y",
+  "first_mask": {
+    "inputs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "outputs": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "remove": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  },
+  "first_hits": [
+    "05",
+    "18"
+  ],
+  "middle_mask": [
+    "f7",
+    "3f",
+    "d6",
+    "66",
+    "a7",
+    "bb",
+    "e7",
+    "20",
+    "67",
+    "23",
+    "21",
+    "79"
+  ],
+  "middle_hits": [
+    "20",
+    "79"
+  ],
+  "nonzero_signs_for_concrete_fixture": 1,
+  "expected_frames": [
+    [
+      5,
+      8,
+      0,
+      1,
+      7
+    ],
+    [
+      5,
+      8,
+      0,
+      1,
+      10
+    ],
+    [
+      5,
+      8,
+      0,
+      1,
+      14
+    ]
+  ],
+  "expected_prefix_rank": 4,
+  "expected_pair_final_cost": 11,
+  "expected_joint_final_cost": 15,
+  "target_total": 71,
+  "remaining_budget": 13
+}

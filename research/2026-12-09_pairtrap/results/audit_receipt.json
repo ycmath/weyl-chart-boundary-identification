@@ -1,0 +1,505 @@
+{
+  "status": "passed",
+  "coordinate_convention": "hex xy = input x, output y",
+  "first_mask_size": 46,
+  "first_hit_cells": [
+    "05",
+    "18"
+  ],
+  "middle_mask": [
+    "f7",
+    "3f",
+    "d6",
+    "66",
+    "a7",
+    "bb",
+    "e7",
+    "20",
+    "67",
+    "23",
+    "21",
+    "79"
+  ],
+  "middle_hit_cells": [
+    "20",
+    "79"
+  ],
+  "invertible_linear_maps": 20160,
+  "affine_bijections_enumerated": 322560,
+  "first_compatible_support_count": 96,
+  "second_compatible_support_count": 3,
+  "candidates": [
+    {
+      "index": 0,
+      "frame_inputs": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "frame_values": [
+        5,
+        8,
+        0,
+        1,
+        7
+      ],
+      "full_values": [
+        5,
+        8,
+        0,
+        13,
+        1,
+        12,
+        4,
+        9,
+        7,
+        10,
+        2,
+        15,
+        3,
+        14,
+        6,
+        11
+      ]
+    },
+    {
+      "index": 1,
+      "frame_inputs": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "frame_values": [
+        5,
+        8,
+        0,
+        1,
+        10
+      ],
+      "full_values": [
+        5,
+        8,
+        0,
+        13,
+        1,
+        12,
+        4,
+        9,
+        10,
+        7,
+        15,
+        2,
+        14,
+        3,
+        11,
+        6
+      ]
+    },
+    {
+      "index": 2,
+      "frame_inputs": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "frame_values": [
+        5,
+        8,
+        0,
+        1,
+        14
+      ],
+      "full_values": [
+        5,
+        8,
+        0,
+        13,
+        1,
+        12,
+        4,
+        9,
+        14,
+        3,
+        11,
+        6,
+        10,
+        7,
+        15,
+        2
+      ]
+    }
+  ],
+  "prefix_nonzero_inputs": [
+    0,
+    1,
+    2,
+    7
+  ],
+  "prefix_quadratic_rank": 4,
+  "common_inputs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "common_quadratic_rank": 7,
+  "exterior_graphs_pairwise_disjoint": true,
+  "phases_tested_per_candidate": 2048,
+  "phases_compatible_with_stated_all_plus_prefix": 128,
+  "all_phase_interpolations": 18432,
+  "exact_final_protocols": [
+    {
+      "candidates": [
+        0,
+        1
+      ],
+      "exact_last_cost": 11,
+      "matching_lower_bound": "7-r+4*j; common hyperplane and disjoint exterior graphs",
+      "explicit_optimal_mask": [
+        "3d",
+        "41",
+        "5c",
+        "87",
+        "9a",
+        "a2",
+        "c3",
+        "8a",
+        "97",
+        "af",
+        "ce"
+      ],
+      "candidate_checks": [
+        {
+          "candidate": 0,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "87",
+            "9a",
+            "a2",
+            "c3"
+          ],
+          "final_rank": 11
+        },
+        {
+          "candidate": 1,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "8a",
+            "97",
+            "af",
+            "ce"
+          ],
+          "final_rank": 11
+        }
+      ],
+      "all_phase_response_count": 4096,
+      "fixed_plus_prefix_response_count": 256
+    },
+    {
+      "candidates": [
+        0,
+        2
+      ],
+      "exact_last_cost": 11,
+      "matching_lower_bound": "7-r+4*j; common hyperplane and disjoint exterior graphs",
+      "explicit_optimal_mask": [
+        "3d",
+        "41",
+        "5c",
+        "87",
+        "9a",
+        "a2",
+        "c3",
+        "8e",
+        "93",
+        "ab",
+        "ca"
+      ],
+      "candidate_checks": [
+        {
+          "candidate": 0,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "87",
+            "9a",
+            "a2",
+            "c3"
+          ],
+          "final_rank": 11
+        },
+        {
+          "candidate": 2,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "8e",
+            "93",
+            "ab",
+            "ca"
+          ],
+          "final_rank": 11
+        }
+      ],
+      "all_phase_response_count": 4096,
+      "fixed_plus_prefix_response_count": 256
+    },
+    {
+      "candidates": [
+        1,
+        2
+      ],
+      "exact_last_cost": 11,
+      "matching_lower_bound": "7-r+4*j; common hyperplane and disjoint exterior graphs",
+      "explicit_optimal_mask": [
+        "3d",
+        "41",
+        "5c",
+        "8a",
+        "97",
+        "af",
+        "ce",
+        "8e",
+        "93",
+        "ab",
+        "ca"
+      ],
+      "candidate_checks": [
+        {
+          "candidate": 1,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "8a",
+            "97",
+            "af",
+            "ce"
+          ],
+          "final_rank": 11
+        },
+        {
+          "candidate": 2,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "8e",
+            "93",
+            "ab",
+            "ca"
+          ],
+          "final_rank": 11
+        }
+      ],
+      "all_phase_response_count": 4096,
+      "fixed_plus_prefix_response_count": 256
+    },
+    {
+      "candidates": [
+        0,
+        1,
+        2
+      ],
+      "exact_last_cost": 15,
+      "matching_lower_bound": "7-r+4*j; common hyperplane and disjoint exterior graphs",
+      "explicit_optimal_mask": [
+        "3d",
+        "41",
+        "5c",
+        "87",
+        "9a",
+        "a2",
+        "c3",
+        "8a",
+        "97",
+        "af",
+        "ce",
+        "8e",
+        "93",
+        "ab",
+        "ca"
+      ],
+      "candidate_checks": [
+        {
+          "candidate": 0,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "87",
+            "9a",
+            "a2",
+            "c3"
+          ],
+          "final_rank": 11
+        },
+        {
+          "candidate": 1,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "8a",
+            "97",
+            "af",
+            "ce"
+          ],
+          "final_rank": 11
+        },
+        {
+          "candidate": 2,
+          "interpolation_inputs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "new_hit_cells": [
+            "3d",
+            "41",
+            "5c",
+            "8e",
+            "93",
+            "ab",
+            "ca"
+          ],
+          "final_rank": 11
+        }
+      ],
+      "all_phase_response_count": 6144,
+      "fixed_plus_prefix_response_count": 384
+    }
+  ],
+  "remaining_budget_for_total71": 13,
+  "minimum_total_for_this_first_and_second_branch": 73,
+  "conclusion": "Every pair fits the remaining13 queries, but the full observed family requires15. Pairwise feasibility alone is insufficient.",
+  "scope": "This is a concrete prefix counterexample, not a new global lower bound."
+}

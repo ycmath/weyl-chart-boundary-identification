@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "first_candidates": 96,
+  "second_candidates": 3,
+  "prefix_rank": 4,
+  "budget": 13,
+  "pair_costs": [
+    11,
+    11,
+    11
+  ],
+  "pairwise_existential_filter_would_pass": true,
+  "full_family_decision": "reject",
+  "full_family_exact_cost": 15,
+  "optimal_last_mask": [
+    "3d",
+    "41",
+    "5c",
+    "87",
+    "9a",
+    "a2",
+    "c3",
+    "8a",
+    "97",
+    "af",
+    "ce",
+    "8e",
+    "93",
+    "ab",
+    "ca"
+  ],
+  "optimal_last_ranks": [
+    11,
+    11,
+    11
+  ],
+  "pair_mask_ranks_on_all_candidates": [
+    11,
+    11,
+    7
+  ],
+  "padded_13_mask": [
+    "3d",
+    "41",
+    "5c",
+    "87",
+    "9a",
+    "a2",
+    "c3",
+    "8a",
+    "97",
+    "af",
+    "ce",
+    "8e",
+    "93"
+  ],
+  "padded_13_ranks": [
+    11,
+    11,
+    9
+  ],
+  "concrete_collision": {
+    "support_frame": [
+      5,
+      8,
+      0,
+      1,
+      14
+    ],
+    "first_phase_coefficients": 0,
+    "second_phase_coefficients": 512,
+    "second_phase": "input_bit_1 * input_bit_3; bit0 is the least significant bit",
+    "identical_observations": 71,
+    "distinguishing_cell": "ab"
+  },
+  "duplicate_support_check": "passed",
+  "larger_family_cluster_lower_bound_check": "passed",
+  "proper_cluster_lower_bound": 17,
+  "larger_family_exact_cost": null,
+  "same_output_hyperplane_not_mistaken_for_same_restriction": true,
+  "unsupported_acceptance_prevented": "undetermined",
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "scope": "73 is the optimum total for this fixed first/second observation branch, not a universal first46 lower bound."
+}

@@ -1,0 +1,26 @@
+{
+  "date_kst": "2026-12-09",
+  "source": "Exact hexadecimal query masks and support claim supplied by the user in this conversation.",
+  "scope": "Pairwise final-batch feasibility counterexample and safe same-restriction cluster filter.",
+  "predecessors": [
+    {
+      "filename": "Weyl_JointFinal_20261209.zip",
+      "sha256": "0411f1f51eafaea5b9b48c01fb7819166649409fbaf9ff746400b1010e02f767"
+    },
+    {
+      "filename": "Weyl_First46_20261209.zip",
+      "sha256": "561c953b6998860274841e4171c35b6e5c89d46e3eff0d69941887b956f78f26"
+    }
+  ],
+  "predecessor_archives_unchanged": true,
+  "original_exact_last_rank_checker_unchanged": true,
+  "dependencies": "Python standard library only",
+  "new_lean_executed": false,
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "fixed_first46_global_lower": 72,
+  "specific_first_second_observation_branch_minimum": 73,
+  "specific_branch_minimum_is_not_a_global_first46_lower": true
+}

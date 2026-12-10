@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "existing_checker": "joint_final.final_succeeds",
+  "existing_source_sha256": "520eb11dbeab6dda195ef67aeed75222372a5693a03ba5d4d0845796502b6301",
+  "padded13_accepted": false,
+  "optimal15_accepted": true,
+  "existing_checker_unchanged": true,
+  "integration_scope": "A new optional cluster filter plus regression; the frozen original checker already tests one common mask on every support."
+}
