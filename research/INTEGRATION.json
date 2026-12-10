@@ -1,0 +1,239 @@
+{
+  "date_kst": "2026-12-10",
+  "upstream_base": "5c43032aabf00d6798912bea156f2a3b6d4833b0",
+  "upstream_manuscript_and_lean_files": "preserved byte-for-byte",
+  "research_packets": [
+    "2026-12-09_two_batch",
+    "2026-12-09_three_batch",
+    "2026-12-09_joint_final",
+    "2026-12-09_first46",
+    "2026-12-09_pairtrap"
+  ],
+  "original_archives": [
+    {
+      "filename": "Weyl_Endpoint_20261205.zip",
+      "bytes": 261162,
+      "sha256": "a0fc22cbbe728ba7980ea271f862b1275ff7d6b2e3c6596ec3c172ee0eb4689b",
+      "archive_files": 91
+    },
+    {
+      "filename": "Weyl_Q4_20261205.zip",
+      "bytes": 486631,
+      "sha256": "35ed8b831f8708a7fe37963f3e24fd193b431a1390e68207b1d53a93dccf4650",
+      "archive_files": 146
+    },
+    {
+      "filename": "Weyl_Q4_20261207.zip",
+      "bytes": 718927,
+      "sha256": "3a5a423be3785be6ad2146efb552f3b3d401618f10bf356fca2f7cf47e213f6d",
+      "archive_files": 222
+    },
+    {
+      "filename": "Weyl_Q4_20261209.zip",
+      "bytes": 1078216,
+      "sha256": "971c65660abc5837fe4faf0699b81a8d2acf0d11aa19d04e114e6def99a00242",
+      "archive_files": 342
+    },
+    {
+      "filename": "Weyl_ThreeBatch_20261209.zip",
+      "bytes": 72120,
+      "sha256": "97fc2927e5d90933d44231809d294d7d557ce45c1a61f64fbf8f55276877252d",
+      "archive_files": 51
+    },
+    {
+      "filename": "Weyl_Query_Update_20261205.zip",
+      "bytes": 201796,
+      "sha256": "5c4fe05359ad8ccf4633eb78ceb04b41d5cf0632c9494627629582a9473a1837",
+      "archive_files": 56
+    },
+    {
+      "filename": "Weyl_JointFinal_20261209.zip",
+      "bytes": 46406,
+      "sha256": "0411f1f51eafaea5b9b48c01fb7819166649409fbaf9ff746400b1010e02f767",
+      "archive_files": 28
+    },
+    {
+      "filename": "Weyl_First46_20261209.zip",
+      "bytes": 41231,
+      "sha256": "561c953b6998860274841e4171c35b6e5c89d46e3eff0d69941887b956f78f26",
+      "archive_files": 21
+    },
+    {
+      "filename": "Weyl_PairTrap_20261209.zip",
+      "bytes": 22671,
+      "sha256": "1ec117cc9390d43bb7d84230b7c035376a7bda4a272e36f209aa7379facefece",
+      "archive_files": 15
+    }
+  ],
+  "current_bounds": {
+    "two_batches": 82,
+    "three_batches": [
+      71,
+      72
+    ]
+  },
+  "new_fixed_opening_result": "First48, first50 and first46 cannot achieve71 even with joint final recovery.",
+  "first46_partial": {
+    "certified_orbits": 85,
+    "total_orbits": 90,
+    "certified_supports": 284160,
+    "unresolved_supports": 38400,
+    "historical_scope": "Prior partial policies remain valid; a formerly unresolved first-response orbit now rules out71 for the entire fixed mask."
+  },
+  "new_lean_execution": false,
+  "first46_next_filters": {
+    "under_total71_hypothesis_middle_exterior_lower": 9,
+    "exact_final_window": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "observation_closed_at_least_three_final_lower": "18-r"
+  },
+  "first46_closed_hard_response": {
+    "nonzero": [
+      2,
+      8
+    ],
+    "supports": 384,
+    "restrictions": 48,
+    "fixed_opening_lower": 72,
+    "fixed_opening_upper": "not established here"
+  },
+  "latest_replay": {
+    "all_replays_passed": true,
+    "passed": [
+      "verify_first46_compact.py",
+      "verify_first46_long.py",
+      "audit_first46.py",
+      "triple_bound.py"
+    ],
+    "fixed_first46_total71_impossible": true,
+    "joint_final_recovery_allowed": true,
+    "fixed_first46_lower": 72,
+    "fixed_first46_upper": "not established here",
+    "global_three_batch_interval": [
+      71,
+      72
+    ],
+    "lean_status": "Uncompiled candidates, not a new kernel-checked proof."
+  },
+  "earlier_packet_replays": {
+    "two_batch": {
+      "q": 4,
+      "k": 4,
+      "supports": 322560,
+      "phases_per_support": 2048,
+      "oracle": "signed exact component",
+      "deterministic_batches": 2,
+      "worst_case_minimum": 82,
+      "excluded_remaining_first_sizes": {
+        "80": [
+          60,
+          61,
+          65,
+          68,
+          69,
+          72
+        ],
+        "81": [
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          68,
+          69,
+          70,
+          72,
+          73
+        ]
+      },
+      "positive_controls": [
+        [
+          70,
+          12
+        ],
+        [
+          75,
+          7
+        ]
+      ],
+      "last_geometric_cases": {
+        "five_holes_three_exterior": 27,
+        "hyperplane_complement_at_most_12": 1,
+        "three_permuted_outputs": 2
+      }
+    },
+    "three_batch": {
+      "all_replays_passed": true,
+      "passed": [
+        "protocol.py",
+        "protocol72.py",
+        "verify_fixed56.py",
+        "opening_bound.py",
+        "h1_plane48.py",
+        "nonminimal_counterexample.py",
+        "opening_structure.py",
+        "verify_first48_middle.py",
+        "zero46.py",
+        "promising_openings.py",
+        "verify_first50_middle.py"
+      ],
+      "independent_opening_filter": {
+        "first44_frame": {
+          "lower": 72,
+          "witness_supports": 960
+        },
+        "first44_plane_point": {
+          "lower": 71,
+          "witness_supports": 768
+        },
+        "first48": {
+          "lower": 71,
+          "witness_supports": 192
+        },
+        "first52": {
+          "lower": 72,
+          "witness_supports": 48
+        },
+        "first56": {
+          "lower": 73,
+          "witness_supports": 16
+        }
+      },
+      "global_three_batch_interval": [
+        71,
+        72
+      ],
+      "fixed_first_minima_with_arbitrary_later_adaptivity": {
+        "56": 73,
+        "52": 72
+      },
+      "lean_status": "candidates; not compiled in this update"
+    }
+  },
+  "pairtrap": {
+    "first_candidates": 96,
+    "second_candidates": 3,
+    "prefix_rank": 4,
+    "pair_final_costs": [
+      11,
+      11,
+      11
+    ],
+    "joint_final_cost": 15,
+    "remaining_budget": 13,
+    "specific_branch_total": 73,
+    "is_global_first46_lower": false,
+    "all_phase_interpolations": 18432,
+    "explicit_71_observation_collision": true
+  },
+  "scope": "Independent research packets and nine original ZIPs; manuscript and Lean core preserved; root README and research indices updated."
+}

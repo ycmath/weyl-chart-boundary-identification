@@ -1,0 +1,56 @@
+[
+  {
+    "filename": "Weyl_Endpoint_20261205.zip",
+    "bytes": 261162,
+    "sha256": "a0fc22cbbe728ba7980ea271f862b1275ff7d6b2e3c6596ec3c172ee0eb4689b",
+    "archive_files": 91
+  },
+  {
+    "filename": "Weyl_Q4_20261205.zip",
+    "bytes": 486631,
+    "sha256": "35ed8b831f8708a7fe37963f3e24fd193b431a1390e68207b1d53a93dccf4650",
+    "archive_files": 146
+  },
+  {
+    "filename": "Weyl_Q4_20261207.zip",
+    "bytes": 718927,
+    "sha256": "3a5a423be3785be6ad2146efb552f3b3d401618f10bf356fca2f7cf47e213f6d",
+    "archive_files": 222
+  },
+  {
+    "filename": "Weyl_Q4_20261209.zip",
+    "bytes": 1078216,
+    "sha256": "971c65660abc5837fe4faf0699b81a8d2acf0d11aa19d04e114e6def99a00242",
+    "archive_files": 342
+  },
+  {
+    "filename": "Weyl_ThreeBatch_20261209.zip",
+    "bytes": 72120,
+    "sha256": "97fc2927e5d90933d44231809d294d7d557ce45c1a61f64fbf8f55276877252d",
+    "archive_files": 51
+  },
+  {
+    "filename": "Weyl_Query_Update_20261205.zip",
+    "bytes": 201796,
+    "sha256": "5c4fe05359ad8ccf4633eb78ceb04b41d5cf0632c9494627629582a9473a1837",
+    "archive_files": 56
+  },
+  {
+    "filename": "Weyl_JointFinal_20261209.zip",
+    "bytes": 46406,
+    "sha256": "0411f1f51eafaea5b9b48c01fb7819166649409fbaf9ff746400b1010e02f767",
+    "archive_files": 28
+  },
+  {
+    "filename": "Weyl_First46_20261209.zip",
+    "bytes": 41231,
+    "sha256": "561c953b6998860274841e4171c35b6e5c89d46e3eff0d69941887b956f78f26",
+    "archive_files": 21
+  },
+  {
+    "filename": "Weyl_PairTrap_20261209.zip",
+    "bytes": 22671,
+    "sha256": "1ec117cc9390d43bb7d84230b7c035376a7bda4a272e36f209aa7379facefece",
+    "archive_files": 15
+  }
+]

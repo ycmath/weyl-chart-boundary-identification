@@ -43,6 +43,16 @@ We answer both questions affirmatively—and establish the exact obstruction-vs-
 
 ---
 
+## Subsequent query-batch research (December 5–10, 2026)
+
+The independent research packets in [research/README_KO.md](research/README_KO.md) extend the sparse q=k=4 identification problem. They establish the two-batch optimum **82**, a three-batch upper bound **72** against lower bound **71**, and fixed-opening lower bounds. The latest packets exclude 71 queries for the specified 48-, 50-, and 46-cell openings even when the last batch jointly identifies support and phase. The earlier verified partial policies for 85 of 90 response classes of the 46-cell opening remain valid, but a lower bound on one remaining class prevents a complete 71-query policy for that opening.
+
+A concrete regression also shows that every candidate pair can admit an 11-query final batch while the entire three-candidate observation fiber requires 15. The final verifier therefore requires one common mask and retains an undetermined state when only necessary bounds have passed.
+
+These research proofs and exact CPU certificates have their own [status and scope](research/STATE.md). Their Lean candidates are separate from the 110-theorem kernel summary below. [Original ZIP files and checksums](archives/README_KO.md) preserve the earlier reports and results.
+
+---
+
 ## Repository Layout
 
 ```text
@@ -152,3 +162,4 @@ Won Chul Yang (`wcy0969@gmail.com`), independent researcher (AI-collaborative re
 
 - Lean artifacts and scripts: Apache-2.0 (`LICENSE`)
 - Text (paper, README): CC BY 4.0 (`LICENSE-text`)
+
