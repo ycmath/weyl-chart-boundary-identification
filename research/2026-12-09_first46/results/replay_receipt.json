@@ -1,0 +1,18 @@
+{
+  "all_replays_passed": true,
+  "passed": [
+    "verify_first46_compact.py",
+    "verify_first46_long.py",
+    "audit_first46.py",
+    "triple_bound.py"
+  ],
+  "fixed_first46_total71_impossible": true,
+  "joint_final_recovery_allowed": true,
+  "fixed_first46_lower": 72,
+  "fixed_first46_upper": "not established here",
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "lean_status": "Uncompiled candidates, not a new kernel-checked proof."
+}

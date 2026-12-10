@@ -1,0 +1,25 @@
+{
+  "date_kst": "2026-12-09",
+  "scope": "Fixed first46 cannot achieve three-batch total71, including joint final support and quadratic phase recovery.",
+  "predecessor_bundle": {
+    "filename": "Weyl_JointFinal_20261209.zip",
+    "sha256": "0411f1f51eafaea5b9b48c01fb7819166649409fbaf9ff746400b1010e02f767"
+  },
+  "original_predecessor_preserved": true,
+  "dependencies": "Python standard library only",
+  "mathematical_basis": "Written rank, observation-closure, output-hyperplane cover and Hamming multiplicity proofs with exact finite certificates.",
+  "independent_implementations": [
+    "code/verify_first46_compact.py",
+    "code/verify_first46_long.py",
+    "code/audit_first46.py"
+  ],
+  "solver_timeout_used_as_proof": false,
+  "new_lean_compiled": false,
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "fixed_first46_lower": 72,
+  "fixed_first46_upper": "not established here",
+  "historical_partial_policy": "The predecessor 85/90 successful first46 orbit policies remain correct. The sole-hit (2,8) orbit now rules out total71 for this fixed opening."
+}

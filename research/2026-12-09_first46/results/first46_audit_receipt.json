@@ -1,0 +1,324 @@
+{
+  "status": "passed",
+  "supports": 384,
+  "first_cells": 46,
+  "first_positive": [
+    2,
+    8
+  ],
+  "signature_mass": {
+    "10": {
+      "minimum_hits": 744,
+      "weights": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          362
+        ]
+      ]
+    },
+    "11": {
+      "minimum_hits": 992,
+      "weights": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          2,
+          110
+        ],
+        [
+          3,
+          250
+        ]
+      ]
+    },
+    "12": {
+      "minimum_hits": 969,
+      "weights": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          132
+        ],
+        [
+          3,
+          227
+        ]
+      ]
+    },
+    "13": {
+      "minimum_hits": 967,
+      "weights": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          156
+        ],
+        [
+          3,
+          214
+        ]
+      ]
+    },
+    "14": {
+      "minimum_hits": 1030,
+      "weights": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          91
+        ],
+        [
+          3,
+          278
+        ]
+      ]
+    },
+    "15": {
+      "minimum_hits": 1014,
+      "weights": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          105
+        ],
+        [
+          3,
+          263
+        ]
+      ]
+    },
+    "16": {
+      "minimum_hits": 1000,
+      "weights": [
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          248
+        ]
+      ]
+    },
+    "17": {
+      "minimum_hits": 1016,
+      "weights": [
+        [
+          2,
+          136
+        ],
+        [
+          3,
+          248
+        ]
+      ]
+    },
+    "18": {
+      "minimum_hits": 1152,
+      "weights": [
+        [
+          3,
+          384
+        ]
+      ]
+    }
+  },
+  "remaining_pairs": [
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      9,
+      9
+    ]
+  ],
+  "small_output_hyperplanes": [
+    {
+      "output_hyperplane": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13
+      ],
+      "restrictions": [
+        6,
+        15,
+        36,
+        39
+      ],
+      "degree_histogram": {
+        "0": 25,
+        "1": 8,
+        "2": 8,
+        "4": 1
+      }
+    },
+    {
+      "output_hyperplane": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "restrictions": [
+        7,
+        24,
+        37,
+        42
+      ],
+      "degree_histogram": {
+        "0": 25,
+        "1": 8,
+        "2": 8,
+        "4": 1
+      }
+    },
+    {
+      "output_hyperplane": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        11,
+        12,
+        15
+      ],
+      "restrictions": [
+        8,
+        33,
+        38,
+        45
+      ],
+      "degree_histogram": {
+        "0": 25,
+        "1": 8,
+        "2": 8,
+        "4": 1
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "inside": 6,
+      "outside": 11,
+      "reason": "Hamming equality requires all136 weight-two words, but two exterior cells share an input."
+    },
+    {
+      "inside": 7,
+      "outside": 9,
+      "reason": "Three covering output hyperplanes need21 extension hits; capacity is2b.",
+      "required": 21,
+      "capacity": 18
+    },
+    {
+      "inside": 7,
+      "outside": 10,
+      "reason": "Three covering output hyperplanes need21 extension hits; capacity is2b.",
+      "required": 21,
+      "capacity": 20
+    },
+    {
+      "inside": 8,
+      "outside": 9,
+      "reason": "Three covering output hyperplanes need21 extension hits; capacity is2b.",
+      "required": 21,
+      "capacity": 18
+    },
+    {
+      "inside": 8,
+      "outside": 10,
+      "reason": "Three covering output hyperplanes need21 extension hits; capacity is2b.",
+      "required": 21,
+      "capacity": 20
+    },
+    {
+      "inside": 9,
+      "outside": 9,
+      "reason": "Three covering output hyperplanes need21 extension hits; capacity is2b.",
+      "required": 21,
+      "capacity": 18
+    }
+  ],
+  "conclusion": "The proposed first46 total71 closure is supported by every exact finite check.",
+  "needed_written_lemmas": [
+    "last batch for an observation-closed family of at least3 supports costs at least18-r",
+    "initial exterior count b>=8",
+    "phase dimension and extension-group inequalities"
+  ],
+  "global_three_batch_interval": [
+    71,
+    72
+  ]
+}

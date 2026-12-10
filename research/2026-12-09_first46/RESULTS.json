@@ -1,0 +1,68 @@
+{
+  "q": 4,
+  "phase_dimension": 11,
+  "deterministic_batches": 3,
+  "opening_mask": {
+    "inputs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "outputs": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "removed": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "size": 46
+  },
+  "hard_first_response": {
+    "nonzero": [
+      [
+        2,
+        8,
+        1
+      ]
+    ],
+    "all_other_queried_cells": 0
+  },
+  "compatible_supports": 384,
+  "restrictions": 48,
+  "extensions_per_restriction": 8,
+  "fixed_opening_lower": 72,
+  "fixed_opening_upper": "not established here",
+  "global_three_batch_interval": [
+    71,
+    72
+  ],
+  "joint_final_recovery_allowed": true,
+  "universal_final_three_candidate_lower": "3q for q>=2; sharp for q>=3",
+  "observation_closed_q4_final_lower": "18-r with at least three candidate supports",
+  "finite_integer_cases_before_hamming": 36,
+  "final_integer_case": [
+    6,
+    11
+  ],
+  "all_receipts_replayed": true,
+  "triple_checks": 1438104,
+  "lean_compiled": false
+}

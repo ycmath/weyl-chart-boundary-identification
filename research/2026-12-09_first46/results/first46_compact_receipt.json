@@ -1,0 +1,472 @@
+{
+  "status": "passed",
+  "first_cells": 46,
+  "first_positive": [
+    2,
+    8
+  ],
+  "compatible_supports": 384,
+  "restrictions": 48,
+  "extensions_per_restriction": 8,
+  "useful_inside_cells": 42,
+  "useful_outside_cells": 120,
+  "max_inside_cell_incidence": 96,
+  "max_outside_cell_incidence": 40,
+  "covering_hyperplanes": [
+    {
+      "output_hyperplane": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13
+      ],
+      "restrictions": [
+        6,
+        15,
+        36,
+        39
+      ],
+      "degree_histogram": {
+        "0": 25,
+        "1": 8,
+        "2": 8,
+        "4": 1
+      }
+    },
+    {
+      "output_hyperplane": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "restrictions": [
+        7,
+        24,
+        37,
+        42
+      ],
+      "degree_histogram": {
+        "0": 25,
+        "1": 8,
+        "2": 8,
+        "4": 1
+      }
+    },
+    {
+      "output_hyperplane": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        11,
+        12,
+        15
+      ],
+      "restrictions": [
+        8,
+        33,
+        38,
+        45
+      ],
+      "degree_histogram": {
+        "0": 25,
+        "1": 8,
+        "2": 8,
+        "4": 1
+      }
+    }
+  ],
+  "necessary_inequalities": [
+    "36*a + 43*b <= 720",
+    "3*ceil((13+b+floor(a/2))/4) <= 2*b"
+  ],
+  "feasible_integer_pairs": [
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      0,
+      15
+    ],
+    [
+      0,
+      16
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      6,
+      11
+    ]
+  ],
+  "feasible_integer_pair_count": 36,
+  "hamming_table": [
+    {
+      "middle_queries": 9,
+      "minimum_hits": 382,
+      "maximum_hits": 360,
+      "maximizing_pair": [
+        0,
+        9
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          382
+        ]
+      ]
+    },
+    {
+      "middle_queries": 10,
+      "minimum_hits": 744,
+      "maximum_hits": 456,
+      "maximizing_pair": [
+        1,
+        9
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          362
+        ]
+      ]
+    },
+    {
+      "middle_queries": 11,
+      "minimum_hits": 992,
+      "maximum_hits": 552,
+      "maximizing_pair": [
+        2,
+        9
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          2,
+          110
+        ],
+        [
+          3,
+          250
+        ]
+      ]
+    },
+    {
+      "middle_queries": 12,
+      "minimum_hits": 969,
+      "maximum_hits": 648,
+      "maximizing_pair": [
+        3,
+        9
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          132
+        ],
+        [
+          3,
+          227
+        ]
+      ]
+    },
+    {
+      "middle_queries": 13,
+      "minimum_hits": 967,
+      "maximum_hits": 744,
+      "maximizing_pair": [
+        4,
+        9
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          156
+        ],
+        [
+          3,
+          214
+        ]
+      ]
+    },
+    {
+      "middle_queries": 14,
+      "minimum_hits": 1030,
+      "maximum_hits": 840,
+      "maximizing_pair": [
+        5,
+        9
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          91
+        ],
+        [
+          3,
+          278
+        ]
+      ]
+    },
+    {
+      "middle_queries": 15,
+      "minimum_hits": 1014,
+      "maximum_hits": 824,
+      "maximizing_pair": [
+        4,
+        11
+      ],
+      "minimum_weight_profile": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          105
+        ],
+        [
+          3,
+          263
+        ]
+      ]
+    },
+    {
+      "middle_queries": 16,
+      "minimum_hits": 1000,
+      "maximum_hits": 920,
+      "maximizing_pair": [
+        5,
+        11
+      ],
+      "minimum_weight_profile": [
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          248
+        ]
+      ]
+    },
+    {
+      "middle_queries": 17,
+      "minimum_hits": 1016,
+      "maximum_hits": 1016,
+      "maximizing_pair": [
+        6,
+        11
+      ],
+      "minimum_weight_profile": [
+        [
+          2,
+          136
+        ],
+        [
+          3,
+          248
+        ]
+      ]
+    }
+  ],
+  "remaining_pair": [
+    6,
+    11
+  ],
+  "final_contradiction": "All 136 weight-two signatures would be required, but 11 outside queries use only eight inputs.",
+  "theorem": "This fixed first46 mask cannot achieve total71 in three batches, even with joint final recovery.",
+  "scope": "The 18-r triple bound is used only for actual observation-closed support families.",
+  "global_three_batch_interval": [
+    71,
+    72
+  ]
+}
