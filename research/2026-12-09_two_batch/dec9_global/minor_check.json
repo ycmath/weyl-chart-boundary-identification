@@ -1,0 +1,205 @@
+{
+  "frame75": {
+    "first": 75,
+    "min_hits": 4,
+    "signatures": 322560,
+    "screen": {
+      "rule": "pass",
+      "classes": 7350,
+      "maps": []
+    }
+  },
+  "empty": {
+    "first": 0,
+    "min_hits": 0,
+    "signatures": 1,
+    "screen": {
+      "rule": "under_three",
+      "classes": 1,
+      "maps": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ]
+    }
+  },
+  "full": {
+    "first": 256,
+    "min_hits": 16,
+    "signatures": 322560,
+    "screen": {
+      "rule": "pass",
+      "classes": 7350,
+      "maps": []
+    }
+  },
+  "random72": {
+    "first": 72,
+    "min_hits": 0,
+    "signatures": 229678,
+    "screen": {
+      "rule": "under_three",
+      "classes": 1,
+      "maps": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          8,
+          11,
+          10,
+          13,
+          12,
+          15,
+          14
+        ]
+      ]
+    }
+  },
+  "random73": {
+    "first": 73,
+    "min_hits": 0,
+    "signatures": 235016,
+    "screen": {
+      "rule": "under_three",
+      "classes": 1,
+      "maps": [
+        [
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15,
+          12,
+          13
+        ]
+      ]
+    }
+  },
+  "random128": {
+    "first": 128,
+    "min_hits": 0,
+    "signatures": 322153,
+    "screen": {
+      "rule": "under_three",
+      "classes": 1,
+      "maps": [
+        [
+          0,
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          15,
+          14,
+          13,
+          12,
+          7,
+          6,
+          5,
+          4
+        ]
+      ]
+    }
+  },
+  "random180": {
+    "first": 180,
+    "min_hits": 3,
+    "signatures": 322560,
+    "screen": {
+      "rule": "pass",
+      "classes": 7350,
+      "maps": []
+    }
+  },
+  "random220": {
+    "first": 220,
+    "min_hits": 6,
+    "signatures": 322560,
+    "screen": {
+      "rule": "pass",
+      "classes": 7350,
+      "maps": []
+    }
+  },
+  "plane_pair_only": {
+    "first": 232,
+    "min_hits": 4,
+    "signatures": 322556,
+    "screen": {
+      "rule": "three_cosets",
+      "classes": 1,
+      "maps": [
+        [
+          1,
+          0,
+          3,
+          2,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          8,
+          9,
+          15,
+          14,
+          13,
+          12
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          5,
+          4,
+          7,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ]
+    }
+  }
+}

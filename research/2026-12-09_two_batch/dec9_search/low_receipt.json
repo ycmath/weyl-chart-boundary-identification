@@ -1,0 +1,75 @@
+{
+  "exact_plane_capacity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    12,
+    12,
+    12,
+    16
+  ],
+  "exclusions": [
+    {
+      "p": 56,
+      "b": 25,
+      "absent_sum_cap": 15,
+      "occupied_sum_cap": 17,
+      "S_numerator": 897832913330,
+      "S_denominator": 1000000000,
+      "S_lower": 898,
+      "S_upper": 892
+    },
+    {
+      "p": 57,
+      "b": 24,
+      "absent_sum_cap": 15,
+      "occupied_sum_cap": 17,
+      "S_numerator": 928879191387,
+      "S_denominator": 1000000000,
+      "S_lower": 929,
+      "S_upper": 914
+    },
+    {
+      "p": 58,
+      "b": 23,
+      "absent_sum_cap": 15,
+      "occupied_sum_cap": 17,
+      "S_numerator": 957023077557,
+      "S_denominator": 1000000000,
+      "S_lower": 958,
+      "S_upper": 940
+    },
+    {
+      "p": 59,
+      "b": 22,
+      "absent_sum_cap": 16,
+      "occupied_sum_cap": 17,
+      "S_numerator": 987576428619,
+      "S_denominator": 1000000000,
+      "S_lower": 988,
+      "S_upper": 968
+    }
+  ]
+}

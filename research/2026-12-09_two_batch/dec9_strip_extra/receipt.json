@@ -1,0 +1,33 @@
+{
+  "degree_profiles": {
+    "five_holes_three_extra_cells": 27,
+    "four_rows_and_strip_lower_13": 1,
+    "six_permutations_one_extra_query": 2
+  },
+  "five_hole_checks": [
+    {
+      "holes": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "hidden_four_witnesses": 840,
+      "extra_triples_tested": 227920,
+      "passing_triples": 0
+    },
+    {
+      "holes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hidden_four_witnesses": 1176,
+      "extra_triples_tested": 227920,
+      "passing_triples": 0
+    }
+  ]
+}

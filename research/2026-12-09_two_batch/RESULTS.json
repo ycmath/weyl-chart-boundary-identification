@@ -1,0 +1,51 @@
+{
+  "q": 4,
+  "k": 4,
+  "supports": 322560,
+  "phases_per_support": 2048,
+  "oracle": "signed exact component",
+  "deterministic_batches": 2,
+  "worst_case_minimum": 82,
+  "excluded_remaining_first_sizes": {
+    "80": [
+      60,
+      61,
+      65,
+      68,
+      69,
+      72
+    ],
+    "81": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      68,
+      69,
+      70,
+      72,
+      73
+    ]
+  },
+  "positive_controls": [
+    [
+      70,
+      12
+    ],
+    [
+      75,
+      7
+    ]
+  ],
+  "last_geometric_cases": {
+    "five_holes_three_exterior": 27,
+    "hyperplane_complement_at_most_12": 1,
+    "three_permuted_outputs": 2
+  }
+}

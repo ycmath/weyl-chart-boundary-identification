@@ -1,0 +1,137 @@
+{
+  "affine_8x8_max_degree_6_counts": [
+    0,
+    0,
+    0,
+    7
+  ],
+  "maximum_hot_normals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    5,
+    9,
+    15,
+    15,
+    15,
+    15
+  ],
+  "missing_pair_tests": 1176,
+  "cover_per_extra_at_missing_output": 168,
+  "cover_per_extra_otherwise": 144,
+  "example_strip21": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      0,
+      15
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "rank_one_cases": 5040,
+  "example_minimum_separated_shifts": 7,
+  "strip_without_degree15_requires": 21,
+  "nine_query_72": {
+    "marked_bounds": [
+      54,
+      54
+    ],
+    "maximum_degree": 14,
+    "heavy_block": 48,
+    "distinct_heavy_lower_different_both": 80,
+    "distinct_heavy_lower_shared_axis": 76,
+    "exceptional_strip_upper": 17,
+    "dual_slope_conditions": 1008,
+    "maximum_cells_away_from_heaviest": 4,
+    "minimum_cells_required": 6
+  },
+  "p72_allowed_strip_occupancy": [
+    21,
+    51
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "14": {
+    "search": {
+      "nodes": 3083772,
+      "minimal": 15219
+    },
+    "orbits": {
+      "raw_counts": {
+        "7": 1,
+        "8": 7,
+        "12": 196,
+        "13": 5586,
+        "14": 9429
+      },
+      "exceptional_orbits_by_weight": {
+        "12": 4,
+        "13": 31,
+        "14": 39
+      }
+    },
+    "lifts": {
+      "reps": 74,
+      "lifts": 909312,
+      "calls": 7905280,
+      "triple_paths": 384,
+      "five_paths": 0
+    }
+  },
+  "15": {
+    "search": {
+      "nodes": 14441289,
+      "minimal": 77057
+    },
+    "orbits": {
+      "raw_counts": {
+        "7": 1,
+        "8": 7,
+        "12": 196,
+        "13": 5586,
+        "14": 9429,
+        "15": 61838
+      },
+      "exceptional_orbits_by_weight": {
+        "12": 4,
+        "13": 31,
+        "14": 39,
+        "15": 129
+      }
+    },
+    "lifts": {
+      "reps": 203,
+      "lifts": 5136384,
+      "calls": 115804928,
+      "triple_paths": 11368,
+      "five_paths": 0
+    }
+  }
+}

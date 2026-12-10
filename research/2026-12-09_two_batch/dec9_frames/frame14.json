@@ -1,0 +1,32 @@
+{
+  "rank_two_maps": 294,
+  "conditional_fiber_and_max_coverage": {
+    "zero": [
+      42,
+      6
+    ],
+    "nonzero": [
+      36,
+      6
+    ]
+  },
+  "support_maps_per_hole_pair": 9408,
+  "size_13_search_nodes": 637142,
+  "minimal_blocker_counts": {
+    "7": 1,
+    "8": 7,
+    "12": 196,
+    "13": 5586
+  },
+  "exceptional_orbit_counts": {
+    "12": 4,
+    "13": 31
+  },
+  "sum_exceptional_orbit_sizes": 5782,
+  "binary_lifts_tested": 270336,
+  "successful_lifts_at_most_13_with_optional_cell": 0,
+  "stack_required_by_three_holes": 12,
+  "least_exterior_for_72_query_frame": 14,
+  "maximum_frame_weight": 58,
+  "minimum_deletions_from_standard_75": 17
+}

@@ -1,0 +1,8 @@
+holes 5 repr 4 111 32 failed 0
+holes 5 repr 4 112 178 failed 0
+holes 5 repr 4 123 178 failed 0
+holes 5 repr 4 124 693 failed 0
+holes 5 repr 8 111 35 failed 0
+holes 5 repr 8 112 210 failed 0
+holes 5 repr 8 123 210 failed 0
+holes 5 repr 8 124 840 failed 0
